@@ -51,9 +51,9 @@ PRICES = {
     "P07": (206, "шт", 1, "vseplus.com", "https://vseplus.com/ua/product/vimiruvac-temperaturi-ds18b20-1m-tube-611708", "в наявності", "з ПДВ", "DS18B20-1M-TUBE-IP67: гільза 6×50, кабель 1 м; матеріал гільзи на сторінці не вказано. Попередній продавець — немає в наявності."),
     "P08": (None, "шт", 1, "zapadpribor.com", "https://zapadpribor.com/mf72-5d13-5om-5a-20-ntc-termistor-analog-sck-055/", "в наявності, ціна за запитом", "", "Точного MF72-5D13 в інших магазинах не знайдено (VsePlus має лише 5D-11 на 4 А — не підходить)."),
     "P09": (57, "шт", 1, "vseplus.com", "https://vseplus.com/ua/product/termostat-kls5-ksd9700-5a060-b-424087", "в наявності", "з ПДВ", "KLS5-KSD9700-5A060-B (NC). Попередня картка — розпродано."),
-    "P10": (None, "шт", 1, "imrad.com.ua", "https://imrad.com.ua/ru/fh-02", "під замовлення, ціна за запитом", "", "Корпус розрахований на KLS5-254-2. Аналог GBA-ZA11 (VsePlus, 105 грн) потребує отвору 12,5 мм — без доробки корпусу не ставити."),
+    "P10": (None, "шт", 1, "imrad.com.ua", "https://imrad.com.ua/ru/fh-02", "є у власника", "", "KLS5-254-2 — саме цей тримач (корпус під нього). У власника є в наявності; посилання — для дозамовлення."),
     "P11": (2.50, "шт", 20, RCS, "https://www.rcscomponents.kiev.ua/product/zapobizhnyk-5kh20mm-10a-250v-gt1-4602a-10a-250v_22669.html", "в наявності", "без ПДВ", ""),
-    "P12": (8.00, "шт", 1, "radiodetali.com.ua", "https://radiodetali.com.ua/ua/product/razyem-zl262-16sg-pbs-16-razyem-20383", "тимчасово відсутній", "з ПДВ", "Потрібне THT-гніздо. PBS-16 на VsePlus — SMT, не підходить."),
+    "P12": (8.00, "шт", 1, "radiodetali.com.ua", "https://radiodetali.com.ua/ua/product/razyem-zl262-16sg-pbs-16-razyem-20383", "наявність уточнює власник", "з ПДВ", "PBS-16, THT, прямий, 1×16, 2,54 мм."),
     "P13": (9.72, "шт", 31, RCS, "https://www.rcscomponents.kiev.ua/product/s2b-xh-a-1.html", "на замовлення 21–31 дн.", "без ПДВ", "S2B-XH-A-1 (JST). Мінімальна партія 31 шт."),
     "P14": (29.91, "шт", 10, RCS, "https://www.rcscomponents.kiev.ua/product/s8b-xh-a-1.html", "на замовлення 21–31 дн.", "без ПДВ", "S8B-XH-A-1 (JST). Мінімальна партія 10 шт."),
     "P15": (11.97, "шт", 25, RCS, "https://www.rcscomponents.kiev.ua/product/s3b-xh-a-1_139553.html", "на замовлення 21–31 дн.", "без ПДВ", "S3B-XH-A-1 (JST). Мінімальна партія 25 шт."),
@@ -148,6 +148,8 @@ def procurement_rows(wires):
             r["note"] = "SXH-001T-P0.6: 2 (J3) + 7 (J4, pin 8 NC) + 3 (J5) + 3 (J6) + 4 (J7) = 19. Обтискач під JST XH."
         if r["id"] == "P17":
             r["note"] = "XHP-8 для J4 (TFT): 7 контактів, гніздо 8 вільне."
+        if r["id"] == "P10":
+            r["buy"] = 0
         if r["id"] == "P39":
             r["buy"], r["item"], r["mpn"] = 20, "Саморіз 2×6 для кнопкового модуля", "SJH 2×6 DIN 9051"
         p = PRICES.get(r["id"])
@@ -172,7 +174,7 @@ def procurement_rows(wires):
         else:
             r.update(price=None, price_per="", moq=0, availability=r.get("status", ""), vat="", line_total=None, checked=DATE)
         if r["id"] in ("P26", "P28") or float(r.get("buy") or 0) == 0:
-            r["line_total"] = 0.0 if r.get("price") is not None or r["id"] in ("P26", "P28", "M07") else r["line_total"]
+            r["line_total"] = 0.0 if r.get("price") is not None or r["id"] in ("P10", "P26", "P28", "M07") else r["line_total"]
     order = {s: i for i, s in enumerate(SECTIONS)}
     out.sort(key=lambda r: (order[r["section"]], r["id"]))
     return out
