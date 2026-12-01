@@ -1,0 +1,40 @@
+{
+  "_hint": "Default (copy:false) is a real Save As: the OPEN document is now this file and carries this name. copy:true writes the file and leaves the open document exactly as it was — that is what swx_export does for every neutral format. MEMORY CRITICAL: 24.8 GB of 26.8 GB committed (92.5 %), 2.0 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bytes": 127090,
+  "copy": true,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\WIRE_H03_DCDC_INPUT_RevJ_Clear_step-1796050500087.SLDPRT",
+    "title": "WIRE_H03_DCDC_INPUT_RevJ_Clear_step-1796050500087.SLDPRT",
+    "type": "part"
+  },
+  "durationMs": 2229,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 2047,
+    "commitUsedPercent": 92.5,
+    "largestHolders": "SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3311
+  },
+  "output": "{\"_hint\":\"Default (copy:false) is a real Save As: the OPEN document is now this file and carries this name. copy:true writes the file and leaves the open document exactly as it was — that is what swx_export does for every neutral format. MEMORY CRITICAL: 24.8 GB of 26.8 GB committed (92.5 %), 2.0 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bytes\":127090,\"copy\":true,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\WIRE_H03_DCDC_INPUT_RevJ_Clear_step-1796050500087.SLDPRT\",\"title\":\"WIRE_H03_DCDC_INPUT_RevJ_Clear_step-1796050500087.SLDPRT\",\"type\":\"part\"},\"memoryPressure\":{\"commitAvailableMb\":2047,\"commitUsedPercent\":92.5,\"largestHolders\":\"SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3311},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6910s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"savedAs\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT\",\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":420}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6910s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "savedAs": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 420
+}

@@ -1,0 +1,75 @@
+{
+  "_hint": "A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "created": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem1-1796106742000.SLDASM",
+    "title": "Assem1-1796106742000.SLDASM",
+    "type": "assembly"
+  },
+  "dialogsAppeared": [
+    {
+      "absentAtMs": 1796106703301,
+      "appearedDuring": [
+        {
+          "startedMs": 1796106703260,
+          "verb": "swx_new_document"
+        }
+      ],
+      "className": "#32770",
+      "firstSeenMs": 1796106745926,
+      "hwnd": 132634,
+      "lastInputMs": 1796106077926,
+      "lastSeenMs": 1796106745926,
+      "owner": 68198,
+      "title": "SOLIDWORKS CAM Message Window"
+    }
+  ],
+  "documentIdentity": {
+    "identity": "path",
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem1-1796106742000.SLDASM",
+    "scratchFile": true,
+    "title": "Assem1-1796106742000.SLDASM"
+  },
+  "durationMs": 43538,
+  "effect": {
+    "documentCount": 1,
+    "inProcessCensus": true,
+    "processCreatedAt": 1796106076,
+    "processId": 20716,
+    "reads": 1,
+    "verified": true
+  },
+  "error": "",
+  "output": "{\"_hint\":\"A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"created\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem1-1796106742000.SLDASM\",\"title\":\"Assem1-1796106742000.SLDASM\",\"type\":\"assembly\"},\"dialogsAppeared\":[{\"absentAtMs\":1796106703301,\"appearedDuring\":[{\"startedMs\":1796106703260,\"verb\":\"swx_new_document\"}],\"className\":\"#32770\",\"firstSeenMs\":1796106745926,\"hwnd\":132634,\"lastInputMs\":1796106077926,\"lastSeenMs\":1796106745926,\"owner\":68198,\"title\":\"SOLIDWORKS CAM Message Window\"}],\"documentIdentity\":{\"identity\":\"path\",\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem1-1796106742000.SLDASM\",\"scratchFile\":true,\"title\":\"Assem1-1796106742000.SLDASM\"},\"effect\":{\"documentCount\":1,\"inProcessCensus\":true,\"processCreatedAt\":1796106076,\"processId\":20716,\"reads\":1,\"verified\":true},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":42.4,\"estimatedSec\":15,\"etaSec\":0,\"percent\":100,\"phase\":\"new_document\",\"startKind\":\"warm\",\"stepLabel\":\"Creating a new assembly\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 579s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"template\":\"C:\\\\ProgramData\\\\SolidWorks\\\\SOLIDWORKS 2022\\\\templates\\\\Assembly.asmdot\",\"timeoutSeconds\":180,\"type\":\"assembly\",\"windowEtiquette\":\"background\"}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 42.4,
+    "estimatedSec": 15,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "new_document",
+    "startKind": "warm",
+    "stepLabel": "Creating a new assembly"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 579s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "template": "C:\\ProgramData\\SolidWorks\\SOLIDWORKS 2022\\templates\\Assembly.asmdot",
+  "timeoutSeconds": 180,
+  "type": "assembly",
+  "windowEtiquette": "background"
+}

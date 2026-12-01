@@ -1,0 +1,1586 @@
+[
+ {
+  "name": "P05_05_TFT_GMT02002_58x28_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step",
+  "native": "05_SOLIDWORKS/Parts/P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 6919.479648354546,
+  "expected_bounds_mm": [
+   6.930042999999998,
+   3.875,
+   22.875,
+   68.930043,
+   41.125,
+   26.3
+  ],
+  "expected_solids": 9,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P06_06_TFT_active_area_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P06_06_TFT_active_area_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 124.84800000000175,
+  "expected_bounds_mm": [
+   17.530043,
+   7.199999999999999,
+   26.3,
+   58.330042999999996,
+   37.8,
+   26.400000000000002
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P07_07_Tact_3bit_35x14",
+  "source": "05_SOLIDWORKS/STEP_Sources/P07_07_Tact_3bit_35x14_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 1261.440299978321,
+  "expected_bounds_mm": [
+   16.437202644849997,
+   46.469902103034,
+   21.4,
+   51.43720264485,
+   60.469902103034,
+   30.0
+  ],
+  "expected_solids": 16,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P08_09_Button_cradle_RevD",
+  "source": "05_SOLIDWORKS/STEP_Sources/P08_09_Button_cradle_RevD_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P08_09_Button_cradle_RevD_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 357.27734577831217,
+  "expected_bounds_mm": [
+   15.637202644849996,
+   45.669902103034005,
+   20.4,
+   52.23720264485,
+   61.269902103034006,
+   22.599999999999998
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P10_11_PG7_1_Standard12p5_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/P10_11_PG7_1_D12_reference_RevI_RevJ.step",
+  "native": "05_SOLIDWORKS/Parts/P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 3020.4836436296014,
+  "expected_bounds_mm": [
+   149.8600862827185,
+   20.75,
+   5.800304746154212,
+   179.8600862827185,
+   37.25,
+   23.12081282184579
+  ],
+  "expected_solids": 5,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P11_11_PG7_2_Standard12p5_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/P11_11_PG7_2_D12_reference_RevI_RevJ.step",
+  "native": "05_SOLIDWORKS/Parts/P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 3020.4836436296014,
+  "expected_bounds_mm": [
+   149.8600862827185,
+   37.25,
+   5.800304746154212,
+   179.8600862827185,
+   53.75,
+   23.12081282184579
+  ],
+  "expected_solids": 5,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P12_11_PG7_3_Standard12p5_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/P12_11_PG7_3_D12_reference_RevI_RevJ.step",
+  "native": "05_SOLIDWORKS/Parts/P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 3020.483643629603,
+  "expected_bounds_mm": [
+   -24.0,
+   42.75,
+   6.839745962154211,
+   6.0,
+   59.25,
+   24.16025403784579
+  ],
+  "expected_solids": 5,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P13_12_Cable_1_D5",
+  "source": "05_SOLIDWORKS/STEP_Sources/P13_12_Cable_1_D5_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 396.6422236734797,
+  "expected_bounds_mm": [
+   179.86008628,
+   26.499999899999995,
+   11.9999999,
+   203.36,
+   34.820941373909804,
+   17.0000001
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P14_12_Cable_2_D5",
+  "source": "05_SOLIDWORKS/STEP_Sources/P14_12_Cable_2_D5_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 388.84336086077343,
+  "expected_bounds_mm": [
+   179.86008628,
+   41.07654089802504,
+   11.9999999,
+   203.36,
+   48.0000001,
+   17.0000001
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P15_12_Cable_3_D5",
+  "source": "05_SOLIDWORKS/STEP_Sources/P15_12_Cable_3_D5_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 422.15151282612874,
+  "expected_bounds_mm": [
+   -45.5,
+   48.5,
+   13.0,
+   -24.0,
+   53.5,
+   18.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P16_13_KLS5-254-2_Holder",
+  "source": "05_SOLIDWORKS/STEP_Sources/P16_13_KLS5-254-2_Holder_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 3024.912828822352,
+  "expected_bounds_mm": [
+   126.96008628271849,
+   4.417762801171978,
+   5.22295447696599,
+   164.0600862827185,
+   20.41776280117602,
+   23.698163091034008
+  ],
+  "expected_solids": 4,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P17_13a_Hollyland_Fuse_5x20",
+  "source": "05_SOLIDWORKS/STEP_Sources/P17_13a_Hollyland_Fuse_5x20_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 392.69908169872446,
+  "expected_bounds_mm": [
+   135.2600862827185,
+   9.917762801174,
+   11.960558784,
+   155.2600862827185,
+   14.917762801174,
+   16.960558784
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P18_14_XT60E_M_Inside_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P18_14_XT60E_M_Inside_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 826.0471577325377,
+  "expected_bounds_mm": [
+   144.76008628,
+   54.71296742399998,
+   0.9100000000000001,
+   156.36008628,
+   66.712967424,
+   28.09
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P19_14_XT60E_M_male_contacts_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P19_14_XT60E_M_male_contacts_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 237.7800650916983,
+  "expected_bounds_mm": [
+   139.76008618,
+   58.61296427288126,
+   8.799999900000001,
+   155.66008638,
+   62.81297057511874,
+   20.200000100000004
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P20_15_XT60_M2p5x6_24.75_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P20_15_XT60_M2p5x6_24.75_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.01706072669344,
+  "expected_bounds_mm": [
+   149.8600862827185,
+   58.462967424,
+   22.5,
+   158.3600862827185,
+   62.962967424,
+   27.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P21_15_XT60_M2p5x6_4.25_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P21_15_XT60_M2p5x6_4.25_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.01706072669347,
+  "expected_bounds_mm": [
+   149.8600862827185,
+   58.462967424,
+   2.0,
+   158.3600862827185,
+   62.962967424,
+   6.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P22_16_XT90_pair_Detailed_RevH",
+  "source": "05_SOLIDWORKS/STEP_Sources/P22_16_XT90_pair_Detailed_RevH_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 4451.634409592254,
+  "expected_bounds_mm": [
+   201.36008627999644,
+   27.297999063697098,
+   8.989899409908842,
+   256.28591916930003,
+   48.7020009363029,
+   20.010100590091156
+  ],
+  "expected_solids": 6,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P35_20_Button_screw_M2_1",
+  "source": "05_SOLIDWORKS/STEP_Sources/P35_20_Button_screw_M2_1_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P35_20_Button_screw_M2_1_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.17286222741804,
+  "expected_bounds_mm": [
+   18.037202644849998,
+   51.569902103034,
+   18.5,
+   21.837202644849995,
+   55.369902103034,
+   26.3
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P36_20_Button_screw_M2_2",
+  "source": "05_SOLIDWORKS/STEP_Sources/P36_20_Button_screw_M2_2_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P36_20_Button_screw_M2_2_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.172862227418044,
+  "expected_bounds_mm": [
+   46.03720264485,
+   51.569902103034,
+   18.5,
+   49.837202644849995,
+   55.369902103034,
+   26.3
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P42_23_TS1_DS18B20_probe",
+  "source": "05_SOLIDWORKS/STEP_Sources/P42_23_TS1_DS18B20_probe_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 1413.7166941154078,
+  "expected_bounds_mm": [
+   -110.0,
+   48.0,
+   12.5,
+   -60.0,
+   54.0,
+   18.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P43_24_SK1_KSD9700_NC_external",
+  "source": "05_SOLIDWORKS/STEP_Sources/P43_24_SK1_KSD9700_NC_external_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 551.823892818282,
+  "expected_bounds_mm": [
+   212.0,
+   76.25,
+   12.0,
+   232.0,
+   83.75,
+   15.7
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P44_25_RT1_MF72_5D13_5ohm_5A",
+  "source": "05_SOLIDWORKS/STEP_Sources/P44_25_RT1_MF72_5D13_5ohm_5A_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 858.8328916751104,
+  "expected_bounds_mm": [
+   80.0,
+   13.25,
+   18.0,
+   93.5,
+   26.75,
+   24.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P45_26_SP58_heatshrink_reference",
+  "source": "05_SOLIDWORKS/STEP_Sources/P45_26_SP58_heatshrink_reference_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 83.12654161398594,
+  "expected_bounds_mm": [
+   128.9,
+   22.9,
+   8.0,
+   133.1,
+   27.1,
+   14.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P46_27_SPGND_heatshrink_reference",
+  "source": "05_SOLIDWORKS/STEP_Sources/P46_27_SPGND_heatshrink_reference_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 83.12654161398595,
+  "expected_bounds_mm": [
+   127.9,
+   61.9,
+   7.0,
+   132.1,
+   66.1,
+   13.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P47_28_CS1_100nF_near_probe",
+  "source": "05_SOLIDWORKS/STEP_Sources/P47_28_CS1_100nF_near_probe_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 2.803250000000002,
+  "expected_bounds_mm": [
+   6.4,
+   50.35,
+   14.75,
+   8.5,
+   51.7,
+   15.600000000000001
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Button_Cradle_RevD",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Button_Cradle_RevD_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Button_Cradle_RevD_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 357.27734577831234,
+  "expected_bounds_mm": [
+   -0.8,
+   -0.8,
+   -1.0,
+   35.8,
+   14.8,
+   1.2
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_C_0805_2012Metric",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_C_0805_2012Metric_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_C_0805_2012Metric_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 2.889933096491494,
+  "expected_bounds_mm": [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   1.25,
+   1.25
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_DS18B20_Probe_6x50_REFERENCE",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_DS18B20_Probe_6x50_REFERENCE_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_DS18B20_Probe_6x50_REFERENCE_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 1790.7078125461883,
+  "expected_bounds_mm": [
+   -3.0,
+   -3.0,
+   0.0,
+   3.0,
+   3.0,
+   80.0
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_D_SMA",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_D_SMA_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_D_SMA_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 26.189964092220663,
+  "expected_bounds_mm": [
+   -1.6366000029933167e-16,
+   1.5607660696679253e-16,
+   -2.488000463881897e-17,
+   5.000000200000001,
+   2.7000002000000007,
+   2.2200002
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Hollyland_GT1-4602A_10A_5x20",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Hollyland_GT1-4602A_10A_5x20_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Hollyland_GT1-4602A_10A_5x20_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 392.69908169872417,
+  "expected_bounds_mm": [
+   -10.0,
+   -2.5,
+   -2.5,
+   10.0,
+   2.5,
+   2.5
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_KLS5-254-2_Holder",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_KLS5-254-2_Holder_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 3024.912828822353,
+  "expected_bounds_mm": [
+   -28.900000000000006,
+   -8.000000000002021,
+   -9.23760430703401,
+   8.2,
+   8.00000000000202,
+   9.237604307034008
+  ],
+  "expected_solids": 4,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_KLS5_KSD9700_60C_NC",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_KLS5_KSD9700_60C_NC_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_KLS5_KSD9700_60C_NC_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 767.3371488545515,
+  "expected_bounds_mm": [
+   -70.0,
+   -3.75,
+   0.0,
+   20.0,
+   3.75,
+   3.7
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_KLS6_MF72_5D13_5ohm_5A",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_KLS6_MF72_5D13_5ohm_5A_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_KLS6_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 887.9868715005125,
+  "expected_bounds_mm": [
+   -6.75,
+   -3.0,
+   -25.0,
+   6.75,
+   3.0,
+   13.5
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_PG7_cable_gland",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_PG7_cable_gland_RevJ.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevJ.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 3020.4836436296014,
+  "expected_bounds_mm": [
+   -8.25,
+   -8.660254037845789,
+   0.0,
+   8.25,
+   8.660254037845789,
+   30.0
+  ],
+  "expected_solids": 5,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_PinSocket_1x16_P2.54mm_Vertical",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_PinSocket_1x16_P2.54mm_Vertical_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_PinSocket_1x16_P2.54mm_Vertical_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 826.2541866666633,
+  "expected_bounds_mm": [
+   -7.105427357500034e-17,
+   -2.8199664825474953e-16,
+   -2.220446049250313e-15,
+   2.5400000000000045,
+   40.64,
+   11.600000000000001
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_R_0805_2012Metric",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_R_0805_2012Metric_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_R_0805_2012Metric_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 1.0002281402964475,
+  "expected_bounds_mm": [
+   0.0,
+   0.0,
+   0.0,
+   2.0,
+   1.2,
+   0.45
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Relay_FC65_5V_30A_Detailed",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Relay_FC65_5V_30A_Detailed_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Relay_FC65_5V_30A_Detailed_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 22690.059485709695,
+  "expected_bounds_mm": [
+   -2.22044604925e-16,
+   -2.22044604925e-16,
+   0.0,
+   50.0,
+   33.0,
+   24.0000001
+  ],
+  "expected_solids": 171,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Screw_M2p5_XT60",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Screw_M2p5_XT60_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Screw_M2p5_XT60_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 64.01706072669347,
+  "expected_bounds_mm": [
+   -6.0,
+   -2.25,
+   -2.25,
+   2.5,
+   2.25,
+   2.25
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_TFT_GMT020_02_7P",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_TFT_GMT020_02_7P_RevI_PinRow2p8.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_TFT_GMT020_02_7P_RevI_PinRow2p8.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 6919.479648354546,
+  "expected_bounds_mm": [
+   -31.0,
+   -18.625,
+   -0.02499999999999858,
+   31.0,
+   18.625,
+   3.400000000000002
+  ],
+  "expected_solids": 9,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_TPS54560_40x20_5V",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_TPS54560_40x20_5V_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_TPS54560_40x20_5V_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 2524.0947345003187,
+  "expected_bounds_mm": [
+   0.0,
+   0.0,
+   0.0,
+   40.0,
+   20.0,
+   8.635
+  ],
+  "expected_solids": 18,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Tact_Switch_Module_3bit_35x14",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Tact_Switch_Module_3bit_35x14_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Tact_Switch_Module_3bit_35x14_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 1261.4402999783213,
+  "expected_bounds_mm": [
+   0.0,
+   0.0,
+   0.0,
+   35.0,
+   14.0,
+   8.6
+  ],
+  "expected_solids": 16,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_WeAct_ESP32_C5_A",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_WeAct_ESP32_C5_A_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_WeAct_ESP32_C5_A_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 5985.938399999997,
+  "expected_bounds_mm": [
+   0.0,
+   0.0,
+   0.0,
+   25.4,
+   61.0,
+   5.1
+  ],
+  "expected_solids": 4,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_XT60E_M",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_XT60E_M_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_XT60E_M_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 1063.8284355726298,
+  "expected_bounds_mm": [
+   -13.59,
+   -6.000000000000002,
+   -13.600000099999999,
+   13.59,
+   6.000000000000024,
+   3.000000000000001
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_XT90_pair_REFERENCE",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_XT90_pair_REFERENCE_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 4451.634409592236,
+  "expected_bounds_mm": [
+   -5.510100590091159,
+   -10.7020009363029,
+   -4.225832889303584,
+   5.510100590091155,
+   10.7020009363029,
+   50.699999999999996
+  ],
+  "expected_solids": 6,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "WIRE_EXT01_PROBE",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_EXT01_PROBE_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_EXT01_PROBE_RevI.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 142.08733158453074,
+  "expected_bounds_mm": [
+   -60.05223945248603,
+   47.589962586336,
+   14.9749999,
+   -5.5,
+   52.4250001,
+   16.0250001
+  ],
+  "expected_solids": 3,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "WIRE_EXT02_THERMAL",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_EXT02_THERMAL_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_EXT02_THERMAL_RevI.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 331.52543750871257,
+  "expected_bounds_mm": [
+   155.99406853178078,
+   59.83630120215299,
+   12.899999900000001,
+   246.0,
+   96.9500001,
+   19.04999333759622
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "WIRE_EXT03_HEATER_RETURN",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_EXT03_HEATER_RETURN_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 287.9054884300987,
+  "expected_bounds_mm": [
+   155.9995455312615,
+   59.83404173513606,
+   9.949999900000002,
+   246.0,
+   100.95,
+   11.850000099999999
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P49_30_Protective_glass_52x36x2_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P49_30_Protective_glass_52x36x2_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 3744.0,
+  "expected_bounds_mm": [
+   11.930042999999998,
+   4.5,
+   28.45,
+   63.930043,
+   40.5,
+   30.45
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P50_31_TFT_M2x5_1_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P50_31_TFT_M2x5_1_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.464556250923636,
+  "expected_bounds_mm": [
+   6.930042999999998,
+   6.5,
+   21.3,
+   10.930042999999998,
+   10.5,
+   27.9
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P51_31_TFT_M2x5_2_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P51_31_TFT_M2x5_2_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.464556250923636,
+  "expected_bounds_mm": [
+   6.930042999999998,
+   34.5,
+   21.3,
+   10.930042999999998,
+   38.5,
+   27.9
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P52_31_TFT_M2x5_3_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P52_31_TFT_M2x5_3_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.46455625092367,
+  "expected_bounds_mm": [
+   64.930043,
+   6.5,
+   21.3,
+   68.930043,
+   10.5,
+   27.9
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "P53_31_TFT_M2x5_4_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/P53_31_TFT_M2x5_4_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33.46455625092365,
+  "expected_bounds_mm": [
+   64.930043,
+   34.5,
+   21.3,
+   68.930043,
+   38.5,
+   27.9
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Glass_spacer_52x36x1_RevI",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Glass_spacer_52x36x1_RevI_RevI.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Glass_spacer_52x36x1_RevI_RevI.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 171.99999999999977,
+  "expected_bounds_mm": [
+   -26.000000100000005,
+   -18.000000100000005,
+   -1.0000000397205465e-07,
+   26.000000100000005,
+   18.000000100000005,
+   1.000000100000004
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "J_33_Upper_retainer_M2x5_3_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.step",
+  "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 36.44170506835226,
+  "expected_bounds_mm": [
+   36.6,
+   63.300000000000004,
+   11.7,
+   40.4,
+   67.10000000000001,
+   18.7
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "J_33_Upper_retainer_M2x5_4_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.step",
+  "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 36.44170506835228,
+  "expected_bounds_mm": [
+   73.1,
+   63.300000000000004,
+   11.7,
+   76.9,
+   67.10000000000001,
+   18.7
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "LIB_Cable_tie_100x2p5_REFERENCE_RevJ",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_Cable_tie_100x2p5_REFERENCE_RevJ_RevJ_FinalFit.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_Cable_tie_100x2p5_REFERENCE_RevJ_RevJ_FinalFit.SLDPRT",
+  "category": "library",
+  "assembly": false,
+  "expected_volume_mm3": 260.0,
+  "expected_bounds_mm": [
+   0.0,
+   -2.0,
+   0.0,
+   100.0,
+   2.0,
+   3.0
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": true
+ },
+ {
+  "name": "N_01_Upper_case_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_01_Upper_case_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_01_Upper_case_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 70231.39360804507,
+  "expected_bounds_mm": [
+   -4.336808689942e-16,
+   0.0,
+   -3.552713678801e-15,
+   155.86008628271,
+   70.0,
+   30.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_02_Lower_cover_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_02_Lower_cover_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_02_Lower_cover_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 33585.10099414956,
+  "expected_bounds_mm": [
+   6.323374999994691e-05,
+   -0.24950191420000026,
+   -4.5,
+   155.86002304896,
+   70.2495019142,
+   2.000000000000008
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_03_Carrier_RevF",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_03_Carrier_RevF.step",
+  "native": "05_SOLIDWORKS/Parts/N_03_Carrier_RevF.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 5687.0725565558405,
+  "expected_bounds_mm": [
+   4.0,
+   9.5,
+   5.0,
+   74.0,
+   63.5,
+   8.815000099999999
+  ],
+  "expected_solids": 9,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_03a_Carrier_RevF_sockets_J1_J2",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_03a_Carrier_RevF_sockets_J1_J2.step",
+  "native": "05_SOLIDWORKS/Parts/N_03a_Carrier_RevF_sockets_J1_J2.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 1652.5083733333583,
+  "expected_bounds_mm": [
+   43.86999999999999,
+   11.230000000000004,
+   3.494999999999962,
+   69.27000000000001,
+   51.870000000000005,
+   15.095000000000006
+  ],
+  "expected_solids": 2,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_03b_Carrier_RevF_XH_J3_J7",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_03b_Carrier_RevF_XH_J3_J7.step",
+  "native": "05_SOLIDWORKS/Parts/N_03b_Carrier_RevF_XH_J3_J7.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 1389.6012324854255,
+  "expected_bounds_mm": [
+   6.055000000000007,
+   16.044999999995657,
+   -1.1850000000000125,
+   58.95500000000435,
+   55.964999999999996,
+   8.315000000004686
+  ],
+  "expected_solids": 5,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_04_WeAct_envelope_RevM",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_04_WeAct_envelope_RevM.step",
+  "native": "05_SOLIDWORKS/Parts/N_04_WeAct_envelope_RevM.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 5985.938400000002,
+  "expected_bounds_mm": [
+   43.87,
+   4.5,
+   15.2,
+   69.27,
+   65.5,
+   20.3
+  ],
+  "expected_solids": 4,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_10_Relay_FC65_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_10_Relay_FC65_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_10_Relay_FC65_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 22690.059485709706,
+  "expected_bounds_mm": [
+   76.6,
+   30.025,
+   1.9999998999999997,
+   126.6,
+   63.025,
+   26.0
+  ],
+  "expected_solids": 171,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_22_TPS54560_RevK",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_22_TPS54560_RevK.step",
+  "native": "05_SOLIDWORKS/Parts/N_22_TPS54560_RevK.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 2524.0947345003265,
+  "expected_bounds_mm": [
+   80.25,
+   4.35,
+   19.865,
+   120.25,
+   24.35,
+   28.5
+  ],
+  "expected_solids": 18,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_32_ESP32_retainer_RevM",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_32_ESP32_retainer_RevM.step",
+  "native": "05_SOLIDWORKS/Parts/N_32_ESP32_retainer_RevM.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 272.68101866746696,
+  "expected_bounds_mm": [
+   36.5,
+   53.0,
+   13.7,
+   77.0,
+   67.2,
+   15.2
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_1_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_1_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.3634708882098,
+  "expected_bounds_mm": [
+   1.25,
+   1.25,
+   -7.0,
+   5.75,
+   5.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_2_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_2_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_2_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.36347088820628,
+  "expected_bounds_mm": [
+   150.11008628271,
+   1.25,
+   -7.0,
+   154.61008628271,
+   5.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_3_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_3_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_3_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.36347088820982,
+  "expected_bounds_mm": [
+   1.25,
+   64.25,
+   -7.0,
+   5.75,
+   68.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_4_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_4_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_4_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.36347088820628,
+  "expected_bounds_mm": [
+   140.61008628271,
+   64.25,
+   -7.0,
+   145.11008628271,
+   68.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_5_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_5_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_5_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.36347088820979,
+  "expected_bounds_mm": [
+   75.75,
+   1.25,
+   -7.0,
+   80.25,
+   5.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_37_Lower_cover_M2p5x8_6_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_37_Lower_cover_M2p5x8_6_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_6_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 64.36347088820979,
+  "expected_bounds_mm": [
+   75.75,
+   64.25,
+   -7.0,
+   80.25,
+   68.75,
+   1.5
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_38_Relay_M3x6_1_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_38_Relay_M3x6_1_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_38_Relay_M3x6_1_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 99.43140748611674,
+  "expected_bounds_mm": [
+   76.85,
+   29.770000000000003,
+   20.0,
+   82.35,
+   35.27,
+   28.4
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_38_Relay_M3x6_2_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_38_Relay_M3x6_2_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_38_Relay_M3x6_2_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 99.43140748611673,
+  "expected_bounds_mm": [
+   76.85,
+   57.77,
+   20.0,
+   82.35,
+   63.27,
+   28.4
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_38_Relay_M3x6_3_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_38_Relay_M3x6_3_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_38_Relay_M3x6_3_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 99.43140748611674,
+  "expected_bounds_mm": [
+   120.85,
+   29.770000000000003,
+   20.0,
+   126.35,
+   35.27,
+   28.4
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_38_Relay_M3x6_4_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_38_Relay_M3x6_4_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/N_38_Relay_M3x6_4_RevO.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 99.43140748611671,
+  "expected_bounds_mm": [
+   120.85,
+   57.77,
+   20.0,
+   126.35,
+   63.27,
+   28.4
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H01_POWER_IN_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H01_POWER_IN_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H01_POWER_IN_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 591.802861560049,
+  "expected_bounds_mm": [
+   123.4,
+   11.854613621593233,
+   8.4,
+   149.89004574071006,
+   64.7155417528,
+   16.00617313093315
+  ],
+  "expected_solids": 10,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H02_58V_BRANCH_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H02_58V_BRANCH_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H02_58V_BRANCH_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 165.6937323538856,
+  "expected_bounds_mm": [
+   125.0,
+   17.794623657700154,
+   10.075337899554725,
+   137.77781100786657,
+   52.35,
+   19.95
+  ],
+  "expected_solids": 11,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H03_DCDC_INPUT_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H03_DCDC_INPUT_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H03_DCDC_INPUT_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 562.4826195287374,
+  "expected_bounds_mm": [
+   81.3,
+   8.4,
+   9.05,
+   142.09039002519197,
+   64.38984644346256,
+   26.9
+  ],
+  "expected_solids": 18,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H04_5V_CARRIER_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H04_5V_CARRIER_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H04_5V_CARRIER_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 212.77702831026517,
+  "expected_bounds_mm": [
+   63.97176580422,
+   8.7,
+   0.85,
+   118.9,
+   21.65,
+   26.9
+  ],
+  "expected_solids": 14,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H05_HEATER_OUT_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H05_HEATER_OUT_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H05_HEATER_OUT_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 107.70096839118669,
+  "expected_bounds_mm": [
+   125.0,
+   45.349999999999994,
+   9.054068541179475,
+   140.11075503568895,
+   64.88265576335345,
+   19.95
+  ],
+  "expected_solids": 8,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H06_TFT_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H06_TFT_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H06_TFT_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 285.70230404213294,
+  "expected_bounds_mm": [
+   9.174999999999999,
+   7.674999999999999,
+   1.0750000000000002,
+   26.10396549201255,
+   30.325,
+   22.9
+  ],
+  "expected_solids": 49,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H07_SENSOR_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H07_SENSOR_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H07_SENSOR_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 89.89755347976994,
+  "expected_bounds_mm": [
+   4.99067518742367,
+   49.97266879685605,
+   1.0750000000000002,
+   14.31384033475792,
+   64.92500000000001,
+   16.025
+  ],
+  "expected_solids": 21,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H08_KEYS_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H08_KEYS_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H08_KEYS_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 171.588677839436,
+  "expected_bounds_mm": [
+   17.975,
+   49.075,
+   1.0750000000000002,
+   41.425,
+   64.92500000000001,
+   22.9
+  ],
+  "expected_solids": 28,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "WIRE_H09_RELAY_CTRL_RevO",
+  "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H09_RELAY_CTRL_RevO.step",
+  "native": "05_SOLIDWORKS/Parts/WIRE_H09_RELAY_CTRL_RevO.SLDPRT",
+  "category": "harness",
+  "assembly": true,
+  "expected_volume_mm3": 83.74016185550538,
+  "expected_bounds_mm": [
+   63.98142756151564,
+   40.775,
+   1.0750000000000002,
+   76.5,
+   52.025,
+   19.525
+  ],
+  "expected_solids": 21,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 181.04691318050277,
+  "expected_bounds_mm": [
+   -2.4500000000000015,
+   -9.2,
+   -3.400000000000149,
+   4.950000000000001,
+   2.3,
+   6.1000000000000005
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 230.47807983875526,
+  "expected_bounds_mm": [
+   -2.4500000000000015,
+   -9.200000000000001,
+   -3.400000000000149,
+   7.450000000000001,
+   2.3,
+   6.1000000000000005
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 278.2517464970077,
+  "expected_bounds_mm": [
+   -2.4500000000000015,
+   -9.200000000000001,
+   -3.400000000000149,
+   9.95,
+   2.3,
+   6.1000000000000005
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 469.34641313001805,
+  "expected_bounds_mm": [
+   -2.4500000000000015,
+   -9.200000000000003,
+   -3.400000000000149,
+   19.95,
+   2.3,
+   6.1000000000000005
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ }
+]

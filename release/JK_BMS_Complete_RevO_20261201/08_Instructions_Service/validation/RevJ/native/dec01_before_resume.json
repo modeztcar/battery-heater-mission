@@ -1,0 +1,299 @@
+{
+  "_hint": "swx_docs lists open documents; swx_open opens one (background). swx_bom / swx_mass_properties / swx_interference are the analysis verbs; swx_find_files searches disk without needing SOLIDWORKS open. `launch` reports any launch in flight (stage, route, routes already tried); `solidworks.responding` / `.privateMemoryMB` / `.handles` are read WITHOUT COM, so they still answer when SOLIDWORKS is wedged.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "abAvailable": true,
+  "bridgeVersion": "0.11.4",
+  "com": {
+    "attached": true,
+    "busy": false,
+    "hostPid": 17736,
+    "openDocs": 0,
+    "processId": 20716,
+    "running": true,
+    "version": "30.5.0"
+  },
+  "durationMs": 804,
+  "error": "",
+  "launch": {
+    "_hint": "No launch has been attempted by this bridge. swx_start begins one.",
+    "crashRecovery": "off",
+    "inFlight": false,
+    "preferredRoute": null,
+    "routesAvailable": [
+      "shellExecute",
+      "powershell",
+      "explorer",
+      "cmdStart"
+    ]
+  },
+  "memory": {
+    "commitAvailableMb": 6882,
+    "commitLimitMb": 24146,
+    "commitUsedMb": 17264,
+    "commitUsedPercent": 71.5,
+    "largestHolders": "msedgewebview2.exe 1.4 GB (29 processes), chrome.exe 1.2 GB (31 processes), Spotify.exe 0.8 GB (7 processes), SLDWORKS.exe 0.7 GB, Mattermost.exe 0.4 GB (10 processes)",
+    "physicalAvailableMb": 1724,
+    "physicalTotalMb": 16142,
+    "pressure": "ok",
+    "pressureWhy": [],
+    "readOnly": "Facts, read-only. The bridge never closes, stops or kills a process that is not SOLIDWORKS, whatever it holds — report the largest holders to the user and let them decide. The only memory the bridge returns itself is a SOLIDWORKS session it started, with no documents open (swx_stop, then swx_start).",
+    "rule": "critical: commit available under 8 % of the limit or under 4 GB; high: under 15 %, or SOLIDWORKS over sessionBudgetMb (SWX_SW_MEMORY_BUDGET_MB). Verbs that create or load geometry are refused at critical (low_commit_memory).",
+    "sessionBudgetMb": 6144,
+    "sessionBudgetSource": "default",
+    "solidworks": {
+      "handles": 17444,
+      "overBudget": false,
+      "pid": 20716,
+      "privateMb": 695
+    },
+    "topImages": [
+      {
+        "name": "msedgewebview2.exe",
+        "privateMb": 1478,
+        "processes": 29
+      },
+      {
+        "name": "chrome.exe",
+        "privateMb": 1220,
+        "processes": 31
+      },
+      {
+        "name": "Spotify.exe",
+        "privateMb": 830,
+        "processes": 7
+      },
+      {
+        "name": "SLDWORKS.exe",
+        "privateMb": 695,
+        "processes": 1
+      },
+      {
+        "name": "Mattermost.exe",
+        "privateMb": 408,
+        "processes": 10
+      }
+    ],
+    "topProcesses": [
+      {
+        "name": "SLDWORKS.exe",
+        "pid": 20716,
+        "privateMb": 695
+      },
+      {
+        "name": "msedgewebview2.exe",
+        "pid": 28768,
+        "privateMb": 494
+      },
+      {
+        "name": "Spotify.exe",
+        "pid": 27724,
+        "privateMb": 366
+      },
+      {
+        "name": "Spotify.exe",
+        "pid": 10204,
+        "privateMb": 245
+      },
+      {
+        "name": "msedgewebview2.exe",
+        "pid": 1056,
+        "privateMb": 179
+      }
+    ]
+  },
+  "mock": false,
+  "orphanedSelftestDocuments": null,
+  "output": "{\"_hint\":\"swx_docs lists open documents; swx_open opens one (background). swx_bom / swx_mass_properties / swx_interference are the analysis verbs; swx_find_files searches disk without needing SOLIDWORKS open. `launch` reports any launch in flight (stage, route, routes already tried); `solidworks.responding` / `.privateMemoryMB` / `.handles` are read WITHOUT COM, so they still answer when SOLIDWORKS is wedged.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"abAvailable\":true,\"bridgeVersion\":\"0.11.4\",\"com\":{\"attached\":true,\"busy\":false,\"hostPid\":17736,\"openDocs\":0,\"processId\":20716,\"running\":true,\"version\":\"30.5.0\"},\"launch\":{\"_hint\":\"No launch has been attempted by this bridge. swx_start begins one.\",\"crashRecovery\":\"off\",\"inFlight\":false,\"preferredRoute\":null,\"routesAvailable\":[\"shellExecute\",\"powershell\",\"explorer\",\"cmdStart\"]},\"memory\":{\"commitAvailableMb\":6882,\"commitLimitMb\":24146,\"commitUsedMb\":17264,\"commitUsedPercent\":71.5,\"largestHolders\":\"msedgewebview2.exe 1.4 GB (29 processes), chrome.exe 1.2 GB (31 processes), Spotify.exe 0.8 GB (7 processes), SLDWORKS.exe 0.7 GB, Mattermost.exe 0.4 GB (10 processes)\",\"physicalAvailableMb\":1724,\"physicalTotalMb\":16142,\"pressure\":\"ok\",\"pressureWhy\":[],\"readOnly\":\"Facts, read-only. The bridge never closes, stops or kills a process that is not SOLIDWORKS, whatever it holds — report the largest holders to the user and let them decide. The only memory the bridge returns itself is a SOLIDWORKS session it started, with no documents open (swx_stop, then swx_start).\",\"rule\":\"critical: commit available under 8 % of the limit or under 4 GB; high: under 15 %, or SOLIDWORKS over sessionBudgetMb (SWX_SW_MEMORY_BUDGET_MB). Verbs that create or load geometry are refused at critical (low_commit_memory).\",\"sessionBudgetMb\":6144,\"sessionBudgetSource\":\"default\",\"solidworks\":{\"handles\":17444,\"overBudget\":false,\"pid\":20716,\"privateMb\":695},\"topImages\":[{\"name\":\"msedgewebview2.exe\",\"privateMb\":1478,\"processes\":29},{\"name\":\"chrome.exe\",\"privateMb\":1220,\"processes\":31},{\"name\":\"Spotify.exe\",\"privateMb\":830,\"processes\":7},{\"name\":\"SLDWORKS.exe\",\"privateMb\":695,\"processes\":1},{\"name\":\"Mattermost.exe\",\"privateMb\":408,\"processes\":10}],\"topProcesses\":[{\"name\":\"SLDWORKS.exe\",\"pid\":20716,\"privateMb\":695},{\"name\":\"msedgewebview2.exe\",\"pid\":28768,\"privateMb\":494},{\"name\":\"Spotify.exe\",\"pid\":27724,\"privateMb\":366},{\"name\":\"Spotify.exe\",\"pid\":10204,\"privateMb\":245},{\"name\":\"msedgewebview2.exe\",\"pid\":1056,\"privateMb\":179}]},\"mock\":false,\"orphanedSelftestDocuments\":null,\"solidworks\":{\"canLaunchProgrammatically\":true,\"classicYears\":[2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027],\"cpuActiveSeconds\":24.96875,\"cpuFractionOfCore\":0.7,\"cpuSampleSeconds\":35.649,\"edition\":\"desktop\",\"exe\":\"C:\\\\Program Files\\\\SOLIDWORKS Corp\\\\SOLIDWORKS\\\\SLDWORKS.exe\",\"exhausted\":null,\"handles\":17429,\"hung\":false,\"hungNote\":null,\"installed\":true,\"launchRoute\":\"com\",\"mainHwnd\":984812,\"majorVersion\":30,\"memoryAdvisory\":null,\"memoryDeltaMB\":4,\"memoryRising\":true,\"notRespondingForSeconds\":null,\"openDocs\":0,\"platform\":\"windows\",\"privateMemoryMB\":695,\"processCount\":1,\"processId\":20716,\"processes\":[{\"createdAt\":1796106076,\"image\":\"SLDWORKS.exe\",\"pid\":20716,\"ppid\":17868}],\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evidence\":[{\"signal\":\"StartupProcessCompleted\",\"value\":true},{\"launchBaseline\":null,\"logLastWrittenSecondsAgo\":131,\"marker\":null,\"markerOffset\":null,\"readFromOffset\":0,\"rewrittenSinceBaseline\":null,\"signal\":\"performanceLog\",\"verdict\":\"platformAddInNotLoaded\"},{\"anchor\":\"firstSeenYoung\",\"attachedSecondsAgo\":146,\"required\":20,\"satisfied\":true,\"signal\":\"settleAfterAttach\"}],\"performanceLog\":{\"lengthAtFirstSight\":4055,\"shape\":{\"headersInTail\":1,\"lengthNow\":5108,\"model\":\"rewrittenPerStart\"},\"shrankSinceFirstSight\":false,\"verdict\":\"platformAddInNotLoaded\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 131s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"processCreatedAt\":1796106076,\"processId\":20716,\"readinessTimedOut\":false,\"readsAllowed\":true,\"ready\":true,\"rule\":\"ready = this session's performance log (the text after its last start header, written since the process started) shows the start complete with COM not false; or COM true and the log quiet 60 s after an on-demand add-in that is not the platform DLL, or quiet 60 s with the platform DLL never loaded (no marker is coming); or COM true with no log at all. A log still being written holds COM's true; a log not tied to this session never lets COM decide alone. Unverifiable sessions allow read verbs after the grace; never document commands.\",\"running\":true,\"secondsSinceFirstSeen\":145,\"startupProcessCompleted\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 131s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"ready\":true,\"registryVersions\":[\"SOLIDWORKS 2017\",\"SOLIDWORKS 2018\",\"SOLIDWORKS 2019\",\"SOLIDWORKS 2020\",\"SOLIDWORKS 2021\",\"SOLIDWORKS 2022\",\"SOLIDWORKS 2023\",\"SOLIDWORKS 2024\",\"SOLIDWORKS 2025\",\"SOLIDWORKS 2026\",\"SOLIDWORKS 2027\",\"SOLIDWORKS CAM\",\"SOLIDWORKS Electrical\",\"SOLIDWORKS Inspection Addin\"],\"registryYears\":[2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027],\"reportedProcessBasis\":\"the process COM is attached to\",\"responding\":true,\"running\":true,\"sessionHistory\":{\"advisory\":true,\"basis\":\"the bridge did not watch this session from its start, so a document may have come and gone unseen\",\"everHadDocument\":null,\"note\":\"MEASURED 2026-10-01: a session that has never held a document quit without help at ~25 s old but DECLINED ExitApp at 50 s, 130 s, 150 s and 8 min old; swx_stop primes an EMPTY session whose ExitApp was declined (userAuthorized, no blocking dialog) and asks once more — whatever this history says, which is advisory.\",\"observations\":[{\"atMs\":1796106219720,\"count\":0,\"source\":\"readinessPoll\"},{\"atMs\":1796106255116,\"count\":0,\"source\":\"readinessPoll\"}],\"processCreatedAt\":1796106076,\"processId\":20716},\"shortcut\":null,\"startedAt\":1796106076,\"verdict\":\"responding\",\"verdictAdvice\":\"SOLIDWORKS is answering; nothing is wrong with the message loop.\",\"versionSupport\":{\"lacks\":[],\"majorVersion\":30,\"revision\":\"30.5.0\",\"supported\":true,\"supportedFrom\":2021,\"tested\":false,\"testedOn\":[2026,2021],\"year\":2022},\"visibleDialogs\":0,\"workingSetMB\":742},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":120,\"userPresence\":{\"active\":false,\"foreground\":{\"pid\":14136,\"title\":\"WhatsApp\"},\"foregroundIsSolidworks\":false,\"idleSeconds\":177,\"idleThresholdSecs\":120,\"rule\":\"active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session.\"},\"userWrites\":\"disabled\",\"visualize\":{\"hwnd\":null,\"pid\":null,\"running\":false,\"waitingOn\":null},\"windowEtiquette\":\"background\"}",
+  "schemaVersion": 1,
+  "solidworks": {
+    "canLaunchProgrammatically": true,
+    "classicYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "cpuActiveSeconds": 24.96875,
+    "cpuFractionOfCore": 0.7,
+    "cpuSampleSeconds": 35.649,
+    "edition": "desktop",
+    "exe": "C:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\SLDWORKS.exe",
+    "exhausted": null,
+    "handles": 17429,
+    "hung": false,
+    "hungNote": null,
+    "installed": true,
+    "launchRoute": "com",
+    "mainHwnd": 984812,
+    "majorVersion": 30,
+    "memoryAdvisory": null,
+    "memoryDeltaMB": 4,
+    "memoryRising": true,
+    "notRespondingForSeconds": null,
+    "openDocs": 0,
+    "platform": "windows",
+    "privateMemoryMB": 695,
+    "processCount": 1,
+    "processId": 20716,
+    "processes": [
+      {
+        "createdAt": 1796106076,
+        "image": "SLDWORKS.exe",
+        "pid": 20716,
+        "ppid": 17868
+      }
+    ],
+    "readiness": {
+      "basedOn": [
+        "alreadyReadyThisSession"
+      ],
+      "evidence": [
+        {
+          "signal": "StartupProcessCompleted",
+          "value": true
+        },
+        {
+          "launchBaseline": null,
+          "logLastWrittenSecondsAgo": 131,
+          "marker": null,
+          "markerOffset": null,
+          "readFromOffset": 0,
+          "rewrittenSinceBaseline": null,
+          "signal": "performanceLog",
+          "verdict": "platformAddInNotLoaded"
+        },
+        {
+          "anchor": "firstSeenYoung",
+          "attachedSecondsAgo": 146,
+          "required": 20,
+          "satisfied": true,
+          "signal": "settleAfterAttach"
+        }
+      ],
+      "performanceLog": {
+        "lengthAtFirstSight": 4055,
+        "shape": {
+          "headersInTail": 1,
+          "lengthNow": 5108,
+          "model": "rewrittenPerStart"
+        },
+        "shrankSinceFirstSight": false,
+        "verdict": "platformAddInNotLoaded",
+        "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 131s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+      },
+      "processCreatedAt": 1796106076,
+      "processId": 20716,
+      "readinessTimedOut": false,
+      "readsAllowed": true,
+      "ready": true,
+      "rule": "ready = this session's performance log (the text after its last start header, written since the process started) shows the start complete with COM not false; or COM true and the log quiet 60 s after an on-demand add-in that is not the platform DLL, or quiet 60 s with the platform DLL never loaded (no marker is coming); or COM true with no log at all. A log still being written holds COM's true; a log not tied to this session never lets COM decide alone. Unverifiable sessions allow read verbs after the grace; never document commands.",
+      "running": true,
+      "secondsSinceFirstSeen": 145,
+      "startupProcessCompleted": true,
+      "state": "ready",
+      "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 7 LOAD_ADDIN line(s) and no startup activity for 131s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+    },
+    "ready": true,
+    "registryVersions": [
+      "SOLIDWORKS 2017",
+      "SOLIDWORKS 2018",
+      "SOLIDWORKS 2019",
+      "SOLIDWORKS 2020",
+      "SOLIDWORKS 2021",
+      "SOLIDWORKS 2022",
+      "SOLIDWORKS 2023",
+      "SOLIDWORKS 2024",
+      "SOLIDWORKS 2025",
+      "SOLIDWORKS 2026",
+      "SOLIDWORKS 2027",
+      "SOLIDWORKS CAM",
+      "SOLIDWORKS Electrical",
+      "SOLIDWORKS Inspection Addin"
+    ],
+    "registryYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "reportedProcessBasis": "the process COM is attached to",
+    "responding": true,
+    "running": true,
+    "sessionHistory": {
+      "advisory": true,
+      "basis": "the bridge did not watch this session from its start, so a document may have come and gone unseen",
+      "everHadDocument": null,
+      "note": "MEASURED 2026-10-01: a session that has never held a document quit without help at ~25 s old but DECLINED ExitApp at 50 s, 130 s, 150 s and 8 min old; swx_stop primes an EMPTY session whose ExitApp was declined (userAuthorized, no blocking dialog) and asks once more — whatever this history says, which is advisory.",
+      "observations": [
+        {
+          "atMs": 1796106219720,
+          "count": 0,
+          "source": "readinessPoll"
+        },
+        {
+          "atMs": 1796106255116,
+          "count": 0,
+          "source": "readinessPoll"
+        }
+      ],
+      "processCreatedAt": 1796106076,
+      "processId": 20716
+    },
+    "shortcut": null,
+    "startedAt": 1796106076,
+    "verdict": "responding",
+    "verdictAdvice": "SOLIDWORKS is answering; nothing is wrong with the message loop.",
+    "versionSupport": {
+      "lacks": [],
+      "majorVersion": 30,
+      "revision": "30.5.0",
+      "supported": true,
+      "supportedFrom": 2021,
+      "tested": false,
+      "testedOn": [
+        2026,
+        2021
+      ],
+      "year": 2022
+    },
+    "visibleDialogs": 0,
+    "workingSetMB": 742
+  },
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 120,
+  "userPresence": {
+    "active": false,
+    "foreground": {
+      "pid": 14136,
+      "title": "WhatsApp"
+    },
+    "foregroundIsSolidworks": false,
+    "idleSeconds": 177,
+    "idleThresholdSecs": 120,
+    "rule": "active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session."
+  },
+  "userWrites": "disabled",
+  "visualize": {
+    "hwnd": null,
+    "pid": null,
+    "running": false,
+    "waitingOn": null
+  },
+  "windowEtiquette": "background"
+}

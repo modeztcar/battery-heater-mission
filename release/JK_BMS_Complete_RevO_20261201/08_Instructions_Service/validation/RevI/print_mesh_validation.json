@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_Upper_case_RevI.stl",
+    "watertight": true,
+    "boundaryAndNonManifoldEdges": 0,
+    "volumeMm3": 55718.12735800512,
+    "faces": 13264,
+    "method": "VTK STLReader with exact vertex merge and FeatureEdges"
+  },
+  {
+    "file": "02_Lower_cover_RevI.stl",
+    "watertight": true,
+    "boundaryAndNonManifoldEdges": 0,
+    "volumeMm3": 34974.18280829137,
+    "faces": 3486,
+    "method": "VTK STLReader with exact vertex merge and FeatureEdges"
+  },
+  {
+    "file": "09_Button_cradle_RevD.stl",
+    "watertight": true,
+    "boundaryAndNonManifoldEdges": 0,
+    "volumeMm3": 357.28993554742806,
+    "faces": 568,
+    "method": "VTK STLReader with exact vertex merge and FeatureEdges"
+  },
+  {
+    "file": "29_TPS54560_tray_Lplus0p5_RevI.stl",
+    "watertight": true,
+    "boundaryAndNonManifoldEdges": 0,
+    "volumeMm3": 1506.063292371274,
+    "faces": 36,
+    "method": "VTK STLReader with exact vertex merge and FeatureEdges"
+  },
+  {
+    "file": "Glass_spacer_52x36x1_RevI.stl",
+    "watertight": true,
+    "boundaryAndNonManifoldEdges": 0,
+    "volumeMm3": 172.00000000000279,
+    "faces": 32,
+    "method": "VTK STLReader with exact vertex merge and FeatureEdges"
+  }
+]

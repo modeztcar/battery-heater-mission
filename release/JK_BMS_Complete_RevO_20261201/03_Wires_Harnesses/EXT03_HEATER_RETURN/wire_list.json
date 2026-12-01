@@ -1,0 +1,40 @@
+[
+  {
+    "id": "EXT03_HEATER_RETURN-01",
+    "harness": "EXT03_HEATER_RETURN",
+    "net": "GND",
+    "from": "XT60E-M / − зовні",
+    "to": "До нагрівача / −",
+    "color": "black",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 101.5,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 105,
+    "inside_case": false,
+    "cut_note": "Зовнішній оглядовий відрізок; довжину до нагрівача виміряти",
+    "points_mm": [
+      [
+        156.3600862827185,
+        60.712967424,
+        10.9
+      ],
+      [
+        179,
+        70,
+        10.9
+      ],
+      [
+        218,
+        100,
+        10.9
+      ],
+      [
+        246,
+        100,
+        10.9
+      ]
+    ]
+  }
+]

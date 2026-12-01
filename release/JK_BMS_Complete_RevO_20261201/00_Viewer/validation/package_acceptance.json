@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "selectableElements": 112,
+  "shoppingRows": 56,
+  "nativeComponents": 75,
+  "nativeFixedComponents": 75,
+  "sourceNativeModels": 107,
+  "updatedNativeModels": 36,
+  "reusedNativeModels": 71,
+  "packAndGoFiles": 151,
+  "geometryPairChecks": 68,
+  "printedStlParts": 5,
+  "xlsxImages": 56,
+  "pdfPages": 16,
+  "pdfLinks": 56,
+  "pathsChecked": 2505,
+  "nativeAssemblySha256": "f95898277abfea09f5980cc9bee31d5835922a0d9241a132f9fc6492dbc0bbb4",
+  "nativeRelocationTest": "PASS",
+  "externalRuntimeDependencies": [],
+  "physicalFitAndBenchTests": "not_performed"
+}

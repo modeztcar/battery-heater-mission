@@ -1,0 +1,11 @@
+{
+  "58V_branch_to_COM_and_NTC": true,
+  "NTC_feeds_TPS_VIN": true,
+  "5V_feeds_relay_module_and_ESP_diode": true,
+  "diode_to_ESP_5V": true,
+  "GPIO24_to_IN": true,
+  "relay_NO_to_NC_thermostat": true,
+  "thermostat_to_heater": true,
+  "common_return": true,
+  "heater_not_on_5V": true
+}

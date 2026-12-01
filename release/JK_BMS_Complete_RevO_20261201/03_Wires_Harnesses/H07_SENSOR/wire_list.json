@@ -1,0 +1,131 @@
+[
+ {
+  "id": "H07_SENSOR-01",
+  "harness": "H07_SENSOR",
+  "net": "GND",
+  "from": "J5.1 (XHP-3)",
+  "to": "PG7-3 / TS1 GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.3,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    9.01,
+    61.01,
+    2.0
+   ],
+   [
+    7.0,
+    64.4,
+    1.6
+   ],
+   [
+    7.0,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    54.1,
+    15.5
+   ],
+   [
+    5.5,
+    50.1,
+    15.5
+   ]
+  ]
+ },
+ {
+  "id": "H07_SENSOR-02",
+  "harness": "H07_SENSOR",
+  "net": "ONEWIRE",
+  "from": "J5.2 (XHP-3)",
+  "to": "PG7-3 / TS1 ONEWIRE",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.4,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    11.51,
+    61.01,
+    2.0
+   ],
+   [
+    8.1,
+    64.4,
+    1.6
+   ],
+   [
+    8.1,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    55.0,
+    15.5
+   ],
+   [
+    5.5,
+    51.0,
+    15.5
+   ]
+  ]
+ },
+ {
+  "id": "H07_SENSOR-03",
+  "harness": "H07_SENSOR",
+  "net": "+3V3",
+  "from": "J5.3 (XHP-3)",
+  "to": "PG7-3 / TS1 +3V3",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.8,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    14.01,
+    61.01,
+    2.0
+   ],
+   [
+    9.2,
+    64.4,
+    1.6
+   ],
+   [
+    9.2,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    55.9,
+    15.5
+   ],
+   [
+    5.5,
+    51.9,
+    15.5
+   ]
+  ]
+ }
+]

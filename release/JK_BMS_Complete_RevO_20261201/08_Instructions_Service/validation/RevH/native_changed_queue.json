@@ -1,0 +1,308 @@
+[
+  {
+    "name": "P10_11_PG7_1_Detailed_RevH",
+    "source": "05_SOLIDWORKS/STEP_Sources/P10_11_PG7_1_Detailed_RevH_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P10_11_PG7_1_Detailed_RevH_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 3020.4836436105047,
+    "expected_bounds_mm": [
+      149.86008628,
+      20.75,
+      5.800304746155609,
+      179.86008628,
+      37.25,
+      23.12081282184439
+    ],
+    "expected_solids": 5
+  },
+  {
+    "name": "P11_11_PG7_2_Detailed_RevH",
+    "source": "05_SOLIDWORKS/STEP_Sources/P11_11_PG7_2_Detailed_RevH_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P11_11_PG7_2_Detailed_RevH_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 3020.4836436105047,
+    "expected_bounds_mm": [
+      149.86008628,
+      37.25,
+      5.800304746155609,
+      179.86008628,
+      53.75,
+      23.12081282184439
+    ],
+    "expected_solids": 5
+  },
+  {
+    "name": "P12_11_PG7_3_Detailed_RevH",
+    "source": "05_SOLIDWORKS/STEP_Sources/P12_11_PG7_3_Detailed_RevH_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P12_11_PG7_3_Detailed_RevH_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 3020.483643610505,
+    "expected_bounds_mm": [
+      -24.0,
+      42.75,
+      6.839745962155611,
+      6.0,
+      59.25,
+      24.16025403784439
+    ],
+    "expected_solids": 5
+  },
+  {
+    "name": "P13_12_Cable_1_D5",
+    "source": "05_SOLIDWORKS/STEP_Sources/P13_12_Cable_1_D5_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 396.6422236734797,
+    "expected_bounds_mm": [
+      179.86008628,
+      26.499999899999995,
+      11.9999999,
+      203.36,
+      34.820941373909804,
+      17.0000001
+    ],
+    "expected_solids": 2
+  },
+  {
+    "name": "P14_12_Cable_2_D5",
+    "source": "05_SOLIDWORKS/STEP_Sources/P14_12_Cable_2_D5_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 388.84336086077343,
+    "expected_bounds_mm": [
+      179.86008628,
+      41.07654089802504,
+      11.9999999,
+      203.36,
+      48.0000001,
+      17.0000001
+    ],
+    "expected_solids": 2
+  },
+  {
+    "name": "P15_12_Cable_3_D5",
+    "source": "05_SOLIDWORKS/STEP_Sources/P15_12_Cable_3_D5_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 422.15151282612874,
+    "expected_bounds_mm": [
+      -45.5,
+      48.5,
+      13.0,
+      -24.0,
+      53.5,
+      18.0
+    ],
+    "expected_solids": 1
+  },
+  {
+    "name": "P16_13_KLS5-254-2_Holder",
+    "source": "05_SOLIDWORKS/STEP_Sources/P16_13_KLS5-254-2_Holder_FitRevH.step",
+    "native": "05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 3024.912828822352,
+    "expected_bounds_mm": [
+      126.96008628271849,
+      4.417762801171978,
+      5.22295447696599,
+      164.0600862827185,
+      20.41776280117602,
+      23.698163091034008
+    ],
+    "expected_solids": 4
+  },
+  {
+    "name": "P18_14_XT60E_M_Detailed_RevH",
+    "source": "05_SOLIDWORKS/STEP_Sources/P18_14_XT60E_M_Detailed_RevH_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P18_14_XT60E_M_Detailed_RevH_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 826.0471577325377,
+    "expected_bounds_mm": [
+      151.26008628,
+      54.71296742399998,
+      0.9100000000000001,
+      162.86008628,
+      66.712967424,
+      28.09
+    ],
+    "expected_solids": 1
+  },
+  {
+    "name": "P19_14_XT60E_M_male_contacts",
+    "source": "05_SOLIDWORKS/STEP_Sources/P19_14_XT60E_M_male_contacts_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P19_14_XT60E_M_male_contacts_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 237.7800650916983,
+    "expected_bounds_mm": [
+      146.26008618,
+      58.61296427288126,
+      8.799999900000001,
+      162.16008638,
+      62.81297057511874,
+      20.200000100000004
+    ],
+    "expected_solids": 2
+  },
+  {
+    "name": "P22_16_XT90_pair_Detailed_RevH",
+    "source": "05_SOLIDWORKS/STEP_Sources/P22_16_XT90_pair_Detailed_RevH_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P22_16_XT90_pair_Detailed_RevH_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 4451.634409592254,
+    "expected_bounds_mm": [
+      201.36008627999644,
+      27.297999063697098,
+      8.989899409908842,
+      256.28591916930003,
+      48.7020009363029,
+      20.010100590091156
+    ],
+    "expected_solids": 6
+  },
+  {
+    "name": "P43_24_SK1_KSD9700_NC_external",
+    "source": "05_SOLIDWORKS/STEP_Sources/P43_24_SK1_KSD9700_NC_external_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevH.SLDPRT",
+    "category": "placed_part",
+    "assembly": true,
+    "expected_volume_mm3": 551.823892818282,
+    "expected_bounds_mm": [
+      212.0,
+      76.25,
+      12.0,
+      232.0,
+      83.75,
+      15.7
+    ],
+    "expected_solids": 1
+  },
+  {
+    "name": "LIB_KLS5-254-2_Holder",
+    "source": "05_SOLIDWORKS/STEP_Sources/LIB_KLS5-254-2_Holder_FitRevH.step",
+    "native": "05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "category": "library_part",
+    "assembly": false,
+    "expected_volume_mm3": 3024.912828822353,
+    "expected_bounds_mm": [
+      -28.900000000000006,
+      -8.000000000002021,
+      -9.23760430703401,
+      8.2,
+      8.00000000000202,
+      9.237604307034008
+    ],
+    "expected_solids": 4
+  },
+  {
+    "name": "LIB_PG7_cable_gland",
+    "source": "05_SOLIDWORKS/STEP_Sources/LIB_PG7_cable_gland_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevH.SLDPRT",
+    "category": "library_part",
+    "assembly": false,
+    "expected_volume_mm3": 3020.4836436105047,
+    "expected_bounds_mm": [
+      -8.25,
+      -8.66025403784439,
+      0.0,
+      8.25,
+      8.660254037844389,
+      30.0
+    ],
+    "expected_solids": 5
+  },
+  {
+    "name": "LIB_XT60E_M",
+    "source": "05_SOLIDWORKS/STEP_Sources/LIB_XT60E_M_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/LIB_XT60E_M_RevH.SLDPRT",
+    "category": "library_part",
+    "assembly": false,
+    "expected_volume_mm3": 1063.8284355726298,
+    "expected_bounds_mm": [
+      -13.59,
+      -6.000000000000002,
+      -13.600000099999999,
+      13.59,
+      6.000000000000024,
+      3.000000000000001
+    ],
+    "expected_solids": 3
+  },
+  {
+    "name": "LIB_XT90_pair_REFERENCE",
+    "source": "05_SOLIDWORKS/STEP_Sources/LIB_XT90_pair_REFERENCE_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevH.SLDPRT",
+    "category": "library_part",
+    "assembly": false,
+    "expected_volume_mm3": 4451.634409592236,
+    "expected_bounds_mm": [
+      -5.510100590091159,
+      -10.7020009363029,
+      -4.225832889303584,
+      5.510100590091155,
+      10.7020009363029,
+      50.699999999999996
+    ],
+    "expected_solids": 6
+  },
+  {
+    "name": "WIRE_EXT02_THERMAL",
+    "source": "05_SOLIDWORKS/STEP_Sources/WIRE_EXT02_THERMAL_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT02_THERMAL_RevH.SLDPRT",
+    "category": "harness",
+    "assembly": true,
+    "expected_volume_mm3": 314.9396617559421,
+    "expected_bounds_mm": [
+      162.39144043200065,
+      59.886594734742566,
+      12.899999900000001,
+      246.0,
+      96.9500001,
+      19.04998907762269
+    ],
+    "expected_solids": 2
+  },
+  {
+    "name": "WIRE_EXT03_HEATER_RETURN",
+    "source": "05_SOLIDWORKS/STEP_Sources/WIRE_EXT03_HEATER_RETURN_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT03_HEATER_RETURN_RevH.SLDPRT",
+    "category": "harness",
+    "assembly": true,
+    "expected_volume_mm3": 271.339933218179,
+    "expected_bounds_mm": [
+      162.38628636719974,
+      59.88955158578065,
+      9.949999900000002,
+      246.0,
+      100.95,
+      11.850000099999999
+    ],
+    "expected_solids": 1
+  },
+  {
+    "name": "WIRE_H05_HEATER_OUT",
+    "source": "05_SOLIDWORKS/STEP_Sources/WIRE_H05_HEATER_OUT_RevH.step",
+    "native": "05_SOLIDWORKS/Parts/WIRE_H05_HEATER_OUT_RevH.SLDPRT",
+    "category": "harness",
+    "assembly": true,
+    "expected_volume_mm3": 130.2172687685387,
+    "expected_bounds_mm": [
+      124.50254680881604,
+      45.32830809674886,
+      6.706863085307015,
+      146.96861556009142,
+      65.82283156285061,
+      19.01983251308367
+    ],
+    "expected_solids": 2
+  }
+]

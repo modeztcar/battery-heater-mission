@@ -9,7 +9,8 @@ Relay (flipped in RevK) and DC/DC (flipped) terminal positions are the RevJ ones
 the same 180 deg flip used to lay the modules into their pockets.
 Input power wires (H01, battery side) are AWG14 as decided by the owner.
 
-Run: ~/Workspace/patyx/.venv/bin/python -I tools/harness_revn.py
+Run: ~/Workspace/patyx/.venv/bin/python -I tools/harness_revn.py [RevN|RevO]
+RevO: case/cover RevO, relay on M3 bosses 2.5 mm lower (tools/revo_case_cover.py).
 """
 import csv
 import json
@@ -26,7 +27,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import revl_upper_case as L  # noqa: E402
 
 ROOT = L.ROOT
-OUT = ROOT / "design/RevN/harness"
+REV = sys.argv[1] if len(sys.argv) > 1 else "RevN"
+OUT = ROOT / f"design/{REV}/harness"
+RELAY_DZ = -2.5 if REV == "RevO" else 0.0
 PINS = json.loads((ROOT / "design/RevM/xh_pins_case.json").read_text())
 Z_PLUG = 2.0            # wire exit height of an XHP housing under the board (board bottom at Z=5)
 PLUG = 4.5              # XHP housing beyond the header courtyard entry edge (same zone as the RevM check)
@@ -35,7 +38,7 @@ OD = {"14": 3.2, "20": 1.9, "24": 1.3, "26": 1.05}
 
 def relay(p):            # RevJ relay frame -> RevK (flipped onto the pocket floor)
     x, y, z = p
-    return (x, 92.5 - y, 31.6 - z)
+    return (x, 92.5 - y, 31.6 - z + RELAY_DZ)
 
 
 def dcdc(p):             # RevJ TPS54560 frame -> RevK; pads are soldered on the component side (Z 26.9)
@@ -167,14 +170,18 @@ def tube(pts, d):
     return cq.Compound.makeCompound(parts)
 
 
+CASE = {"RevN": ("RevM/01_Upper_case_RevM.step", "RevM/02_Lower_cover_RevM.step", "RevK/10_Relay_FC65_RevK_placed.step"),
+        "RevO": ("RevO/01_Upper_case_RevO.step", "RevO/02_Lower_cover_RevO.step", "RevO/parts_STEP/10_Relay_FC65_RevO.step")}[REV]
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     P = L.PARTS
     R = ROOT / "design"
     solids = {
-        "case": L.load(R / "RevM/01_Upper_case_RevM.step"), "cover": L.load(R / "RevM/02_Lower_cover_RevM.step"),
+        "case": L.load(R / CASE[0]), "cover": L.load(R / CASE[1]),
         "board": L.load(R / "RevM/parts_STEP/03_Carrier_RevF.step"), "sockets": L.load(R / "RevM/parts_STEP/03a_Carrier_RevF_sockets_J1_J2.step"),
-        "relay": L.load(R / "RevK/10_Relay_FC65_RevK_placed.step"), "dcdc": L.load(R / "RevK/22_TPS54560_RevK_placed.step"),
+        "relay": L.load(R / CASE[2]), "dcdc": L.load(R / "RevK/22_TPS54560_RevK_placed.step"),
         "esp32": L.load(R / "RevM/parts_STEP/04_WeAct_envelope_RevM.step"), "retainer": L.load(R / "RevM/parts_STEP/32_ESP32_retainer_RevM.step"),
         "tft": L.load(P / "05_TFT_GMT02002_58x28_RevI.step"), "cradle": L.load(P / "09_Button_cradle_RevD.step"),
         "ntc": L.load(P / "25_RT1_MF72_5D13_5ohm_5A.step"), "xt60": L.load(P / "14_XT60E_M_Inside_RevI.step"),
@@ -202,15 +209,15 @@ def main():
                        "AWG": w["awg"], "outer_diameter_mm": OD[w["awg"]], "route_mm": round(r, 1), "service_allowance_mm": w["service"],
                        "termination_allowance_total_mm": w["term"], "cut_length_mm": cut, "inside_case": True,
                        "cut_note": w["note"], "points_mm": [list(p) for p in w["pts"]]})
-    with open(OUT / "Wire_lengths_inside_RevN.csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open(OUT / f"Wire_lengths_inside_{REV}.csv", "w", newline="", encoding="utf-8-sig") as f:
         cw = csv.writer(f)
         cw.writerow(["id", "harness", "net", "from", "to", "color", "AWG", "route_mm", "service_allowance_mm",
                      "termination_allowance_total_mm", "cut_length_mm", "cut_note"])
         cw.writerows(rows)
-    (OUT / "wire_routes_RevN.json").write_text(json.dumps(routes, ensure_ascii=False, indent=1), encoding="utf-8")
-    (OUT / "length_summary_RevN.json").write_text(json.dumps(
+    (OUT / f"wire_routes_{REV}.json").write_text(json.dumps(routes, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / f"length_summary_{REV}.json").write_text(json.dumps(
         {"internal_wires": len(W), "cut_totals_mm_by_AWG": tot, "collisions": len(by),
-         "note": "RevN: case RevM, carrier RevF (JST XH side entry, bottom side). Estimates with service loops; fit before cutting."},
+         "note": f"{REV}: case {CASE[0].split('/')[0]}, relay {CASE[2]}, carrier RevF (JST XH side entry, bottom side). Estimates with service loops; fit before cutting."},
         ensure_ascii=False, indent=1), encoding="utf-8")
     for r in rows:
         print(f"  {r[0]:<22} AWG{r[6]:<3} route {r[7]:>6} -> cut {r[10]} mm")
@@ -224,7 +231,7 @@ def main():
         harn.setdefault(w["harness"], []).append(t)
         cq.exporters.export(cq.Workplane().add(t), str(OUT / "stl" / f"{w['id']}.stl"), tolerance=0.05, angularTolerance=0.3)
     for h, ts in harn.items():
-        cq.exporters.export(cq.Workplane().add(cq.Compound.makeCompound(ts)), str(OUT / "step" / f"WIRE_{h}_RevN.step"))
+        cq.exporters.export(cq.Workplane().add(cq.Compound.makeCompound(ts)), str(OUT / "step" / f"WIRE_{h}_{REV}.step"))
     print("harness STEP:", len(harn), "wire STL:", len(W))
 
 

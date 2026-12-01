@@ -1,0 +1,40 @@
+{
+  "_hint": "Default (copy:false) is a real Save As: the OPEN document is now this file and carries this name. copy:true writes the file and leaves the open document exactly as it was — that is what swx_export does for every neutral format. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.4 %), 3.4 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bytes": 3106903,
+  "copy": false,
+  "doc": {
+    "config": "Default",
+    "dirty": true,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\RevJ_UpperMount_20261201\\JK_BMS_RevJ_Wired.SLDASM",
+    "title": "JK_BMS_RevJ_Wired.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 15676,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 3514,
+    "commitUsedPercent": 85.4,
+    "largestHolders": "msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2220
+  },
+  "output": "{\"_hint\":\"Default (copy:false) is a real Save As: the OPEN document is now this file and carries this name. copy:true writes the file and leaves the open document exactly as it was — that is what swx_export does for every neutral format. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.4 %), 3.4 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bytes\":3106903,\"copy\":false,\"doc\":{\"config\":\"Default\",\"dirty\":true,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\RevJ_UpperMount_20261201\\\\JK_BMS_RevJ_Wired.SLDASM\",\"title\":\"JK_BMS_RevJ_Wired.SLDASM\",\"type\":\"assembly\"},\"memoryPressure\":{\"commitAvailableMb\":3514,\"commitUsedPercent\":85.4,\"largestHolders\":\"msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2220},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 232s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"savedAs\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\RevJ_UpperMount_20261201\\\\JK_BMS_RevJ_Wired.SLDASM\",\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":420}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 232s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "savedAs": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\RevJ_UpperMount_20261201\\JK_BMS_RevJ_Wired.SLDASM",
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 420
+}

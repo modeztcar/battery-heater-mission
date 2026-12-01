@@ -1,0 +1,34 @@
+{
+  "_hint": "The COM host reported an error. If SOLIDWORKS is showing a modal dialog, dismiss it (or ask the user to) and retry; swx_status shows whether SOLIDWORKS is running and attached at all. The host process is restarted automatically on the next verb. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.2 %), 3.5 GB available. SOLIDWORKS holds 2.1 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.1 GB, chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_reportIssues": "THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \"<one-line symptom>\" --category bug-report --body \"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "detail": null,
+  "durationMs": 38265,
+  "error": "'GetOpenDocumentByName' did not return an object, so '.GetComponentCount' has nothing to run on",
+  "errorCode": null,
+  "hostError": null,
+  "memoryPressure": {
+    "commitAvailableMb": 3585,
+    "commitUsedPercent": 85.2,
+    "largestHolders": "msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.1 GB, chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2137
+  },
+  "output": "{\"_hint\":\"The COM host reported an error. If SOLIDWORKS is showing a modal dialog, dismiss it (or ask the user to) and retry; swx_status shows whether SOLIDWORKS is running and attached at all. The host process is restarted automatically on the next verb. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.2 %), 3.5 GB available. SOLIDWORKS holds 2.1 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.1 GB, chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_reportIssues\":\"THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \\\"<one-line symptom>\\\" --category bug-report --body \\\"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\\\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"detail\":null,\"error\":\"'GetOpenDocumentByName' did not return an object, so '.GetComponentCount' has nothing to run on\",\"errorCode\":null,\"hostError\":null,\"memoryPressure\":{\"commitAvailableMb\":3585,\"commitUsedPercent\":85.2,\"largestHolders\":\"msedgewebview2.exe 2.3 GB (29 processes), SLDWORKS.exe 2.1 GB, chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2137},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 260s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":false,\"timeoutSeconds\":120}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 260s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "error",
+  "statusVerb": "swx_status",
+  "success": false,
+  "timeoutSeconds": 120
+}

@@ -1,0 +1,174 @@
+[
+ {
+  "id": "H08_KEYS-01",
+  "harness": "H08_KEYS",
+  "net": "GND",
+  "from": "J7.1 (XHP-4)",
+  "to": "SW1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 52.1,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 90,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    20.5,
+    61.01,
+    2.0
+   ],
+   [
+    18.5,
+    64.4,
+    1.6
+   ],
+   [
+    18.5,
+    64.4,
+    20.5
+   ],
+   [
+    40.9,
+    49.6,
+    20.5
+   ],
+   [
+    40.9,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-02",
+  "harness": "H08_KEYS",
+  "net": "BTN_UP",
+  "from": "J7.2 (XHP-4)",
+  "to": "SW1 / BTN_UP",
+  "color": "green",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 48.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 85,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    23.0,
+    61.01,
+    2.0
+   ],
+   [
+    20.1,
+    64.4,
+    1.6
+   ],
+   [
+    20.1,
+    64.4,
+    20.5
+   ],
+   [
+    37.4,
+    49.6,
+    20.5
+   ],
+   [
+    37.4,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-03",
+  "harness": "H08_KEYS",
+  "net": "BTN_DOWN",
+  "from": "J7.3 (XHP-4)",
+  "to": "SW1 / BTN_DOWN",
+  "color": "blue",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 45.6,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 85,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    25.5,
+    61.01,
+    2.0
+   ],
+   [
+    21.7,
+    64.4,
+    1.6
+   ],
+   [
+    21.7,
+    64.4,
+    20.5
+   ],
+   [
+    33.9,
+    49.6,
+    20.5
+   ],
+   [
+    33.9,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-04",
+  "harness": "H08_KEYS",
+  "net": "BTN_OK",
+  "from": "J7.4 (XHP-4)",
+  "to": "SW1 / BTN_OK",
+  "color": "white",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 43.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    28.0,
+    61.01,
+    2.0
+   ],
+   [
+    23.3,
+    64.4,
+    1.6
+   ],
+   [
+    23.3,
+    64.4,
+    20.5
+   ],
+   [
+    30.4,
+    49.6,
+    20.5
+   ],
+   [
+    30.4,
+    49.6,
+    22.9
+   ]
+  ]
+ }
+]

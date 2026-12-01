@@ -1,0 +1,13 @@
+{
+  "components": 75,
+  "volumeMm3": 178333.8041049602,
+  "boundsMm": [
+    -110.0,
+    -0.24980319550358726,
+    -5.0,
+    256.28591916930003,
+    100.95,
+    31.5
+  ],
+  "note": "Source CAD volumes; native translation tolerance is checked independently"
+}

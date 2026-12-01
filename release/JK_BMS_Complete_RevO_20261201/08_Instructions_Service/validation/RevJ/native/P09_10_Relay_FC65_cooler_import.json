@@ -1,0 +1,33 @@
+{
+  "_hint": "The COM host reported an error. If SOLIDWORKS is showing a modal dialog, dismiss it (or ask the user to) and retry; swx_status shows whether SOLIDWORKS is running and attached at all. The host process is restarted automatically on the next verb.",
+  "_reportIssues": "THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \"<one-line symptom>\" --category bug-report --body \"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)",
+  "_timeoutHint": "ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "detail": "GetDocumentCount returned nothing",
+  "durationMs": 184962,
+  "error": "the import may or may not have completed: SOLIDWORKS stopped reporting how many documents are open. Check swx_docs before retrying — retrying blind could import the file twice.",
+  "errorCode": null,
+  "hostError": null,
+  "memoryOverride": {
+    "commit": "25.6 GB of 27.6 GB committed (92.6 %), 2.0 GB available",
+    "overridden": true,
+    "pressure": "critical",
+    "reason": "Оновлення RevJ за прямим запитом власника: корпус PG7 Ø12, внутрішній XT60, TFT 58×28, скло 52×36 і подовжена ніша DC/DC, тільки нові файли. Власник окремо дозволив оновлення RevJ попри поточний брак committed-пам’яті."
+  },
+  "output": "{\"_hint\":\"The COM host reported an error. If SOLIDWORKS is showing a modal dialog, dismiss it (or ask the user to) and retry; swx_status shows whether SOLIDWORKS is running and attached at all. The host process is restarted automatically on the next verb.\",\"_reportIssues\":\"THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \\\"<one-line symptom>\\\" --category bug-report --body \\\"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\\\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)\",\"_timeoutHint\":\"ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"detail\":\"GetDocumentCount returned nothing\",\"error\":\"the import may or may not have completed: SOLIDWORKS stopped reporting how many documents are open. Check swx_docs before retrying — retrying blind could import the file twice.\",\"errorCode\":null,\"hostError\":null,\"memoryOverride\":{\"commit\":\"25.6 GB of 27.6 GB committed (92.6 %), 2.0 GB available\",\"overridden\":true,\"pressure\":\"critical\",\"reason\":\"Оновлення RevJ за прямим запитом власника: корпус PG7 Ø12, внутрішній XT60, TFT 58×28, скло 52×36 і подовжена ніша DC/DC, тільки нові файли. Власник окремо дозволив оновлення RevJ попри поточний брак committed-пам’яті.\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 9 LOAD_ADDIN line(s) and no startup activity for 10110s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":false,\"timeoutSeconds\":420}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 9 LOAD_ADDIN line(s) and no startup activity for 10110s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "error",
+  "statusVerb": "swx_status",
+  "success": false,
+  "timeoutSeconds": 420
+}

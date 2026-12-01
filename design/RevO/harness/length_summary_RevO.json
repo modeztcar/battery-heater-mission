@@ -1,0 +1,11 @@
+{
+ "internal_wires": 28,
+ "cut_totals_mm_by_AWG": {
+  "14": 120,
+  "20": 530,
+  "24": 250,
+  "26": 1340
+ },
+ "collisions": 0,
+ "note": "RevO: case RevO, relay RevO/parts_STEP/10_Relay_FC65_RevO.step, carrier RevF (JST XH side entry, bottom side). Estimates with service loops; fit before cutting."
+}

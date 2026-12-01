@@ -1,0 +1,106 @@
+[
+ {
+  "id": "H02_58V_BRANCH-01",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "FU1 / вихід",
+  "to": "SP_58V",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 9.6,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 35,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    137,
+    18.5,
+    14.46
+   ],
+   [
+    134,
+    22,
+    12
+   ],
+   [
+    131,
+    25,
+    11
+   ]
+  ]
+ },
+ {
+  "id": "H02_58V_BRANCH-02",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "SP_58V",
+  "to": "K1 COM",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 31.0,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    131,
+    25,
+    11
+   ],
+   [
+    129,
+    40,
+    15
+   ],
+   [
+    128.2,
+    51.4,
+    19.0
+   ],
+   [
+    125,
+    51.4,
+    19.0
+   ]
+  ]
+ },
+ {
+  "id": "H02_58V_BRANCH-03",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "SP_58V",
+  "to": "RT1 / вхід",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 12.8,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 35,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    131,
+    25,
+    11
+   ],
+   [
+    133.7,
+    30,
+    14
+   ],
+   [
+    133.7,
+    35,
+    18
+   ]
+  ]
+ }
+]

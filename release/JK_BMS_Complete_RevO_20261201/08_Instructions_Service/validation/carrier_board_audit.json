@@ -1,0 +1,498 @@
+{
+  "pin_net_unchanged": true,
+  "copper_unchanged": true,
+  "models": [
+    {
+      "ref": "J2",
+      "model": "${KIPRJMOD}/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/PinSocket_1x16_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "R5",
+      "model": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/R_0805_2012Metric.step"
+    },
+    {
+      "ref": "R4",
+      "model": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/R_0805_2012Metric.step"
+    },
+    {
+      "ref": "J7",
+      "model": "${KIPRJMOD}/../3d-models/JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical.step"
+    },
+    {
+      "ref": "C3",
+      "model": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/C_0805_2012Metric.step"
+    },
+    {
+      "ref": "R2",
+      "model": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/R_0805_2012Metric.step"
+    },
+    {
+      "ref": "J5",
+      "model": "${KIPRJMOD}/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step"
+    },
+    {
+      "ref": "D1",
+      "model": "${KIPRJMOD}/../3d-models/D_SMA.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/D_SMA.step"
+    },
+    {
+      "ref": "J1",
+      "model": "${KIPRJMOD}/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/PinSocket_1x16_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "J6",
+      "model": "${KIPRJMOD}/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step"
+    },
+    {
+      "ref": "J4",
+      "model": "${KIPRJMOD}/../3d-models/JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical.step"
+    },
+    {
+      "ref": "J3",
+      "model": "${KIPRJMOD}/../3d-models/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step"
+    },
+    {
+      "ref": "R1",
+      "model": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/R_0805_2012Metric.step"
+    },
+    {
+      "ref": "C2",
+      "model": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/C_0805_2012Metric.step"
+    },
+    {
+      "ref": "C1",
+      "model": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+      "exists": true,
+      "file": "electronics/Carrier_RevD/3d-models/C_0805_2012Metric.step"
+    }
+  ],
+  "footprints": [
+    {
+      "ref": "J2",
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "pos": [
+        "at",
+        "78.86",
+        "51.5"
+      ],
+      "pads": {
+        "1": "/GND",
+        "2": "unconnected-(J2-TX0-Pad2)",
+        "3": "unconnected-(J2-RX0-Pad3)",
+        "4": "/RELAY_IN",
+        "5": "/BTN_OK",
+        "6": "unconnected-(J2-NC_GPIO15-Pad6)",
+        "7": "unconnected-(J2-GPIO27-Pad7)",
+        "8": "/TFT_DC",
+        "9": "/TFT_RST",
+        "10": "unconnected-(J2-NC-Pad10)",
+        "11": "unconnected-(J2-GPIO28-Pad11)",
+        "12": "/GND",
+        "13": "unconnected-(J2-GPIO14_USB_DP-Pad13)",
+        "14": "unconnected-(J2-GPIO13_USB_DM-Pad14)",
+        "15": "/GND",
+        "16": "unconnected-(J2-NC-Pad16)"
+      }
+    },
+    {
+      "ref": "R5",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "pos": [
+        "at",
+        "84",
+        "72"
+      ],
+      "pads": {
+        "1": "/MOSI_MCU",
+        "2": "/TFT_MOSI"
+      }
+    },
+    {
+      "ref": "R4",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "pos": [
+        "at",
+        "84",
+        "67"
+      ],
+      "pads": {
+        "1": "/SCK_MCU",
+        "2": "/TFT_SCK"
+      }
+    },
+    {
+      "ref": "J7",
+      "footprint": "Carrier:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical",
+      "pos": [
+        "at",
+        "94",
+        "94"
+      ],
+      "pads": {
+        "1": "/GND",
+        "2": "/BTN_UP",
+        "3": "/BTN_DOWN",
+        "4": "/BTN_OK"
+      }
+    },
+    {
+      "ref": "H3",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "pos": [
+        "at",
+        "87",
+        "100"
+      ],
+      "pads": {
+        "": ""
+      }
+    },
+    {
+      "ref": "C3",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "pos": [
+        "at",
+        "91",
+        "69",
+        "90"
+      ],
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    {
+      "ref": "R2",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "pos": [
+        "at",
+        "109",
+        "88",
+        "90"
+      ],
+      "pads": {
+        "1": "/RELAY_IN",
+        "2": "/GND"
+      }
+    },
+    {
+      "ref": "J5",
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "pos": [
+        "at",
+        "96",
+        "79"
+      ],
+      "pads": {
+        "1": "/GND",
+        "2": "/ONEWIRE",
+        "3": "/+3V3"
+      }
+    },
+    {
+      "ref": "D1",
+      "footprint": "Carrier:D_SMA",
+      "pos": [
+        "at",
+        "105",
+        "71.5"
+      ],
+      "pads": {
+        "1": "/+5V_WEACT",
+        "2": "/+5V_IN"
+      }
+    },
+    {
+      "ref": "J1",
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "pos": [
+        "at",
+        "56",
+        "51.5"
+      ],
+      "pads": {
+        "1": "/+3V3",
+        "2": "unconnected-(J1-EN-Pad2)",
+        "3": "unconnected-(J1-GPIO2-Pad3)",
+        "4": "unconnected-(J1-GPIO3-Pad4)",
+        "5": "/BTN_UP",
+        "6": "/ONEWIRE",
+        "7": "/SCK_MCU",
+        "8": "unconnected-(J1-GPIO7-Pad8)",
+        "9": "/MOSI_MCU",
+        "10": "/BTN_DOWN",
+        "11": "/TFT_CS",
+        "12": "unconnected-(J1-GPIO26-Pad12)",
+        "13": "unconnected-(J1-GPIO25-Pad13)",
+        "14": "/+5V_WEACT",
+        "15": "/GND",
+        "16": "unconnected-(J1-NC-Pad16)"
+      }
+    },
+    {
+      "ref": "J6",
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "pos": [
+        "at",
+        "114",
+        "78",
+        "-90"
+      ],
+      "pads": {
+        "1": "/+5V_IN",
+        "2": "/GND",
+        "3": "/RELAY_IN"
+      }
+    },
+    {
+      "ref": "J4",
+      "footprint": "Carrier:JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical",
+      "pos": [
+        "at",
+        "97",
+        "66"
+      ],
+      "pads": {
+        "1": "/GND",
+        "2": "/+3V3",
+        "3": "/TFT_SCK",
+        "4": "/TFT_MOSI",
+        "5": "/TFT_RST",
+        "6": "/TFT_DC",
+        "7": "/TFT_CS",
+        "8": "unconnected-(J4-NC8-Pad8)"
+      }
+    },
+    {
+      "ref": "H1",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "pos": [
+        "at",
+        "97",
+        "54"
+      ],
+      "pads": {
+        "": ""
+      }
+    },
+    {
+      "ref": "H2",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "pos": [
+        "at",
+        "116",
+        "54"
+      ],
+      "pads": {
+        "": ""
+      }
+    },
+    {
+      "ref": "J3",
+      "footprint": "Carrier:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "pos": [
+        "at",
+        "104",
+        "57"
+      ],
+      "pads": {
+        "1": "/+5V_IN",
+        "2": "/GND"
+      }
+    },
+    {
+      "ref": "R1",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "pos": [
+        "at",
+        "92",
+        "76",
+        "90"
+      ],
+      "pads": {
+        "1": "/+3V3",
+        "2": "/ONEWIRE"
+      }
+    },
+    {
+      "ref": "C2",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "pos": [
+        "at",
+        "92",
+        "81",
+        "90"
+      ],
+      "pads": {
+        "1": "/+3V3",
+        "2": "/GND"
+      }
+    },
+    {
+      "ref": "C1",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "pos": [
+        "at",
+        "96",
+        "72.5",
+        "90"
+      ],
+      "pads": {
+        "1": "/+5V_WEACT",
+        "2": "/GND"
+      }
+    },
+    {
+      "ref": "H4",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "pos": [
+        "at",
+        "116",
+        "100"
+      ],
+      "pads": {
+        "": ""
+      }
+    }
+  ],
+  "pads": {
+    "J2": {
+      "1": "/GND",
+      "2": "unconnected-(J2-TX0-Pad2)",
+      "3": "unconnected-(J2-RX0-Pad3)",
+      "4": "/RELAY_IN",
+      "5": "/BTN_OK",
+      "6": "unconnected-(J2-NC_GPIO15-Pad6)",
+      "7": "unconnected-(J2-GPIO27-Pad7)",
+      "8": "/TFT_DC",
+      "9": "/TFT_RST",
+      "10": "unconnected-(J2-NC-Pad10)",
+      "11": "unconnected-(J2-GPIO28-Pad11)",
+      "12": "/GND",
+      "13": "unconnected-(J2-GPIO14_USB_DP-Pad13)",
+      "14": "unconnected-(J2-GPIO13_USB_DM-Pad14)",
+      "15": "/GND",
+      "16": "unconnected-(J2-NC-Pad16)"
+    },
+    "R5": {
+      "1": "/MOSI_MCU",
+      "2": "/TFT_MOSI"
+    },
+    "R4": {
+      "1": "/SCK_MCU",
+      "2": "/TFT_SCK"
+    },
+    "J7": {
+      "1": "/GND",
+      "2": "/BTN_UP",
+      "3": "/BTN_DOWN",
+      "4": "/BTN_OK"
+    },
+    "H3": {
+      "": ""
+    },
+    "C3": {
+      "1": "/+3V3",
+      "2": "/GND"
+    },
+    "R2": {
+      "1": "/RELAY_IN",
+      "2": "/GND"
+    },
+    "J5": {
+      "1": "/GND",
+      "2": "/ONEWIRE",
+      "3": "/+3V3"
+    },
+    "D1": {
+      "1": "/+5V_WEACT",
+      "2": "/+5V_IN"
+    },
+    "J1": {
+      "1": "/+3V3",
+      "2": "unconnected-(J1-EN-Pad2)",
+      "3": "unconnected-(J1-GPIO2-Pad3)",
+      "4": "unconnected-(J1-GPIO3-Pad4)",
+      "5": "/BTN_UP",
+      "6": "/ONEWIRE",
+      "7": "/SCK_MCU",
+      "8": "unconnected-(J1-GPIO7-Pad8)",
+      "9": "/MOSI_MCU",
+      "10": "/BTN_DOWN",
+      "11": "/TFT_CS",
+      "12": "unconnected-(J1-GPIO26-Pad12)",
+      "13": "unconnected-(J1-GPIO25-Pad13)",
+      "14": "/+5V_WEACT",
+      "15": "/GND",
+      "16": "unconnected-(J1-NC-Pad16)"
+    },
+    "J6": {
+      "1": "/+5V_IN",
+      "2": "/GND",
+      "3": "/RELAY_IN"
+    },
+    "J4": {
+      "1": "/GND",
+      "2": "/+3V3",
+      "3": "/TFT_SCK",
+      "4": "/TFT_MOSI",
+      "5": "/TFT_RST",
+      "6": "/TFT_DC",
+      "7": "/TFT_CS",
+      "8": "unconnected-(J4-NC8-Pad8)"
+    },
+    "H1": {
+      "": ""
+    },
+    "H2": {
+      "": ""
+    },
+    "J3": {
+      "1": "/+5V_IN",
+      "2": "/GND"
+    },
+    "R1": {
+      "1": "/+3V3",
+      "2": "/ONEWIRE"
+    },
+    "C2": {
+      "1": "/+3V3",
+      "2": "/GND"
+    },
+    "C1": {
+      "1": "/+5V_WEACT",
+      "2": "/GND"
+    },
+    "H4": {
+      "": ""
+    }
+  },
+  "segments_vias": 292
+}

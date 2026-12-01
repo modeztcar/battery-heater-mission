@@ -1,0 +1,4 @@
+-Oz
+-fno-unwind-tables
+-fno-asynchronous-unwind-tables
+-include jk_build_config.h

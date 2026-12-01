@@ -1,0 +1,57 @@
+{
+  "_hint": "SI units: kg, m^3, m^2, m. Mass is only as good as the material assignment — a 0 or default density means no material is set on the model, so report the density alongside the mass. MEMORY CRITICAL: 23.9 GB of 26.6 GB committed (89.9 %), 2.7 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "boundingBox": null,
+  "centerOfMass": [
+    0.08252774952919927,
+    0.036117988689154744,
+    0.012858577566694711
+  ],
+  "centerOfMassMm": [
+    82.52775,
+    36.117989,
+    12.858578
+  ],
+  "density": 1000.0000000000008,
+  "densityKgM3": 1000.0000000000008,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\RevH_Final_20261129\\JK_BMS_RevH_Wired.SLDASM",
+    "title": "JK_BMS_RevH_Wired.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 3601,
+  "error": "",
+  "massG": 169.46858145401254,
+  "massKg": 0.16946858145401253,
+  "materialName": null,
+  "memoryPressure": {
+    "commitAvailableMb": 2757,
+    "commitUsedPercent": 89.9,
+    "largestHolders": "SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3249
+  },
+  "output": "{\"_hint\":\"SI units: kg, m^3, m^2, m. Mass is only as good as the material assignment — a 0 or default density means no material is set on the model, so report the density alongside the mass. MEMORY CRITICAL: 23.9 GB of 26.6 GB committed (89.9 %), 2.7 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"boundingBox\":null,\"centerOfMass\":[0.08252774952919927,0.036117988689154744,0.012858577566694711],\"centerOfMassMm\":[82.52775,36.117989,12.858578],\"density\":1000.0000000000008,\"densityKgM3\":1000.0000000000008,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\RevH_Final_20261129\\\\JK_BMS_RevH_Wired.SLDASM\",\"title\":\"JK_BMS_RevH_Wired.SLDASM\",\"type\":\"assembly\"},\"massG\":169.46858145401254,\"massKg\":0.16946858145401253,\"materialName\":null,\"memoryPressure\":{\"commitAvailableMb\":2757,\"commitUsedPercent\":89.9,\"largestHolders\":\"SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3249},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4271s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"surfaceAreaM2\":0.16675113562163796,\"surfaceAreaMm2\":166751.13562163795,\"timeoutSeconds\":120,\"volumeM3\":0.00016946858145401242,\"volumeMm3\":169468.58145401243}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4271s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "surfaceAreaM2": 0.16675113562163796,
+  "surfaceAreaMm2": 166751.13562163795,
+  "timeoutSeconds": 120,
+  "volumeM3": 0.00016946858145401242,
+  "volumeMm3": 169468.58145401243
+}

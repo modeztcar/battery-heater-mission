@@ -4,8 +4,11 @@ RevN = case RevM + carrier RevF + harness RevN (JST XH S#B-XH-A side entry on th
 length-checked wires, AWG14 input power), SOLIDWORKS sources at the latest geometry, procurement
 with prices (01.12.2026) and a separate PCB section, START_HERE.html with an assembly tab.
 
-Prerequisites: build_revm_release.py output, harness_revn.py, revn_assets.py.
-Run: <docs venv python with openpyxl/reportlab/Pillow> -I tools/build_revn_release.py
+RevO (argument RevO) = RevN + case/cover RevO: relay on 4x M3x6 into bosses instead of the sealant pocket,
+lower cover on 6x M2.5x8 without the leftover RevJ holes (tools/revo_case_cover.py, revo_previews.py).
+
+Prerequisites: build_revm_release.py output, harness_revn.py [REV], revn_assets.py [REV].
+Run: <docs venv python with openpyxl/reportlab/Pillow> -I tools/build_revn_release.py [RevN|RevO]
 """
 import csv
 import hashlib
@@ -20,21 +23,24 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_revm_release as B  # noqa: E402
 
 ROOT = B.ROOT
+REV = sys.argv[1] if len(sys.argv) > 1 else "RevN"
+CASE = {"RevN": "RevM", "RevO": "RevO"}[REV]          # case/cover revision inside the package
+RELAY = {"RevN": "10_Relay_FC65_RevK", "RevO": "10_Relay_FC65_RevO"}[REV]
 SRC = ROOT / "release/JK_BMS_Complete_RevM_20261201"
-OUT = ROOT / "release/JK_BMS_Complete_RevN_20261201"
-RN = ROOT / "design/RevN"
-REV, DATE, DATE_ISO = "RevN", "01.12.2026", "2026-12-01"
-KIT = "10_Комплект_RevN"
+OUT = ROOT / f"release/JK_BMS_Complete_{REV}_20261201"
+RN = ROOT / f"design/{REV}"
+DATE, DATE_ISO = "01.12.2026", "2026-12-01"
+KIT = f"10_Комплект_{REV}"
 B.REV, B.OUT = REV, OUT
 
 HARN = "03_Wires_Harnesses"
-PDF_USER = "08_Instructions_Service/Інструкція_з_користування_RevN_UA.pdf"
-PDF_SERVICE = "08_Instructions_Service/Сервісна_інструкція_RevN_UA.pdf"
-PDF_ASSEMBLY = "08_Instructions_Service/Складання_RevN_UA.pdf"
-PDF_HARNESS = f"{HARN}/Джгути_RevN_UA.pdf"
-XLSX = "09_Procurement_UA/JK_BMS_Закупівля_Україна_RevN.xlsx"
-PDF_PROC = "09_Procurement_UA/JK_BMS_Закупівля_Україна_RevN.pdf"
-STEP_ASM = "04_3D_Assembly_STEP/JK_BMS_RevN_Assembly.step"
+PDF_USER = f"08_Instructions_Service/Інструкція_з_користування_{REV}_UA.pdf"
+PDF_SERVICE = f"08_Instructions_Service/Сервісна_інструкція_{REV}_UA.pdf"
+PDF_ASSEMBLY = f"08_Instructions_Service/Складання_{REV}_UA.pdf"
+PDF_HARNESS = f"{HARN}/Джгути_{REV}_UA.pdf"
+XLSX = f"09_Procurement_UA/JK_BMS_Закупівля_Україна_{REV}.xlsx"
+PDF_PROC = f"09_Procurement_UA/JK_BMS_Закупівля_Україна_{REV}.pdf"
+STEP_ASM = f"04_3D_Assembly_STEP/JK_BMS_{REV}_Assembly.step"
 SEC_PCB, SEC_PRINT, SEC_BUY = "Друкована плата", "Друк і виготовлення", "Покупні компоненти"
 SECTIONS = [SEC_PCB, SEC_PRINT, SEC_BUY]
 
@@ -78,6 +84,7 @@ PRICES = {
     "P40": (0.81, "шт", 100, "smdua.in.ua", "https://smdua.in.ua/m2x5-d7985-a4_id246173", "склад 3400, поставка 20–30 дн.", "без ПДВ", ""),
     "P42": (73, "уп. 100 шт", 1, "vseplus.com", "https://vseplus.com/ua/product/kabelna-stazka-100h25mm-gt-100m-149560", "в наявності", "з ПДВ", "Попередній продавець — немає в наявності."),
     "P43": (1.70, "шт", 10, "mibox.com.ua", "https://mibox.com.ua/ru/vynt-sjh-m2x5-din-912-s-tsylyndrycheskoi-holovkoi-s-vnutrennym-shestyhrannykom-chernyi-ru", "в наявності", "з ПДВ", ""),
+    "P45": (1.70, "шт", 10, "mibox.com.ua", "https://mibox.com.ua/hvynt-sjh-m3x6-din-912-z-tsylindrychnoiu-holovkoiu-z-vnutrishnim-shestyhrannykom-chornyi-ua", "в наявності", "з ПДВ", "SJH M3×6 DIN 912, головка Ø5,5×3, сталь 8.8. Мінімальне замовлення на сайті 200 грн — разом з P38/P43."),
     "P44": (313, "туба 100 г", 1, "vseplus.com", "https://vseplus.com/ua/product/klej-germetik-kafuter-k-5931wl-608040", "в наявності", "з ПДВ", "Kafuter K-5931WL: безкислотний силікон, діелектрик."),
     "C01": (119, "набір", 1, "arduino.ua", "https://arduino.ua/prod1480-nabir-termoysadok-korotkih-328-sht", "в наявності", "з ПДВ", ""),
 }
@@ -103,8 +110,127 @@ COLOR_UA = {"black": "чорний", "red": "червоний", "yellow": "жо�
 
 
 def harness_rows():
-    with open(RN / "harness/Wire_lengths_inside_RevN.csv", encoding="utf-8-sig") as f:
+    with open(RN / f"harness/Wire_lengths_inside_{REV}.csv", encoding="utf-8-sig") as f:
         return list(csv.DictReader(f))
+
+
+# ------------------------------------------------------------------------------------ RevO changes
+# RevO: relay on 4x M3x6 into bosses (pocket filled), lower cover on 6x M2.5x8 without the old RevJ holes.
+RO = ROOT / "design/RevO"
+CASE_SWAP = {"01_Upper_case_RevM": "01_Upper_case_RevO", "02_Lower_cover_RevM": "02_Lower_cover_RevO",
+             "00_Fit_test_slice_RevM": "00_Fit_test_slice_RevO", "10_Relay_FC65_RevK": "10_Relay_FC65_RevO"} | \
+            {f"37_Lower_cover_M2p5x8_{i}_RevM": f"37_Lower_cover_M2p5x8_{i}_RevO" for i in range(1, 5)}
+
+
+def swap_names(text):
+    for a, b in CASE_SWAP.items():
+        text = text.replace(a, b)
+    return text
+
+
+def revo_procurement(out, by):
+    for r in out:
+        if r["id"] in ("P29", "P30"):
+            for k in ("files", "model"):
+                if r.get(k):
+                    r[k] = swap_names(r[k])
+        if r["id"] == "P29":
+            r["item"] = "Верхній корпус RevO: паз і засувки під плату, 4 бобишки M3 під реле, кишеня DC/DC"
+            r["mpn"] = "Upper case RevO"
+        if r["id"] == "P30":
+            r["item"] = "Нижня кришка RevO: 6 гвинтів, без зайвих отворів"
+            r["mpn"] = "Lower cover RevO"
+        if r["id"] == "P04":
+            r["note"] = (r.get("note", "") + " RevO: кріпиться 4× M3×6 (P45) у бобишки корпусу, без герметика.").strip()
+        if r["id"] == "P38a":
+            r["need"], r["buy"] = 6, 10
+            r["item"] = "Гвинт M2,5×8 для нижньої кришки RevO (6 шт.)"
+        if r["id"] == "P44":
+            r["note"] = (r.get("note", "") + " RevO: лише для DC/DC (реле — на гвинтах).").strip()
+    m3 = dict(by["P43"], id="P45", ref="K1", item="Гвинт M3×6 DIN912 для реле (4 шт.)", mpn="SJH M3×6 DIN 912",
+              need=4, buy=10, unit="шт.", model="04_3D_Assembly_STEP/parts_STEP/38_Relay_M3x6_1_RevO.step", files="",
+              note="Вкручується в пілотний отвір Ø2,5 бобишки (нарізає різьбу в пластику). Не перетягувати.")
+    out.append(m3)
+
+
+def revo_files(out):
+    """Swap print STLs, placed STEPs and images of the case, cover, relay and screws for RevO."""
+    for d in (out / "05_Print_STL", out / KIT / "1_Друк_STL"):
+        for old, new in CASE_SWAP.items():
+            if (d / f"{old}.stl").exists():
+                (d / f"{old}.stl").unlink()
+                B.put(RO / f"{new}.stl", d / f"{new}.stl")
+        for rd in d.glob("README*"):
+            rd.write_text(revo_print_readme(rd.read_text(encoding="utf-8")), encoding="utf-8")
+    ps = out / "04_3D_Assembly_STEP/parts_STEP"
+    for old in CASE_SWAP:
+        if (ps / f"{old}.step").exists():
+            (ps / f"{old}.step").unlink()
+    for p in (RO / "parts_STEP").glob("*RevO.step"):
+        B.put(p, ps / p.name)
+    for p in (RO / "images").glob("revo_*.png"):
+        B.put(p, out / "02_Assembly_Wiring_Images" / f"RevO_{p.name[5:]}")
+        B.put(p, out / "08_Instructions_Service/images" / p.name)
+
+
+def revo_print_readme(t):
+    head = ("# JK BMS підігрів — RevO: корпус і нижня кришка, 01.12.2026\n\n"
+            "## Зміни RevO (поверх RevM)\n\n"
+            "- **Реле на 4 гвинтах M3** замість ніші під герметик:\n"
+            "  - ніша під реле закрита, на її місці 4 бобишки Ø6 × 2,5 мм під власні отвори модуля (44 × 28 мм);\n"
+            "  - пілотні отвори Ø2,5 мм глибиною 5,5 мм (1 мм до лицьової поверхні), гвинти M3×6 DIN 912 нарізають різьбу в пластику;\n"
+            "  - реле стоїть на 2,5 мм ближче до відкритого боку, виводи пайки не торкаються корпусу (зазор 0,5 мм).\n"
+            "- **Нижня кришка на 6 гвинтів M2,5×8** (було 4): дві нові бобишки посередині довгих стінок (X 78 мм) з конусом 45° "
+            "для друку без підтримок; у губі кришки — вирізи навколо них.\n"
+            "- **Прибрано зайві отвори кришки** від RevJ: 4 отвори старих стійок плати, 2 вирізи під колони реле, кутовий отвір без гвинта.\n"
+            "- DC/DC без змін (на герметик у своїй кишені). Джгути перераховані під нове положення реле: перетинів немає.\n\n")
+    t = t.split("\n", 1)[1] if t.startswith("# ") else t
+    t = swap_names(t).replace("Реле й DC/DC на герметик, платою на дно кишень.",
+                              "Реле: 4× M3×6 у бобишки, деталями до відкритого боку. DC/DC — на герметик, платою на дно кишені.")
+    t = t.replace("Нижня кришка: 4× **M2,5×8**", "Нижня кришка: 6× **M2,5×8**").replace("Глибша на 2 мм", "Глибша на 2 мм, 6 гвинтів")
+    return head + t
+
+
+def revo_items(d):
+    """Viewer: new case/cover/relay meshes, two more cover screws, four relay screws."""
+    items, tris = [], 0
+    by = {i["id"]: i for i in d["items"]}
+    for it in d["items"]:
+        new = CASE_SWAP.get(it["id"])
+        if not new:
+            items.append(it)
+            continue
+        m, t = B.mesh_item(RO / "viewer" / f"{new}.stl", it["geometry"][0]["c"])
+        tris += t - sum(len(g["i"]) // 3 for g in it["geometry"])
+        n = dict(it, **m, id=new, source=f"04_3D_Assembly_STEP/parts_STEP/{new}.step")
+        n["documents"] = [dict(doc, path=swap_names(doc["path"])) for doc in it["documents"]]
+        if new.startswith("01_Upper"):
+            n.update(name="Верхній корпус RevO: реле на 4× M3, паз і засувки під плату", mpn="Upper case RevO",
+                     description="Ніша під реле закрита; 4 бобишки Ø6×2,5 з пілотом Ø2,5 під M3×6; 2 нові бобишки кришки посередині довгих стінок. "
+                                 "DC/DC у кишені на герметик. Друк лицем вниз без підтримок.")
+        elif new.startswith("02_Lower"):
+            n.update(name="Нижня кришка RevO: 6 гвинтів", mpn="Lower cover RevO",
+                     description="Без електроніки. 6× M2,5×8; старі отвори RevJ закриті.")
+        elif new.startswith("10_Relay"):
+            n.update(name="Модуль реле 5 V 30 A (на 4× M3)", description="Платою на бобишки, деталями до відкритого боку; 4× M3×6.")
+        elif new.startswith("37_"):
+            n.update(description="Нижня кришка RevO: 6 гвинтів.")
+        items.append(n)
+    scr = next(i for i in items if i["id"] == "37_Lower_cover_M2p5x8_1_RevO")
+    extra = [(f"37_Lower_cover_M2p5x8_{i}_RevO", f"Гвинт нижньої кришки M2,5×8 #{i}", "P38a", "SC2b", "M2.5×8", "Нижня кришка RevO: 6 гвинтів.",
+              [0, -15 if i == 5 else 15, 18]) for i in (5, 6)]
+    extra += [(f"38_Relay_M3x6_{i}_RevO", f"Гвинт реле M3×6 #{i}", "P45", "SC3", "M3×6 DIN 912", "Реле на бобишках корпусу RevO.", [0, 0, 30])
+              for i in range(1, 5)]
+    for iid, name, pid, ref, mpn, desc, ex in extra:
+        m, t = B.mesh_item(RO / "viewer" / f"{iid}.stl", scr["geometry"][0]["c"])
+        tris += t
+        items.append(dict(scr, **m, id=iid, name=name, purchaseId=pid, ref=ref, mpn=mpn, description=desc, explode=ex,
+                          source=f"04_3D_Assembly_STEP/parts_STEP/{iid}.step",
+                          documents=[dict(scr["documents"][0], path=f"04_3D_Assembly_STEP/parts_STEP/{iid}.step")] + scr["documents"][1:]))
+    d["items"] = items
+    d["stats"]["placedParts"] += len(extra)
+    d["stats"]["triangles"] += tris
+    return by
 
 
 def procurement_rows(wires):
@@ -127,7 +253,7 @@ def procurement_rows(wires):
                     "Замовлено 1 м. Мідь 2,07 мм².")
         else:
             mm_buy = max(500, int(math.ceil(mm / 500.0) * 500)) if mm else 0
-            note = f"Нарізка за RevN: {mm} мм із сервісним запасом; продається відрізками по 0,5 м."
+            note = f"Нарізка за {REV}: {mm} мм із сервісним запасом; продається відрізками по 0,5 м."
         if mm == 0 and awg != "14":
             continue
         r = dict(tmpl, id=wid, ref="Дріт", item=f"Монтажний дріт AWG{awg}, {COLOR_UA[col]}", mpn=f"AWG{awg} / {COLOR_UA[col]}",
@@ -136,6 +262,8 @@ def procurement_rows(wires):
         out.append(r)
         per = "м" if "voltaris" in url else "0,5 м"
         PRICES[wid] = (price, per, 1, r["shop"], url, "в наявності" if "arduino" in url else "наявність підтверджують до оплати", "з ПДВ", "")
+    if CASE == "RevO":
+        revo_procurement(out, by)
     sec = {}
     for i in ("P01", "P12", "P13", "P14", "P15", "P16", "P21", "P22", "P23", "P24", "P25", "P26", "P27"):
         sec[i] = SEC_PCB
@@ -206,7 +334,7 @@ def write_xlsx(rows, path):
     ws = wb.active
     ws.title = "Почати тут"
     lines = [(f"JK BMS — закупівля в Україні / {REV} ({DATE})", ""), ("", ""),
-             ("Склад", "Плата-носій RevF, корпус RevM, джгути RevN (JST XH S#B-XH-A, вхідне живлення AWG14). Нагрівач виключено."),
+             ("Склад", f"Плата-носій RevF, корпус {CASE}, джгути {REV} (JST XH S#B-XH-A, вхідне живлення AWG14). Нагрівач виключено."),
              ("Ціни", f"Перевірено {DATE}. Частина цін — без ПДВ (rcscomponents, smdua): позначено в колонці ПДВ. Сума рядка = ціна × max(замовити, мін. партія)."),
              ("Мінімальні партії", "JST XH у rcscomponents продаються партіями від 10 до 108 шт. — це основна частина суми розділу «Друкована плата» і корпусів вилок."),
              ("Без ціни", "Виготовлення плати, друк, скло, NTC 5D13, тримач запобіжника, M2,5×8 — за запитом (див. рядки)."), ("", "")]
@@ -347,10 +475,10 @@ def assembly_steps(wires):
     """Steps for the HTML assembly tab and the PDF guide."""
     P = "05_Print_STL/"
     return [
-        {"title": "Друк і пробна смужка", "text": ["Надрукувати 00_Fit_test_slice_RevM.stl, приміряти плату RevF у паз і засувку.",
+        {"title": "Друк і пробна смужка", "text": [f"Надрукувати 00_Fit_test_slice_{CASE}.stl, приміряти плату RevF у паз і засувку.",
                                                    "Потім корпус, кришку, тримач кнопок, U-утримувач (PETG/ASA, 0,2 мм, 4 периметри, без підтримок)."],
-         "items": ["01_Upper_case_RevM", "02_Lower_cover_RevM"], "buy": ["P29", "P30", "P31", "M08"],
-         "files": [P + "00_Fit_test_slice_RevM.stl", P + "01_Upper_case_RevM.stl", P + "02_Lower_cover_RevM.stl", P + "README_UA.md"]},
+         "items": [f"01_Upper_case_{CASE}", f"02_Lower_cover_{CASE}"], "buy": ["P29", "P30", "P31", "M08"],
+         "files": [P + f"00_Fit_test_slice_{CASE}.stl", P + f"01_Upper_case_{CASE}.stl", P + f"02_Lower_cover_{CASE}.stl", P + "README_UA.md"]},
         {"title": "Плата RevF", "text": ["Замовити плату за Gerber. Запаяти SMD (R1, R2, R4, R5, C1–C3, D1) і гнізда J1/J2 зверху.",
                                          "Роз’єми JST XH J3–J7 — на НИЖНІЙ бік, вхід до краю за шовкографією; паяти зверху."],
          "items": ["03_Carrier_RevF", "03a_Carrier_RevF_sockets_J1_J2", "03b_Carrier_RevF_XH_J3_J7"],
@@ -362,7 +490,12 @@ def assembly_steps(wires):
          "buy": ["P03", "M06", "P06", "P40", "P39"], "files": []},
         {"title": "Реле й DC/DC на герметик", "text": ["Попередньо приєднати силові дроти (H02-02, H05-01 до реле; H03 до VIN TPS54560; H04 до OUT).",
                                                        "Тонкий шар нейтрального силікону на дно кишені; модуль платою на дно, деталями до відкритого боку."],
-         "items": ["10_Relay_FC65_RevK", "22_TPS54560_RevK"], "buy": ["P04", "P05", "P44"], "files": []},
+         "items": [RELAY, "22_TPS54560_RevK"], "buy": ["P04", "P05", "P44"], "files": []} if CASE != "RevO" else
+        {"title": "Реле на 4× M3, DC/DC на герметик", "text": [
+            "Попередньо приєднати силові дроти (H02-02, H05-01 до реле; H03 до VIN TPS54560; H04 до OUT).",
+            "Реле: платою на 4 бобишки, деталями до відкритого боку; 4× M3×6 у пілотні отвори Ø2,5 — різьба нарізається в пластику, не перетягувати.",
+            "DC/DC: тонкий шар нейтрального силікону на дно кишені, платою на дно."],
+         "items": [RELAY, "38_Relay_M3x6_1_RevO", "22_TPS54560_RevK"], "buy": ["P04", "P45", "P05", "P44"], "files": []},
         {"title": "Силове коло та вводи", "text": ["PG7 ×3, XT60E-M (2× M2,5×6), тримач запобіжника, NTC, сплайси SP_58V/SP_GND.",
                                                    "H01 — AWG14 через PG7-1/2 до XT90; H02/H05 — AWG20."],
          "items": ["11_PG7_1_Standard12p5_RevJ", "13_KLS5-254-2_Holder", "14_XT60E_M_Inside_RevI", "25_RT1_MF72_5D13_5ohm_5A"],
@@ -374,16 +507,22 @@ def assembly_steps(wires):
                                               "J7 (кнопки, між засувками), J3 (5 В до DC/DC), J6 (реле).",
                                               "Довжини — таблиця нарізки нижче; дроти покласти під платою, не на засувки."],
          "items": [w["id"] for w in wires if w["id"].startswith(("H04", "H06", "H07", "H08", "H09"))][:1],
-         "buy": ["P17", "P17a", "P18", "P19", "P20", "W05", "W09", "W11"], "files": [PDF_HARNESS, f"{HARN}/Wire_lengths_RevN.csv"]},
+         "buy": ["P17", "P17a", "P18", "P19", "P20", "W05", "W09", "W11"], "files": [PDF_HARNESS, f"{HARN}/Wire_lengths_{REV}.csv"]},
         {"title": "Перевірка й закриття", "text": ["Полярність, КЗ; 5,0 В на J3 без ESP32; потім 3,3 В, TFT, зонд, кнопки, реле без навантаження.",
-                                                   "Нижня кришка: 4× M2,5×8."], "items": ["37_Lower_cover_M2p5x8_1_RevM"], "buy": ["P38a"],
+                                                   f"Нижня кришка: {6 if CASE == 'RevO' else 4}× M2,5×8."], "items": [f"37_Lower_cover_M2p5x8_1_{CASE}"], "buy": ["P38a"],
          "files": [PDF_SERVICE]},
     ]
 
 
 def assembly_guide(wires, img):
     blocks = [("h1", f"Складання — JK BMS {REV}"),
-              ("p", f"{DATE}. Корпус RevM, плата RevF, джгути RevN. Усі плати — у кришці з дисплеєм; нижня кришка порожня, ставиться останньою.")]
+              ("p", f"{DATE}. Корпус {CASE}, плата RevF, джгути {REV}. Усі плати — у кришці з дисплеєм; нижня кришка порожня, ставиться останньою.")]
+    if CASE == "RevO":
+        blocks += [("h2", "Зміни RevO"),
+                   ("ul", ["Реле кріпиться 4× M3×6 у бобишки корпусу (ніша під герметик закрита); пілот Ø2,5, глибина 5,5 мм.",
+                           "Нижня кришка — 6× M2,5×8: дві нові бобишки посередині довгих стінок; старі отвори RevJ у кришці закриті.",
+                           "Реле на 2,5 мм ближче до відкритого боку; джгути перераховані, перетинів немає."]),
+                   ("img", "revo_relay_m3.png", img / "revo_relay_m3.png"), ("img", "revo_cover_outside.png", img / "revo_cover_outside.png")]
     for n, s in enumerate(assembly_steps(wires), 1):
         blocks.append(("h2", f"{n}. {s['title']}"))
         blocks.append(("ul", s["text"]))
@@ -403,7 +542,7 @@ def service_manual():
         if b[0] == "h1":
             b = ("h1", f"Сервісна інструкція — JK BMS {REV}")
         if b[0] == "p" and b[1].startswith("Редакція"):
-            b = ("p", f"Редакція {REV} • {DATE} • плата RevF • корпус RevM • джгути RevN • прошивка v4.3.0.")
+            b = ("p", f"Редакція {REV} • {DATE} • плата RevF • корпус {CASE} • джгути {REV} • прошивка v4.3.0.")
         out.append(b)
         if b[0] == "table" and b[1][0] == "Роз’єм":
             out.append(("p", "Джгути: H01 вхідне живлення — AWG14; H02/H03/H05 — AWG20; H04 — AWG24; H06–H09 — AWG26. Таблиця нарізки — "
@@ -412,7 +551,7 @@ def service_manual():
 
 
 def user_manual():
-    return [("p", f"Редакція {REV} • {DATE} • плата RevF • корпус RevM • прошивка v4.3.0 (C5 GMT020 USB).") if (b[0] == "p" and b[1].startswith("Редакція")) else b
+    return [("p", f"Редакція {REV} • {DATE} • плата RevF • корпус {CASE} • прошивка v4.3.0 (C5 GMT020 USB).") if (b[0] == "p" and b[1].startswith("Редакція")) else b
             for b in B.user_manual()]
 
 
@@ -431,11 +570,11 @@ def wire_items(old_items, routes, rows_by_id):
         it.update(id=w["id"], name=f"{w['from']} → {w['to']}", group="Дроти", ref=h, mpn=f"AWG{w['AWG']} / {COLOR_UA[w['color']]}",
                   description=f"{h}: {w['net']}. AWG{w['AWG']}, {COLOR_UA[w['color']]}. {w['cut_note']}", role="wire", cover=False,
                   isGlass=False, explode=[0, 0, 0], purchaseId=WIRE[(w["AWG"], w["color"])][0],
-                  source=f"{HARN}/{h}/WIRE_{h}_RevN.step",
-                  wire={k: w[k] for k in ("route_mm", "service_allowance_mm", "termination_allowance_total_mm", "cut_length_mm", "inside_case")},
-                  documents=[{"path": f"{HARN}/{h}/WIRE_{h}_RevN.step", "label": "STEP джгута", "kind": "model"},
-                             {"path": f"{HARN}/Wire_lengths_RevN.csv", "label": "Довжини нарізки RevN (CSV)", "kind": "document"},
-                             {"path": PDF_HARNESS, "label": "Джгути RevN (PDF)", "kind": "document"}])
+                  source=f"{HARN}/{h}/WIRE_{h}_{REV}.step",
+                  wire={k: w[k] for k in ("AWG", "route_mm", "service_allowance_mm", "termination_allowance_total_mm", "cut_length_mm", "inside_case")},
+                  documents=[{"path": f"{HARN}/{h}/WIRE_{h}_{REV}.step", "label": "STEP джгута", "kind": "model"},
+                             {"path": f"{HARN}/Wire_lengths_{REV}.csv", "label": f"Довжини нарізки {REV} (CSV)", "kind": "document"},
+                             {"path": PDF_HARNESS, "label": f"Джгути {REV} (PDF)", "kind": "document"}])
         items.append(it)
     return items, tris
 
@@ -476,11 +615,11 @@ $('assemblyBody').onclick=e=>{let b=e.target.closest('[data-asm-select]');if(b){
     tail = re.sub(r"function renderShopping\(\)\{.*?\n", lambda m: new_shop + "\n", tail, count=1, flags=re.S)
     quick = ("function quickDocuments(){return [" + ",".join(
         "{path:%s,label:%s}" % (json.dumps(p, ensure_ascii=False), json.dumps(l, ensure_ascii=False)) for p, l in [
-            (f"{KIT}/README_UA.md", "Комплект RevN: друк, плата, закупівля, інструкції"),
-            (PDF_ASSEMBLY, "Складання RevN"), (PDF_HARNESS, "Джгути RevN: роз’єми й нарізка"), (PDF_USER, "Інструкція з користування"),
+            (f"{KIT}/README_UA.md", f"Комплект {REV}: друк, плата, закупівля, інструкції"),
+            (PDF_ASSEMBLY, f"Складання {REV}"), (PDF_HARNESS, f"Джгути {REV}: роз’єми й нарізка"), (PDF_USER, "Інструкція з користування"),
             (PDF_SERVICE, "Сервісна інструкція"), ("01_Principle_Schematic/JK_BMS_Power_RevE.pdf", "Принципова схема (живлення)"),
             (B.KICAD_PRO, "Плата RevF / KiCad"), (B.GERBER, "Плата RevF / Gerber"), (XLSX, "Закупівля / Excel"), (PDF_PROC, "Закупівля / PDF"),
-            ("05_SOLIDWORKS/README_UA.md", "SOLIDWORKS: конвертація на Windows"), (STEP_ASM, "Повна STEP-збірка RevN")]) + "]}")
+            ("05_SOLIDWORKS/README_UA.md", "SOLIDWORKS: конвертація на Windows"), (STEP_ASM, f"Повна STEP-збірка {REV}")]) + "]}")
     tail = re.sub(r"function quickDocuments\(\)\{return \[.*?\]\}", lambda m: quick, tail, count=1, flags=re.S)
     assert "renderAssembly" in tail and "assemblyView" in head and "data-tab=\"assembly\"" in head, "HTML patch failed"
     return head + payload + tail
@@ -492,8 +631,10 @@ def main():
         shutil.rmtree(OUT)
     shutil.copytree(SRC, OUT)
     (OUT / "10_Комплект_RevM").rename(OUT / KIT)
+    if CASE == "RevO":
+        revo_files(OUT)
     wires = harness_rows()
-    routes = json.loads((RN / "harness/wire_routes_RevN.json").read_text())
+    routes = json.loads((RN / f"harness/wire_routes_{REV}.json").read_text())
     img = RN / "images"
 
     # harnesses
@@ -501,13 +642,13 @@ def main():
     for p in list(hd.iterdir()):
         if p.name.startswith(("H0", "Wire_lengths", "wire_routes", "length_summary", "README")):
             shutil.rmtree(p) if p.is_dir() else p.unlink()
-    for name in ("Wire_lengths_inside_RevN.csv", "wire_routes_RevN.json", "length_summary_RevN.json"):
+    for name in (f"Wire_lengths_inside_{REV}.csv", f"wire_routes_{REV}.json", f"length_summary_{REV}.json"):
         B.put(RN / "harness" / name, hd / name.replace("_inside", ""))
     by_h = {}
     for w in routes:
         by_h.setdefault(w["harness"], []).append(w)
     for h, ws in by_h.items():
-        B.put(RN / "harness/step" / f"WIRE_{h}_RevN.step", hd / h / f"WIRE_{h}_RevN.step")
+        B.put(RN / "harness/step" / f"WIRE_{h}_{REV}.step", hd / h / f"WIRE_{h}_{REV}.step")
         (hd / h / "wire_list.json").write_text(json.dumps(ws, ensure_ascii=False, indent=1), encoding="utf-8")
         (hd / h / "README_UA.md").write_text(f"# {h} ({REV})\n\n| Дріт | Звідки | Куди | Переріз | Нарізка, мм |\n|---|---|---|---|---|\n" +
                                              "\n".join(f"| {w['id']} | {w['from']} | {w['to']} | AWG{w['AWG']} {COLOR_UA[w['color']]} | {w['cut_length_mm']} |" for w in ws) +
@@ -515,16 +656,16 @@ def main():
     hb = harness_blocks(wires, img)
     B.pdf(hb, OUT / PDF_HARNESS, f"Джгути {REV}")
     (OUT / PDF_HARNESS).with_suffix(".md").write_text(B.md(hb), encoding="utf-8")
-    (hd / "README_UA.txt").write_text(f"{REV}: джгути під плату RevF (JST XH знизу). Довжини — Wire_lengths_RevN.csv, Джгути_RevN_UA.pdf. "
+    (hd / "README_UA.txt").write_text(f"{REV}: джгути під плату RevF (JST XH знизу). Довжини — Wire_lengths_{REV}.csv, Джгути_{REV}_UA.pdf. "
                                       "EXT01–EXT03 (зовнішні) без змін.\n", encoding="utf-8")
     for p in (OUT / "02_Assembly_Wiring_Images").glob("RevM_*"):
         pass
     for p in img.glob("harness_*.png"):
-        B.put(p, OUT / "02_Assembly_Wiring_Images" / f"RevN_{p.name}")
+        B.put(p, OUT / "02_Assembly_Wiring_Images" / f"{REV}_{p.name}")
 
     # STEP assembly
     (OUT / "04_3D_Assembly_STEP/JK_BMS_RevM_Assembly.step").unlink()
-    B.put(RN / "JK_BMS_RevN_Assembly.step", OUT / STEP_ASM)
+    B.put(RN / f"JK_BMS_{REV}_Assembly.step", OUT / STEP_ASM)
     for p in (RN / "harness/step").glob("*.step"):
         B.put(p, OUT / "04_3D_Assembly_STEP/harness_STEP" / p.name)
 
@@ -536,18 +677,18 @@ def main():
     keep = json.loads((RN / "solidworks/keep_native_RevJ.json").read_text())
     for n in keep:
         B.put(ROOT / "release/RevJ" / n, OUT / n)
-    for f in ("Native_models_catalogue_RevN.csv", "solidworks_conversion_queue_RevN.json"):
+    for f in (f"Native_models_catalogue_{REV}.csv", f"solidworks_conversion_queue_{REV}.json"):
         B.put(RN / "solidworks" / f, sw / f)
-    queue = json.loads((RN / "solidworks/solidworks_conversion_queue_RevN.json").read_text())
-    write_sw_macro(queue, sw / "JK_BMS_RevN_build.bas")
+    queue = json.loads((RN / f"solidworks/solidworks_conversion_queue_{REV}.json").read_text())
+    write_sw_macro(queue, sw / f"JK_BMS_{REV}_build.bas")
     (sw / "README_UA.md").write_text(
         f"# SOLIDWORKS {REV}\n\n"
-        f"- `STEP_Sources/` — усі {len(queue)} деталей останньої версії (корпус RevM, плата RevF, джгути RevN тощо) у монтажних координатах.\n"
+        f"- `STEP_Sources/` — усі {len(queue)} деталей останньої версії (корпус {CASE}, плата RevF, джгути {REV} тощо) у монтажних координатах.\n"
         f"- `Parts/` — {len(keep)} SLDPRT з RevJ для деталей, геометрія яких не змінилась. Для решти ({len(queue) - len(keep)}) SLDPRT ще немає.\n"
-        "- `Native_models_catalogue_RevN.csv`, `solidworks_conversion_queue_RevN.json` — черга у форматі RevJ (name, source, native, "
+        f"- `Native_models_catalogue_{REV}.csv`, `solidworks_conversion_queue_{REV}.json` — черга у форматі RevJ (name, source, native, "
         "expected_volume_mm3, expected_bounds_mm, expected_solids, assembly) для вашого конвеєра.\n"
-        "- `JK_BMS_RevN_build.bas` — макрос VBA (Tools → Macro → New, вставити модуль): імпортує кожен STEP без SLDPRT, зберігає SLDPRT, "
-        "створює збірку `Assembly/JK_BMS_RevN.SLDASM` з усіма деталями в нулі й фіксує їх. Макрос не запускався — перевірте на Windows.\n"
+        f"- `JK_BMS_{REV}_build.bas` — макрос VBA (Tools → Macro → New, вставити модуль): імпортує кожен STEP без SLDPRT, зберігає SLDPRT, "
+        f"створює збірку `Assembly/JK_BMS_{REV}.SLDASM` з усіма деталями в нулі й фіксує їх. Макрос не запускався — перевірте на Windows.\n"
         "- Збірка RevJ (PackAndGo) прибрана: вона застаріла. Історія — релізи RevJ/RevM у репозиторії.\n", encoding="utf-8")
 
     # procurement
@@ -578,8 +719,8 @@ def main():
 
     # scripts
     shutil.rmtree(OUT / "scripts/revm", ignore_errors=True)
-    B.put(ROOT / "tools", OUT / "scripts/revn")
-    shutil.rmtree(OUT / "scripts/revn/__pycache__", ignore_errors=True)
+    B.put(ROOT / "tools", OUT / f"scripts/{REV.lower()}")
+    shutil.rmtree(OUT / f"scripts/{REV.lower()}/__pycache__", ignore_errors=True)
 
     # kit
     kit = OUT / KIT
@@ -587,28 +728,28 @@ def main():
         p.unlink()
     for p in kit.glob("*.xlsx"):
         p.unlink()
-    B.put(OUT / PDF_USER, kit / "3_Інструкція_з_користування_RevN.pdf")
-    B.put(OUT / XLSX, kit / "4_Закупівля_RevN.xlsx")
-    B.put(OUT / PDF_PROC, kit / "4_Закупівля_RevN.pdf")
-    B.put(OUT / PDF_SERVICE, kit / "5_Сервісна_інструкція_RevN.pdf")
-    B.put(OUT / PDF_ASSEMBLY, kit / "6_Складання_RevN.pdf")
-    B.put(OUT / PDF_HARNESS, kit / "7_Джгути_RevN.pdf")
-    B.put(OUT / HARN / "Wire_lengths_RevN.csv", kit / "7_Нарізка_дротів_RevN.csv")
+    B.put(OUT / PDF_USER, kit / f"3_Інструкція_з_користування_{REV}.pdf")
+    B.put(OUT / XLSX, kit / f"4_Закупівля_{REV}.xlsx")
+    B.put(OUT / PDF_PROC, kit / f"4_Закупівля_{REV}.pdf")
+    B.put(OUT / PDF_SERVICE, kit / f"5_Сервісна_інструкція_{REV}.pdf")
+    B.put(OUT / PDF_ASSEMBLY, kit / f"6_Складання_{REV}.pdf")
+    B.put(OUT / PDF_HARNESS, kit / f"7_Джгути_{REV}.pdf")
+    B.put(OUT / HARN / f"Wire_lengths_{REV}.csv", kit / f"7_Нарізка_дротів_{REV}.csv")
     (kit / "README_UA.md").write_text(
         f"# Комплект {REV} — усе для виготовлення\n\n| Що | Де |\n|---|---|\n"
         "| Моделі для друку (STL) + налаштування | `1_Друк_STL/` |\n| Друкована плата RevF: KiCad, Gerber, BOM, схема | `2_Плата_KiCad_RevF/` |\n"
-        "| Інструкція з користування | `3_Інструкція_з_користування_RevN.pdf` |\n| Закупівля з цінами (Excel + PDF) | `4_Закупівля_RevN.xlsx`, `.pdf` |\n"
-        "| Сервісна інструкція | `5_Сервісна_інструкція_RevN.pdf` |\n| Складання | `6_Складання_RevN.pdf` |\n"
-        "| Джгути: роз’єми JST XH, нарізка | `7_Джгути_RevN.pdf`, `7_Нарізка_дротів_RevN.csv` |\n\n"
+        f"| Інструкція з користування | `3_Інструкція_з_користування_{REV}.pdf` |\n| Закупівля з цінами (Excel + PDF) | `4_Закупівля_{REV}.xlsx`, `.pdf` |\n"
+        f"| Сервісна інструкція | `5_Сервісна_інструкція_{REV}.pdf` |\n| Складання | `6_Складання_{REV}.pdf` |\n"
+        f"| Джгути: роз’єми JST XH, нарізка | `7_Джгути_{REV}.pdf`, `7_Нарізка_дротів_{REV}.csv` |\n\n"
         "3D, STEP, SOLIDWORKS, прошивка — у батьківській папці; почати з `START_HERE.html` (вкладка «Складання»).\n", encoding="utf-8")
     (OUT / "README_Почати_тут.txt").write_text(
         f"JK BMS {REV} — {DATE}\nВідкрити START_HERE.html у Chrome/Edge: 3D, вкладка «Складання», документи, закупівля з цінами.\n"
         f"{KIT}/ — усе для виготовлення: STL, плата KiCad RevF, інструкції, закупівля, джгути.\n"
-        "00 — 3D-переглядач; 01 — схема живлення; 02 — рендери; 03 — джгути RevN; 04 — STEP RevN; 05_Print_STL — друк;\n"
+        f"00 — 3D-переглядач; 01 — схема живлення; 02 — рендери; 03 — джгути {REV}; 04 — STEP {REV}; 05_Print_STL — друк;\n"
         "05_SOLIDWORKS — STEP останньої версії + черга конвертації; 06 — плата RevF; 07 — ПЗ; 08 — інструкції; 09 — закупівля.\n"
-        f"{REV}: корпус RevM, плата RevF (JST XH S#B-XH-A знизу), джгути RevN (траси перевірені, вхід AWG14).\n"
+        f"{REV}: корпус {CASE}, плата RevF (JST XH S#B-XH-A знизу), джгути {REV} (траси перевірені, вхід AWG14).\n"
         "Фізична примірка і стендові випробування не виконані.\n", encoding="utf-8")
-    (OUT / "00_Viewer/REVISION_UA.txt").write_text(f"{REV} {DATE} — джгути RevN, ціни закупівлі, SOLIDWORKS STEP останньої версії, вкладка «Складання».\n", encoding="utf-8")
+    (OUT / "00_Viewer/REVISION_UA.txt").write_text(f"{REV} {DATE} — джгути {REV}, ціни закупівлі, SOLIDWORKS STEP останньої версії, вкладка «Складання».\n", encoding="utf-8")
 
     # viewer
     d = json.loads((SRC / "00_Viewer/viewer_data.json").read_text())
@@ -618,6 +759,8 @@ def main():
         if i["id"].startswith("37_Lower_cover"):
             pass
     d["items"] = keep_items + new_w
+    if CASE == "RevO":
+        revo_items(d)
     d["shopping"] = []
     old_shop = {r["id"]: r for r in json.loads((SRC / "00_Viewer/viewer_data.json").read_text())["shopping"]}
     for r in rows:
@@ -627,23 +770,27 @@ def main():
         d["shopping"].append(s)
     renders = {n: B.data_url(img / f"harness_{n}.png") for n in ("open_side", "relay_dcdc", "tft_keys")}
     steps = assembly_steps(wires)
-    steps[3]["image"] = renders["relay_dcdc"]
+    steps[3]["image"] = renders["relay_dcdc"] if CASE != "RevO" else B.data_url(img / "revo_relay_m3.png")
+    if CASE == "RevO":
+        steps[0]["image"] = B.data_url(img / "revo_case_bosses.png")
+        steps[7]["image"] = B.data_url(img / "revo_cover_outside.png")
     steps[6]["image"] = renders["open_side"]
     steps[2]["image"] = renders["tft_keys"]
     tot = {}
     for w in wires:
         tot[w["AWG"]] = tot.get(w["AWG"], 0) + int(w["cut_length_mm"])
-    d["assembly"] = {"intro": f"{DATE}. Корпус RevM, плата RevF, джгути RevN. Кнопки «На моделі» підсвічують деталь у 3D, «Купити» — позицію закупівлі.",
+    d["assembly"] = {"intro": f"{DATE}. Корпус {CASE}, плата RevF, джгути {REV}. Кнопки «На моделі» підсвічують деталь у 3D, «Купити» — позицію закупівлі.",
                      "docs": [{"path": PDF_ASSEMBLY, "label": "Складання (PDF)"}, {"path": PDF_HARNESS, "label": "Джгути (PDF)"},
-                              {"path": f"{HARN}/Wire_lengths_RevN.csv", "label": "Нарізка (CSV)"}, {"path": "05_Print_STL/README_UA.md", "label": "Друк"},
+                              {"path": f"{HARN}/Wire_lengths_{REV}.csv", "label": "Нарізка (CSV)"}, {"path": "05_Print_STL/README_UA.md", "label": "Друк"},
                               {"path": XLSX, "label": "Закупівля (Excel)"}],
                      "steps": steps, "connectors": CONNECTORS_N, "wires": harness_table(wires),
                      "wireNote": "Нарізка = траса + сервісний запас + кінці, вгору до 5 мм. Разом: " +
                                  "; ".join(f"AWG{k} {v} мм" for k, v in sorted(tot.items())) + ". Зовнішні AWG14 до XT90 — за місцем."}
     d.update(version=REV, date=DATE, packagedDate=DATE_ISO, archiveRoot=OUT.name, archiveFile=OUT.name + ".zip",
-             notes=[f"{REV}: корпус RevM, плата RevF (JST XH S#B-XH-A знизу), джгути RevN — траси перевірені на перетини, вхідне живлення AWG14.",
+             notes=[f"{REV}: корпус {CASE}, плата RevF (JST XH S#B-XH-A знизу), джгути {REV} — траси перевірені на перетини, вхідне живлення AWG14.",
                     "Закупівля з цінами від 01.12.2026; плата — окремий розділ. SOLIDWORKS — STEP останньої версії + черга конвертації.",
-                    "Друк, примірка й стендові випробування не виконані."],
+                    "Друк, примірка й стендові випробування не виконані."] +
+                   (["RevO: реле на 4× M3×6 у бобишки корпусу замість ніші; нижня кришка на 6× M2,5×8, зайві отвори RevJ прибрано."] if CASE == "RevO" else []),
              nativeAssembly={"path": STEP_ASM, "components": len(d["items"]), "fixed": len(d["items"]), "packFiles": 0})
     d["stats"]["wires"] = sum(1 for i in d["items"] if i["role"] == "wire")
     d["stats"]["internalWires"] = len(new_w)

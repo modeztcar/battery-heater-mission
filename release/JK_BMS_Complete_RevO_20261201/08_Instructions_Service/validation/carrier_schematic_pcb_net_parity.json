@@ -1,0 +1,732 @@
+{
+  "_hint": "nets is {net: [Ref.Pin]} across every sheet. Pass expect to check a schematic pin by pin, parts:true for each part's pins with their electrical types.",
+  "_timeoutHint": "ab waits up to 130s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `kicad_status` until it reports done.",
+  "bridgeVersion": "1.1.9",
+  "compileErrors": [],
+  "durationMs": 1121,
+  "elapsedMs": 1032,
+  "error": "",
+  "mechanism": "cli",
+  "mismatches": [],
+  "netCount": 33,
+  "nets": {
+    "/+3V3": [
+      "C2.1",
+      "C3.1",
+      "J1.1",
+      "J4.2",
+      "J5.3",
+      "R1.1"
+    ],
+    "/+5V_IN": [
+      "D1.2",
+      "J3.1",
+      "J6.1"
+    ],
+    "/+5V_WEACT": [
+      "C1.1",
+      "D1.1",
+      "J1.14"
+    ],
+    "/BTN_DOWN": [
+      "J1.10",
+      "J7.3"
+    ],
+    "/BTN_OK": [
+      "J2.5",
+      "J7.4"
+    ],
+    "/BTN_UP": [
+      "J1.5",
+      "J7.2"
+    ],
+    "/GND": [
+      "C1.2",
+      "C2.2",
+      "C3.2",
+      "J1.15",
+      "J2.1",
+      "J2.12",
+      "J2.15",
+      "J3.2",
+      "J4.1",
+      "J5.1",
+      "J6.2",
+      "J7.1",
+      "R2.2"
+    ],
+    "/MOSI_MCU": [
+      "J1.9",
+      "R5.1"
+    ],
+    "/ONEWIRE": [
+      "J1.6",
+      "J5.2",
+      "R1.2"
+    ],
+    "/RELAY_IN": [
+      "J2.4",
+      "J6.3",
+      "R2.1"
+    ],
+    "/SCK_MCU": [
+      "J1.7",
+      "R4.1"
+    ],
+    "/TFT_CS": [
+      "J1.11",
+      "J4.7"
+    ],
+    "/TFT_DC": [
+      "J2.8",
+      "J4.6"
+    ],
+    "/TFT_MOSI": [
+      "J4.4",
+      "R5.2"
+    ],
+    "/TFT_RST": [
+      "J2.9",
+      "J4.5"
+    ],
+    "/TFT_SCK": [
+      "J4.3",
+      "R4.2"
+    ],
+    "unconnected-(J1-EN-Pad2)": [
+      "J1.2"
+    ],
+    "unconnected-(J1-GPIO2-Pad3)": [
+      "J1.3"
+    ],
+    "unconnected-(J1-GPIO25-Pad13)": [
+      "J1.13"
+    ],
+    "unconnected-(J1-GPIO26-Pad12)": [
+      "J1.12"
+    ],
+    "unconnected-(J1-GPIO3-Pad4)": [
+      "J1.4"
+    ],
+    "unconnected-(J1-GPIO7-Pad8)": [
+      "J1.8"
+    ],
+    "unconnected-(J1-NC-Pad16)": [
+      "J1.16"
+    ],
+    "unconnected-(J2-GPIO13_USB_DM-Pad14)": [
+      "J2.14"
+    ],
+    "unconnected-(J2-GPIO14_USB_DP-Pad13)": [
+      "J2.13"
+    ],
+    "unconnected-(J2-GPIO27-Pad7)": [
+      "J2.7"
+    ],
+    "unconnected-(J2-GPIO28-Pad11)": [
+      "J2.11"
+    ],
+    "unconnected-(J2-NC-Pad10)": [
+      "J2.10"
+    ],
+    "unconnected-(J2-NC-Pad16)": [
+      "J2.16"
+    ],
+    "unconnected-(J2-NC_GPIO15-Pad6)": [
+      "J2.6"
+    ],
+    "unconnected-(J2-RX0-Pad3)": [
+      "J2.3"
+    ],
+    "unconnected-(J2-TX0-Pad2)": [
+      "J2.2"
+    ],
+    "unconnected-(J4-NC8-Pad8)": [
+      "J4.8"
+    ]
+  },
+  "ok": true,
+  "parts": [
+    {
+      "comment": "10uF 16V X7R",
+      "description": "Unpolarized capacitor",
+      "designator": "C1",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "libReference": "Carrier:C",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/+5V_WEACT",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "100nF 16V X7R",
+      "description": "Unpolarized capacitor",
+      "designator": "C2",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "libReference": "Carrier:C",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/+3V3",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "10uF 10V X7R",
+      "description": "Unpolarized capacitor",
+      "designator": "C3",
+      "footprint": "Carrier:C_0805_2012Metric",
+      "libReference": "Carrier:C",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/+3V3",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "SS14 / SMA",
+      "description": "Blocks reverse feed into external DC/DC when USB is connected. Voltage drop must be checked at peak load.",
+      "designator": "D1",
+      "footprint": "Carrier:D_SMA",
+      "libReference": "Carrier:Schottky",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "K",
+          "net": "/+5V_WEACT",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "A",
+          "net": "/+5V_IN",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "M3",
+      "description": "",
+      "designator": "H1",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "libReference": "Carrier:MountingHole",
+      "pins": []
+    },
+    {
+      "comment": "M3",
+      "description": "",
+      "designator": "H2",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "libReference": "Carrier:MountingHole",
+      "pins": []
+    },
+    {
+      "comment": "M3",
+      "description": "",
+      "designator": "H3",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "libReference": "Carrier:MountingHole",
+      "pins": []
+    },
+    {
+      "comment": "M3",
+      "description": "",
+      "designator": "H4",
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "libReference": "Carrier:MountingHole",
+      "pins": []
+    },
+    {
+      "comment": "WeAct H1 / LEFT",
+      "description": "Top view, antenna up. Physical header numbers from manufacturer schematic.",
+      "designator": "J1",
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "libReference": "Carrier:WeAct_H1",
+      "pins": [
+        {
+          "electrical": "power_out",
+          "name": "3V3",
+          "net": "/+3V3",
+          "number": "1"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "EN",
+          "net": "unconnected-(J1-EN-Pad2)",
+          "number": "2"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO2",
+          "net": "unconnected-(J1-GPIO2-Pad3)",
+          "number": "3"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO3",
+          "net": "unconnected-(J1-GPIO3-Pad4)",
+          "number": "4"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO0",
+          "net": "/BTN_UP",
+          "number": "5"
+        },
+        {
+          "electrical": "bidirectional",
+          "name": "GPIO1",
+          "net": "/ONEWIRE",
+          "number": "6"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO6",
+          "net": "/SCK_MCU",
+          "number": "7"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO7",
+          "net": "unconnected-(J1-GPIO7-Pad8)",
+          "number": "8"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO8",
+          "net": "/MOSI_MCU",
+          "number": "9"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO9",
+          "net": "/BTN_DOWN",
+          "number": "10"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO10",
+          "net": "/TFT_CS",
+          "number": "11"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO26",
+          "net": "unconnected-(J1-GPIO26-Pad12)",
+          "number": "12"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO25",
+          "net": "unconnected-(J1-GPIO25-Pad13)",
+          "number": "13"
+        },
+        {
+          "electrical": "power_in",
+          "name": "5V",
+          "net": "/+5V_WEACT",
+          "number": "14"
+        },
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "15"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC",
+          "net": "unconnected-(J1-NC-Pad16)",
+          "number": "16"
+        }
+      ]
+    },
+    {
+      "comment": "WeAct H3 / RIGHT",
+      "description": "GPIO13/14 USB and GPIO11/12 UART are not routed on carrier.",
+      "designator": "J2",
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "libReference": "Carrier:WeAct_H3",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "TX0",
+          "net": "unconnected-(J2-TX0-Pad2)",
+          "number": "2"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "RX0",
+          "net": "unconnected-(J2-RX0-Pad3)",
+          "number": "3"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO24",
+          "net": "/RELAY_IN",
+          "number": "4"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO23",
+          "net": "/BTN_OK",
+          "number": "5"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC_GPIO15",
+          "net": "unconnected-(J2-NC_GPIO15-Pad6)",
+          "number": "6"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO27",
+          "net": "unconnected-(J2-GPIO27-Pad7)",
+          "number": "7"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO4",
+          "net": "/TFT_DC",
+          "number": "8"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO5",
+          "net": "/TFT_RST",
+          "number": "9"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC",
+          "net": "unconnected-(J2-NC-Pad10)",
+          "number": "10"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO28",
+          "net": "unconnected-(J2-GPIO28-Pad11)",
+          "number": "11"
+        },
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "12"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO14_USB_DP",
+          "net": "unconnected-(J2-GPIO14_USB_DP-Pad13)",
+          "number": "13"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "GPIO13_USB_DM",
+          "net": "unconnected-(J2-GPIO13_USB_DM-Pad14)",
+          "number": "14"
+        },
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "15"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC",
+          "net": "unconnected-(J2-NC-Pad16)",
+          "number": "16"
+        }
+      ]
+    },
+    {
+      "comment": "5V FROM EXTERNAL DC/DC",
+      "description": "Regulated 5 V only. Battery 58 V and TPS54560 remain external.",
+      "designator": "J3",
+      "footprint": "Carrier:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "libReference": "Carrier:Power_In",
+      "pins": [
+        {
+          "electrical": "power_out",
+          "name": "+5V",
+          "net": "/+5V_IN",
+          "number": "1"
+        },
+        {
+          "electrical": "power_out",
+          "name": "GND",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "JST XA B08B-XASK-1 / TFT",
+      "description": "8-pin JST XA side; pin 8 reserved, not connected. Display mechanical mounting not included.",
+      "designator": "J4",
+      "footprint": "Carrier:JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical",
+      "libReference": "Carrier:TFT",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "VCC_3V3",
+          "net": "/+3V3",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "SCL_SCK",
+          "net": "/TFT_SCK",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "SDA_MOSI",
+          "net": "/TFT_MOSI",
+          "number": "4"
+        },
+        {
+          "electrical": "passive",
+          "name": "RST",
+          "net": "/TFT_RST",
+          "number": "5"
+        },
+        {
+          "electrical": "passive",
+          "name": "DC",
+          "net": "/TFT_DC",
+          "number": "6"
+        },
+        {
+          "electrical": "passive",
+          "name": "CS",
+          "net": "/TFT_CS",
+          "number": "7"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC8",
+          "net": "unconnected-(J4-NC8-Pad8)",
+          "number": "8"
+        }
+      ]
+    },
+    {
+      "comment": "JST XA B03B-XASK-1 / DS18B20",
+      "description": "Three-wire sensor. Add 100 nF at remote sensor VDD/GND.",
+      "designator": "J5",
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "libReference": "Carrier:Sensor",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "DQ",
+          "net": "/ONEWIRE",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "VDD_3V3",
+          "net": "/+3V3",
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "comment": "JST XA B03B-XASK-1 / FC65 H",
+      "description": "5 V relay module, set high-level trigger. IN connects directly to GPIO24 (3.3 V), as tested by user. No heater current on carrier.",
+      "designator": "J6",
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "libReference": "Carrier:Relay",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "DC+_5V",
+          "net": "/+5V_IN",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "DC-_GND",
+          "net": "/GND",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "IN_3V3",
+          "net": "/RELAY_IN",
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "comment": "JST XA B04B-XASK-1 / 3 KEYS",
+      "description": "External button PCB. Active-low switches to GND; firmware internal pull-ups.",
+      "designator": "J7",
+      "footprint": "Carrier:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical",
+      "libReference": "Carrier:Buttons",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "UP_GPIO0",
+          "net": "/BTN_UP",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "DOWN_GPIO9",
+          "net": "/BTN_DOWN",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "OK_GPIO23",
+          "net": "/BTN_OK",
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "comment": "4.7k",
+      "description": "Resistor",
+      "designator": "R1",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "libReference": "Carrier:R",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/+3V3",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/ONEWIRE",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "10k",
+      "description": "Resistor",
+      "designator": "R2",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "libReference": "Carrier:R",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/RELAY_IN",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "33R",
+      "description": "Resistor",
+      "designator": "R4",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "libReference": "Carrier:R",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/SCK_MCU",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/TFT_SCK",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "33R",
+      "description": "Resistor",
+      "designator": "R5",
+      "footprint": "Carrier:R_0805_2012Metric",
+      "libReference": "Carrier:R",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/MOSI_MCU",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/TFT_MOSI",
+          "number": "2"
+        }
+      ]
+    }
+  ],
+  "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/JK_BMS_Carrier_RevD.kicad_sch",
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "kicad_status",
+  "success": true,
+  "timeoutSeconds": 130
+}

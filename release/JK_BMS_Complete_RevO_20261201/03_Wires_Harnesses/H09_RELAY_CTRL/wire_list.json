@@ -1,0 +1,131 @@
+[
+ {
+  "id": "H09_RELAY_CTRL-01",
+  "harness": "H09_RELAY_CTRL",
+  "net": "+5V",
+  "from": "J6.1 (XHP-3)",
+  "to": "K1 / +5V",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 30.1,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    49.49,
+    2.0
+   ],
+   [
+    75.3,
+    49.49,
+    1.6
+   ],
+   [
+    75.3,
+    51.5,
+    12
+   ],
+   [
+    75.3,
+    51.5,
+    19.0
+   ],
+   [
+    76.5,
+    51.5,
+    19.0
+   ]
+  ]
+ },
+ {
+  "id": "H09_RELAY_CTRL-02",
+  "harness": "H09_RELAY_CTRL",
+  "net": "GND",
+  "from": "J6.2 (XHP-3)",
+  "to": "K1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 29.9,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 70,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    46.99,
+    2.0
+   ],
+   [
+    75.3,
+    46.99,
+    1.6
+   ],
+   [
+    75.3,
+    46.4,
+    12
+   ],
+   [
+    75.3,
+    46.4,
+    19.0
+   ],
+   [
+    76.5,
+    46.4,
+    19.0
+   ]
+  ]
+ },
+ {
+  "id": "H09_RELAY_CTRL-03",
+  "harness": "H09_RELAY_CTRL",
+  "net": "RELAY_IN",
+  "from": "J6.3 (XHP-3)",
+  "to": "K1 / RELAY_IN",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 30.4,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    44.49,
+    2.0
+   ],
+   [
+    75.3,
+    44.49,
+    1.6
+   ],
+   [
+    75.3,
+    41.3,
+    12
+   ],
+   [
+    75.3,
+    41.3,
+    19.0
+   ],
+   [
+    76.5,
+    41.3,
+    19.0
+   ]
+  ]
+ }
+]

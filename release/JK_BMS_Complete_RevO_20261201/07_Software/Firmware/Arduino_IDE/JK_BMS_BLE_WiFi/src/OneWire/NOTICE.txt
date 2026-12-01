@@ -1,0 +1,5 @@
+Bundled OneWire from https://github.com/PaulStoffregen/OneWire (master fetched 2026-10-14).
+Original copyright and permissive license notices retained in OneWire.cpp.
+Local modification: add CONFIG_IDF_TARGET_ESP32C5 to the five C3/C6 GPIO register-layout branches in util/OneWire_direct_gpio.h. ESP-IDF v5.5 C5 gpio_struct.h confirms these .val registers.
+Bundled to avoid reliance on installed OneWire releases lacking ESP32-C5 support.
+Also removed spurious tokens from the two final #undef directives in OneWire.cpp.

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "deliberateWallCollisionMm3": 0.9999999999999998,
+  "clearOutsideMm3": 0,
+  "scope": "Boolean overlap detector, not a physical fit test"
+}

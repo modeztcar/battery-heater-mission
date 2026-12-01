@@ -1,0 +1,16 @@
+Перегляд готового START_HERE.html не потребує Python, Node.js чи сервера.
+
+Скрипти тут додано для відтворення або перевірки пакета розробником.
+Python-залежності: cadquery 2.5, openpyxl, PyMuPDF.
+Порядок: build_viewer_data.py, build_html.py.
+Для build_html.py потрібен локальний DejaVuSans.ttf у типовому каталозі Linux;
+готовий HTML вже містить цей шрифт. Бібліотека Three.js та її ліцензія — 00_Viewer/vendor.
+
+validate_package.py [шлях_до_вихідного_RevF.zip] перевіряє комплект і, за наявності
+вихідного архіву, тотожність CAD/прошивок/креслень контрольними сумами SHA-256.
+
+Тест браузера: Node.js + Playwright 1.56.1 + встановлений Chromium.
+node test_viewer.cjs
+Необов’язкові змінні: JK_PLAYWRIGHT_MODULE, PLAYWRIGHT_BROWSERS_PATH,
+JK_VIEWER_ROOT (перевірка іншої розпакованої копії), JK_TEST_OUTPUT.
+Мережа в тестовому браузері вимкнена; перевіряється протокол file://.

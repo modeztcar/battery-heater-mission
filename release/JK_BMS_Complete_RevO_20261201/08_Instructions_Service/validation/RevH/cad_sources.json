@@ -1,0 +1,58 @@
+[
+  {
+    "title": "PG7, офіційна модель Weidmüller",
+    "file": "08_Instructions_Service/sources/RevH_CAD/Weidmuller_1909760000_PG7.stp",
+    "url": "https://assets.dam.weidmueller.com/assets/api/ba0a4901-b145-4392-b4cc-5f9012f512c2/original/1909760000.stp",
+    "sha256": "53ec0b4cbbc09bd96f3a3d7382c3234d30f61738b8ad67d500758351a0533dd8",
+    "bytes": 234133
+  },
+  {
+    "title": "PG7, паспорт виробника",
+    "file": "08_Instructions_Service/sources/RevH_CAD/PG7_gland_manufacturer.pdf",
+    "url": "https://datasheet.weidmueller.com/pdf/en/1909760000/scope/2/",
+    "sha256": "38fd54f0c6caf9fbe3f5e78a124c7564689d1f3bc3fcf162e80bd99a9ee4aa54",
+    "bytes": 184314
+  },
+  {
+    "title": "Гайка PG7 AF15×2,8, паспорт",
+    "file": "08_Instructions_Service/sources/RevH_CAD/PG7_nut_manufacturer.pdf",
+    "url": "https://datasheet.weidmueller.com/pdf/en/1694070000/scope/2/",
+    "sha256": "5a0fdbf3e1e5d47c4b39d873e22df2450fc01e1fc39f024fb2e01e36801e647f",
+    "bytes": 94273
+  },
+  {
+    "title": "Шайба PG7 Ø16,5/12,5×2, паспорт",
+    "file": "08_Instructions_Service/sources/RevH_CAD/PG7_washer_manufacturer.pdf",
+    "url": "https://datasheet.weidmueller.com/pdf/en/1719440000/scope/2/",
+    "sha256": "bd13d2db7cd8bc95e3b65922a5a645141b5b99f5b8cf161c6b7a68beafef73db",
+    "bytes": 100253
+  },
+  {
+    "title": "XT60E-M, громадська CAD-модель",
+    "file": "08_Instructions_Service/sources/RevH_CAD/XT60E-M_PedroS235.step",
+    "url": "https://github.com/PedroS235/perceptron_bot/blob/main/CAD/Components/XT60E-M.step",
+    "sha256": "c56e4522fc66034d8e8dab7935b8e2a1cfba7813457267f464589599e1aba9c9",
+    "bytes": 250772
+  },
+  {
+    "title": "XT60E-M, креслення AMASS",
+    "file": "08_Instructions_Service/sources/RevH_CAD/XT60E-M_official.pdf",
+    "url": "https://www.china-amass.net/uploads/36.XT60E-M%EF%BC%88V04%EF%BC%89-SPEC-2025V0.pdf",
+    "sha256": "da461f892dd994c1780aff7fae369f297f30c3b88e3d88d374e00aeacc80f39d",
+    "bytes": 237035
+  },
+  {
+    "title": "XT90 female, громадська CAD-модель",
+    "file": "08_Instructions_Service/sources/RevH_CAD/XT90_F_ZINKTiti.step",
+    "url": "https://github.com/ZINKTiti/30-bibliotheque-Modelisme/blob/7c3f384b877e8f63d8c6bcadda583b8e16325fe6/00%20Modelisme/Accessoires/Connecteur/XT/xt90_female.STEP",
+    "sha256": "563d202153d1eb822d3124f6992c537306349d2929152c284ef80b0436a56293",
+    "bytes": 159829
+  },
+  {
+    "title": "XT90 male, оригінал IGES",
+    "file": "08_Instructions_Service/sources/RevH_CAD/XT90_M_ZINKTiti.igs",
+    "url": "https://github.com/ZINKTiti/30-bibliotheque-Modelisme/blob/7c3f384b877e8f63d8c6bcadda583b8e16325fe6/00%20Modelisme/Accessoires/Connecteur/XT/XT90%20male.igs",
+    "sha256": "972ca96e2f106696b590f77f931403a6973e312eec675c7665397c2a5a27f529",
+    "bytes": 4431186
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "components": 60,
+  "allNativePartPathsInsideRelocatedFolder": true,
+  "originalPackFolderUnavailable": true,
+  "unicodeAndSpacesInPath": true,
+  "featureErrors": 0,
+  "volumeMm3": 178056.98130108303,
+  "checkedFolder": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_RevG_Portability_Check_20261127/Перенесена збірка",
+  "openedPath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevG_Portability_Check_20261127\\Перенесена збірка\\JK_BMS_RevG_Wired.SLDASM"
+}

@@ -1,7 +1,7 @@
 """RevN assets: full STEP assembly with harnesses, SOLIDWORKS STEP sources + conversion queue, XH library STEPs, renders.
 
-Run after harness_revn.py: ~/Workspace/patyx/.venv/bin/python -I tools/revn_assets.py
-Outputs under design/RevN/.
+Run after harness_revn.py [REV]: ~/Workspace/patyx/.venv/bin/python -I tools/revn_assets.py [RevN|RevO]
+Outputs under design/<REV>/.
 """
 import csv
 import json
@@ -16,11 +16,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import revl_upper_case as L  # noqa: E402
 
 ROOT = L.ROOT
-RN = ROOT / "design/RevN"
+REV = sys.argv[1] if len(sys.argv) > 1 else "RevN"
+RN = ROOT / f"design/{REV}"
+# placed parts, base assembly (no harness), upper case and relay for the renders
+GEO = {"RevN": (ROOT / "design/RevM/parts_STEP", ROOT / "design/RevM/JK_BMS_RevM_Assembly.step",
+                ROOT / "design/RevM/01_Upper_case_RevM.step", ROOT / "design/RevM/parts_STEP/10_Relay_FC65_RevK.step"),
+       "RevO": (ROOT / "design/RevO/parts_STEP", ROOT / "design/RevO/JK_BMS_RevO_Assembly.step",
+                ROOT / "design/RevO/01_Upper_case_RevO.step", ROOT / "design/RevO/parts_STEP/10_Relay_FC65_RevO.step")}[REV]
 SW = RN / "solidworks"
 SRC = SW / "STEP_Sources"
 OLD_SW = ROOT / "release/RevJ/05_SOLIDWORKS"
-SCR = Path("/private/tmp/claude-501/-Users-patyx/ff156e7f-e0d1-4052-875d-73d63496c3fd/scratchpad/revn_render")
+SCR = Path("/private/tmp/claude-501/-Users-patyx/ff156e7f-e0d1-4052-875d-73d63496c3fd/scratchpad") / f"{REV.lower()}_render"
 
 DROP = {"P01_01_Upper_case_RevJ", "P02_02_Lower_cover_RevJ", "P03_03_Carrier_RevD_JST_XA", "P04_04_WeAct_envelope_USB_two_ports",
         "P09_10_Relay_FC65_cooler", "P37_21_J4_Mating_XAP_8", "P38_21_J5_Mating_XAP_3", "P39_21_J6_Mating_XAP_3",
@@ -52,7 +58,7 @@ def main():
             shutil.copy2(ROOT / "release/RevJ" / r["source"], SRC / Path(r["source"]).name)
             r["status"] = "native SLDPRT from RevJ (unchanged geometry)"
             rows.append(r)
-    PS = ROOT / "design/RevM/parts_STEP"
+    PS = GEO[0]
     new = [(f"N_{p.stem}", p, "placed_part", True) for p in sorted(PS.glob("*.step"))]
     new += [(f"WIRE_{p.stem.replace('WIRE_', '')}", p, "harness", True) for p in sorted((RN / "harness/step").glob("*.step"))]
     for n in (2, 3, 4, 8):
@@ -70,7 +76,7 @@ def main():
         r["source"] = f"05_SOLIDWORKS/STEP_Sources/{Path(r['source']).name}"
     keys = ["assembly", "assembly_translation_mm", "category", "expected_bounds_mm", "expected_solids", "expected_volume_mm3",
             "name", "native", "source", "status"]
-    with open(SW / "Native_models_catalogue_RevN.csv", "w", newline="", encoding="utf-8-sig") as f:
+    with open(SW / f"Native_models_catalogue_{REV}.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=keys)
         w.writeheader()
         w.writerows(rows)
@@ -78,27 +84,27 @@ def main():
               "assembly": r["assembly"] == "True", "expected_volume_mm3": float(r["expected_volume_mm3"]),
               "expected_bounds_mm": json.loads(r["expected_bounds_mm"]), "expected_solids": int(r["expected_solids"]),
               "existing_native_RevJ": r["status"].startswith("native")} for r in rows]
-    (SW / "solidworks_conversion_queue_RevN.json").write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
+    (SW / f"solidworks_conversion_queue_{REV}.json").write_text(json.dumps(queue, ensure_ascii=False, indent=1), encoding="utf-8")
     keep_native = [r["native"] for r in rows if r["status"].startswith("native")]
     (SW / "keep_native_RevJ.json").write_text(json.dumps(keep_native, indent=1), encoding="utf-8")
     print(f"solidworks: {len(rows)} entries, {sum(1 for r in rows if r['assembly'] == 'True')} in assembly, "
           f"{len(keep_native)} existing SLDPRT kept, {len(rows) - len(keep_native)} to convert")
 
     # 2. full assembly STEP with harnesses
-    asm = [cq.importers.importStep(str(ROOT / "design/RevM/JK_BMS_RevM_Assembly.step")).val()]
+    asm = [cq.importers.importStep(str(GEO[1])).val()]
     asm += [cq.importers.importStep(str(p)).val() for p in sorted((RN / "harness/step").glob("*.step"))]
-    cq.exporters.export(cq.Workplane().add(cq.Compound.makeCompound(asm)), str(RN / "JK_BMS_RevN_Assembly.step"))
+    cq.exporters.export(cq.Workplane().add(cq.Compound.makeCompound(asm)), str(RN / f"JK_BMS_{REV}_Assembly.step"))
     print("assembly STEP written")
 
     # 3. renders (Blender workbench) of the harness in the case
     SCR.mkdir(parents=True, exist_ok=True)
-    for name, p in (("case", ROOT / "design/RevM/01_Upper_case_RevM.step"), ("carrier", PS / "03_Carrier_RevF.step"),
-                    ("xh", PS / "03b_Carrier_RevF_XH_J3_J7.step"), ("relay", PS / "10_Relay_FC65_RevK.step"),
+    for name, p in (("case", GEO[2]), ("carrier", PS / "03_Carrier_RevF.step"),
+                    ("xh", PS / "03b_Carrier_RevF_XH_J3_J7.step"), ("relay", GEO[3]),
                     ("dcdc", PS / "22_TPS54560_RevK.step"), ("tft", L.PARTS / "05_TFT_GMT02002_58x28_RevI.step")):
         cq.exporters.export(cq.importers.importStep(str(p)), str(SCR / f"{name}.stl"), tolerance=0.05, angularTolerance=0.25)
     for p in (RN / "harness/stl").glob("*.stl"):
         shutil.copy2(p, SCR / p.name)
-    routes = json.loads((RN / "harness/wire_routes_RevN.json").read_text())
+    routes = json.loads((RN / f"harness/wire_routes_{REV}.json").read_text())
     (SCR / "colors.json").write_text(json.dumps({r["id"]: r["color"] for r in routes}))
     for view in ("open_side", "relay_dcdc", "tft_keys"):
         subprocess.run(["blender", "-b", "-P", str(ROOT / "tools/revn_render_scene.py"), "--", str(SCR),

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "file": "01_Upper_case_RevJ.stl",
+      "openOrNonManifoldEdges": 0,
+      "triangles": 40874
+    },
+    {
+      "file": "02_Lower_cover_RevJ.stl",
+      "openOrNonManifoldEdges": 0,
+      "triangles": 6042
+    },
+    {
+      "file": "09_Button_cradle_RevD.stl",
+      "openOrNonManifoldEdges": 0,
+      "triangles": 568
+    },
+    {
+      "file": "ESP32_retainer_RevJ.stl",
+      "openOrNonManifoldEdges": 0,
+      "triangles": 1076
+    },
+    {
+      "file": "Glass_spacer_52x36x1_RevI.stl",
+      "openOrNonManifoldEdges": 0,
+      "triangles": 32
+    }
+  ]
+}
