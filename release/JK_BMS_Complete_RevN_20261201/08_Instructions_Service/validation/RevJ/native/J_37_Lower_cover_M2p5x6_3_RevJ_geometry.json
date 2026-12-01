@@ -1,0 +1,80 @@
+{
+  "_hint": "GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 23.3 GB of 25.8 GB committed (90.2 %), 2.5 GB available. SOLIDWORKS holds 2.4 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.4 GB, chrome.exe 1.3 GB (19 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.9 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": [
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 123.975,
+      "bbox": {
+        "maxMm": [
+          5.75,
+          68.75,
+          3.5
+        ],
+        "minMm": [
+          1.25,
+          64.25,
+          -5.0
+        ]
+      },
+      "centerOfMassMm": [
+        3.5,
+        66.5,
+        -1.764
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 12,
+      "isSolid": true,
+      "massKg": 6.436347088820692e-05,
+      "name": "J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.step<1>",
+      "sizeMm": {
+        "x": 4.5,
+        "y": 4.5,
+        "z": 8.5
+      },
+      "visible": true,
+      "volumeMm3": 64.363
+    }
+  ],
+  "bodyCount": 1,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT",
+    "title": "J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT",
+    "type": "part"
+  },
+  "documentName": "J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT",
+  "durationMs": 1251,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 2587,
+    "commitUsedPercent": 90.2,
+    "largestHolders": "msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.4 GB, chrome.exe 1.3 GB (19 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.9 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2506
+  },
+  "output": "{\"_hint\":\"GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 23.3 GB of 25.8 GB committed (90.2 %), 2.5 GB available. SOLIDWORKS holds 2.4 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.4 GB, chrome.exe 1.3 GB (19 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.9 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":[{\"appearanceRgb\":[202,209,238],\"areaMm2\":123.975,\"bbox\":{\"maxMm\":[5.75,68.75,3.5],\"minMm\":[1.25,64.25,-5.0]},\"centerOfMassMm\":[3.5,66.5,-1.764],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":12,\"isSolid\":true,\"massKg\":0.00006436347088820692,\"name\":\"J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.step<1>\",\"sizeMm\":{\"x\":4.5,\"y\":4.5,\"z\":8.5},\"visible\":true,\"volumeMm3\":64.363}],\"bodyCount\":1,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT\",\"title\":\"J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT\",\"type\":\"part\"},\"documentName\":\"J_37_Lower_cover_M2p5x6_3_RevJ_RevJ-1796043965062.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":2587,\"commitUsedPercent\":90.2,\"largestHolders\":\"msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.4 GB, chrome.exe 1.3 GB (19 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.9 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2506},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 374s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":\"mm\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 374s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": "mm"
+}

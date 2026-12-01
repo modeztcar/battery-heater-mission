@@ -1,0 +1,485 @@
+{
+  "status": "PASS",
+  "validPlacedShapes": 63,
+  "pairChecks": 68,
+  "checks": [
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "02_Lower_cover_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "32_ESP32_removable_retainer_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "35_Relay_edge_washer_M2_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "35_Relay_edge_washer_M2_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "35_Relay_edge_washer_M2_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "35_Relay_edge_washer_M2_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "07_Tact_3bit_35x14",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "13a_Hollyland_Fuse_5x20",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "14_XT60E_M_male_contacts_RevI",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_4.25_RevI",
+      "b": "02_Lower_cover_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "03_Carrier_RevD_JST_XA",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "14_XT60E_M_Inside_RevI",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0.035243863738173925,
+      "tolerance_mm3": 0.1,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "18_Upper_mount_M3x12_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "18_Upper_mount_M3x12_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "18_Upper_mount_M3x12_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "18_Upper_mount_M3x12_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "37_Lower_cover_M2p5x6_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "37_Lower_cover_M2p5x6_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "37_Lower_cover_M2p5x6_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevJ",
+      "b": "37_Lower_cover_M2p5x6_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "04_WeAct_envelope_USB_two_ports",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "04_WeAct_envelope_USB_two_ports",
+      "b": "32_ESP32_removable_retainer_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "26_SP58_heatshrink_reference",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "28_CS1_100nF_near_probe",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "03_Carrier_RevD_JST_XA",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "03_Carrier_RevD_JST_XA",
+      "b": "32_ESP32_removable_retainer_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_2_Standard12p5_RevJ",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "25_RT1_MF72_5D13_5ohm_5A",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "09_Button_cradle_RevD",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_3_Standard12p5_RevJ",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "21_J7_Mating_XAP_4",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "14_XT60E_M_Inside_RevI",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "13_KLS5-254-2_Holder",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "21_J6_Mating_XAP_3",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "21_J4_Mating_XAP_8",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "06_TFT_active_area_RevI",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "33_Upper_retainer_M2x5_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "33_Upper_retainer_M2x5_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "34_DCDC_washer_M2_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "34_DCDC_washer_M2_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "27_SPGND_heatshrink_reference",
+      "b": "01_Upper_case_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "11_PG7_1_Standard12p5_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "21_J5_Mating_XAP_3",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "30_Protective_glass_52x36x2_RevI",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "32_ESP32_removable_retainer_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "34_DCDC_washer_M2_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "34_DCDC_washer_M2_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "35_Relay_edge_washer_M2_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "35_Relay_edge_washer_M2_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "35_Relay_edge_washer_M2_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevJ",
+      "b": "35_Relay_edge_washer_M2_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "32_ESP32_removable_retainer_RevJ",
+      "b": "18_Upper_mount_M3x12_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "32_ESP32_removable_retainer_RevJ",
+      "b": "33_Upper_retainer_M2x5_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "32_ESP32_removable_retainer_RevJ",
+      "b": "33_Upper_retainer_M2x5_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "33_Upper_retainer_M2x5_1_RevJ",
+      "b": "34_DCDC_washer_M2_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "33_Upper_retainer_M2x5_2_RevJ",
+      "b": "34_DCDC_washer_M2_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "35_Relay_edge_washer_M2_1_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_1_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "35_Relay_edge_washer_M2_2_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_2_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "35_Relay_edge_washer_M2_3_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_3_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    },
+    {
+      "a": "35_Relay_edge_washer_M2_4_RevJ",
+      "b": "36_Relay_edge_screw_M2x5_4_RevJ",
+      "volume_mm3": 0,
+      "tolerance_mm3": 0.01,
+      "pass_": true
+    }
+  ],
+  "scope": "Selected rigid-body interfaces changed by RevJ; metric pilot/thread contacts excluded; inherited seam tolerance 0.1 mm3, others 0.01 mm3",
+  "physicalFit": "not_tested"
+}

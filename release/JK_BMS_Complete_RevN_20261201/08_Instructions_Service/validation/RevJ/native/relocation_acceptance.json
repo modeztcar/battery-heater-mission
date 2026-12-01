@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "components": 75,
+  "featureErrors": 0,
+  "needsRebuild": false,
+  "allNativePartPathsInsideRelocatedFolder": true,
+  "allResolvedNativeDependenciesInsideRelocatedFolder": true,
+  "resolvedDependencyPaths": 75,
+  "sourceFoldersHidden": false,
+  "sourceReviewAssemblyMayRemainOpen": true,
+  "unicodeAndSpacesInPath": true,
+  "volumeMm3": 178344.7961198967,
+  "openedPath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+  "files": 151,
+  "note": "Source review documents were left untouched. Acceptance requires every BOM and resolved dependency path to point into the copied folder despite their availability."
+}

@@ -1,0 +1,11 @@
+{
+ "internal_wires": 28,
+ "cut_totals_mm_by_AWG": {
+  "14": 120,
+  "20": 530,
+  "24": 250,
+  "26": 1345
+ },
+ "collisions": 0,
+ "note": "RevN: case RevM, carrier RevF (JST XH side entry, bottom side). Estimates with service loops; fit before cutting."
+}

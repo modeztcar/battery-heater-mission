@@ -1,0 +1,26 @@
+{
+  "source": "JK_BMS_Complete_RevH_Offline_20261129.zip",
+  "sha256": "23b39b65e02199dc40220f4faf1ad4e4189c23268785a2d33aa6ac0b3d0a1d49",
+  "date": "2026-11-30",
+  "requirements": {
+    "PG7_case_hole_mm": 12.0,
+    "XT60_mount": "inside",
+    "LCD_mount_pitch_mm": [
+      58,
+      28
+    ],
+    "LCD_body_mm": [
+      52,
+      36.5
+    ],
+    "cover_glass_mm": [
+      52,
+      36
+    ],
+    "cover_glass_thickness_mm": [
+      1,
+      2
+    ],
+    "DCDC_bay_length_increase_mm": 0.5
+  }
+}

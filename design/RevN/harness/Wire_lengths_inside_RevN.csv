@@ -1,0 +1,29 @@
+﻿id,harness,net,from,to,color,AWG,route_mm,service_allowance_mm,termination_allowance_total_mm,cut_length_mm,cut_note
+H01_POWER_IN-01,H01_POWER_IN,BAT58,PG7-1 / АКБ+,FU1 / вхід,red,14,37.3,12,12,65,Безперервний провід через PG7-1 до XT90 (зовнішня частина — за місцем)
+H01_POWER_IN-02,H01_POWER_IN,GND,PG7-2 / АКБ−,SP_GND,black,14,27.8,12,12,55,Безперервний провід через PG7-2 до XT90 (зовнішня частина — за місцем)
+H02_58V_BRANCH-01,H02_58V_BRANCH,58V_FUSED,FU1 / вихід,SP_58V,red,20,9.6,12,10,35,Відрізати після примірки
+H02_58V_BRANCH-02,H02_58V_BRANCH,58V_FUSED,SP_58V,K1 COM,red,20,32.0,30,10,75,Відрізати після примірки
+H02_58V_BRANCH-03,H02_58V_BRANCH,58V_FUSED,SP_58V,RT1 / вхід,red,20,12.8,12,10,35,Відрізати після примірки
+H03_DCDC_INPUT-01,H03_DCDC_INPUT,DCDC_VIN,RT1 / вихід,TPS54560 VIN+,red,20,81.4,35,10,130,Відрізати після примірки
+H03_DCDC_INPUT-02,H03_DCDC_INPUT,GND,SP_GND,TPS54560 VIN−,black,20,106.9,35,10,155,Відрізати після примірки
+H04_5V_CARRIER-01,H04_5V_CARRIER,+5V,TPS54560 OUT+,J3.1 +5V (XHP-2),red,24,77.1,35,10,125,Відрізати після примірки
+H04_5V_CARRIER-02,H04_5V_CARRIER,GND,TPS54560 OUT−,J3.2 GND (XHP-2),black,24,78.1,35,10,125,Відрізати після примірки
+H05_HEATER_OUT-01,H05_HEATER_OUT,58V_HEAT,K1 NO,XT60E-M / +,red,20,24.2,30,10,65,Відрізати після примірки
+H05_HEATER_OUT-02,H05_HEATER_OUT,GND,SP_GND,XT60E-M / −,black,20,10.4,12,10,35,Відрізати після примірки
+H06_TFT-01,H06_TFT,GND,J4.1 (XHP-8),TFT 1 / GND,black,26,42.4,25,10,80,Відрізати після примірки
+H06_TFT-02,H06_TFT,+3V3,J4.2 (XHP-8),TFT 2 / +3V3,red,26,41.3,25,10,80,Відрізати після примірки
+H06_TFT-03,H06_TFT,TFT_SCK,J4.3 (XHP-8),TFT 3 / TFT_SCK,yellow,26,40.5,25,10,80,Відрізати після примірки
+H06_TFT-04,H06_TFT,TFT_MOSI,J4.4 (XHP-8),TFT 4 / TFT_MOSI,green,26,40.3,25,10,80,Відрізати після примірки
+H06_TFT-05,H06_TFT,TFT_RST,J4.5 (XHP-8),TFT 5 / TFT_RST,blue,26,43.8,25,10,80,Відрізати після примірки
+H06_TFT-06,H06_TFT,TFT_DC,J4.6 (XHP-8),TFT 6 / TFT_DC,white,26,50.1,25,10,90,Відрізати після примірки
+H06_TFT-07,H06_TFT,TFT_CS,J4.7 (XHP-8),TFT 7 / TFT_CS,orange,26,56.9,25,10,95,Відрізати після примірки
+H07_SENSOR-01,H07_SENSOR,GND,J5.1 (XHP-3),PG7-3 / TS1 GND,black,26,32.3,20,8,65,"Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати"
+H07_SENSOR-02,H07_SENSOR,ONEWIRE,J5.2 (XHP-3),PG7-3 / TS1 ONEWIRE,yellow,26,32.4,20,8,65,"Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати"
+H07_SENSOR-03,H07_SENSOR,+3V3,J5.3 (XHP-3),PG7-3 / TS1 +3V3,red,26,32.8,20,8,65,"Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати"
+H08_KEYS-01,H08_KEYS,GND,J7.1 (XHP-4),SW1 / GND,black,26,52.1,25,10,90,Відрізати після примірки
+H08_KEYS-02,H08_KEYS,BTN_UP,J7.2 (XHP-4),SW1 / BTN_UP,green,26,48.5,25,10,85,Відрізати після примірки
+H08_KEYS-03,H08_KEYS,BTN_DOWN,J7.3 (XHP-4),SW1 / BTN_DOWN,blue,26,45.6,25,10,85,Відрізати після примірки
+H08_KEYS-04,H08_KEYS,BTN_OK,J7.4 (XHP-4),SW1 / BTN_OK,white,26,43.5,25,10,80,Відрізати після примірки
+H09_RELAY_CTRL-01,H09_RELAY_CTRL,+5V,J6.1 (XHP-3),K1 / +5V,red,26,32.6,30,10,75,Відрізати після примірки
+H09_RELAY_CTRL-02,H09_RELAY_CTRL,GND,J6.2 (XHP-3),K1 / GND,black,26,32.4,30,10,75,Відрізати після примірки
+H09_RELAY_CTRL-03,H09_RELAY_CTRL,RELAY_IN,J6.3 (XHP-3),K1 / RELAY_IN,yellow,26,32.9,30,10,75,Відрізати після примірки

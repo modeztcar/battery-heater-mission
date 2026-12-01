@@ -1,0 +1,28 @@
+{
+  "_hint": "Target it with `path` (unambiguous) or `name` (its title — NOT unique, so a title matching two open documents is refused with ambiguous_target); with neither, the ACTIVE document is closed. On a document this bridge did not create: save:true WRITES their file and needs confirm:true + reason (errorCode not_bridge_document), and save:false on one with unsaved changes needs the same (errorCode unsaved_documents). Every close is recorded in swx_action_ledger.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bridgeCreatedDocument": true,
+  "closed": "JK_BMS_RevJ_UpperMount.SLDASM",
+  "document": "JK_BMS_RevJ_UpperMount.SLDASM",
+  "durationMs": 15327,
+  "error": "",
+  "output": "{\"_hint\":\"Target it with `path` (unambiguous) or `name` (its title — NOT unique, so a title matching two open documents is refused with ambiguous_target); with neither, the ACTIVE document is closed. On a document this bridge did not create: save:true WRITES their file and needs confirm:true + reason (errorCode not_bridge_document), and save:false on one with unsaved changes needs the same (errorCode unsaved_documents). Every close is recorded in swx_action_ledger.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bridgeCreatedDocument\":true,\"closed\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"document\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3800s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"saved\":false,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180}",
+  "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3800s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "saved": false,
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180
+}

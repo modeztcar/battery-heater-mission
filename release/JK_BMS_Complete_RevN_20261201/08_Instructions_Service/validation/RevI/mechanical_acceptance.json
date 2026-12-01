@@ -1,0 +1,559 @@
+{
+  "status": "PASS",
+  "valid_placed_shapes": 53,
+  "checks": [
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "02_Lower_cover_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "10_Relay_FC65_cooler",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "07_Tact_3bit_35x14",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "19_Nut_3_M3_simplified",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "18_Screw_3_M3x12",
+      "b": "02_Lower_cover_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "18_Screw_3_M3x12",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "13a_Hollyland_Fuse_5x20",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "19_Nut_1_M3_simplified",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "14_XT60E_M_male_contacts_RevI",
+      "b": "14_XT60E_M_Inside_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "14_XT60E_M_male_contacts_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "19_Nut_4_M3_simplified",
+      "b": "11_PG7_3_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "19_Nut_4_M3_simplified",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "17_Spacer_3_D5_d3p2_L5",
+      "b": "02_Lower_cover_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "17_Spacer_3_D5_d3p2_L5",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "20_Button_screw_M2_1",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "29_TPS54560_tray_Lplus0p5_RevI",
+      "b": "02_Lower_cover_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "29_TPS54560_tray_Lplus0p5_RevI",
+      "b": "22_TPS54560_58V_to_5V",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "29_TPS54560_tray_Lplus0p5_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "12_Cable_1_D5",
+      "b": "11_PG7_1_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_4.25_RevI",
+      "b": "02_Lower_cover_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_4.25_RevI",
+      "b": "14_XT60E_M_Inside_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_4.25_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "18_Screw_1_M3x12",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "17_Spacer_4_D5_d3p2_L5",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "03_Carrier_RevD_JST_XA",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "17_Spacer_2_D5_d3p2_L5",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "14_XT60E_M_Inside_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "18_Screw_2_M3x12",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "18_Screw_4_M3x12",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "02_Lower_cover_RevI",
+      "b": "17_Spacer_1_D5_d3p2_L5",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "18_Screw_1_M3x12",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "04_WeAct_envelope_USB_two_ports",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "26_SP58_heatshrink_reference",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "28_CS1_100nF_near_probe",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "17_Spacer_4_D5_d3p2_L5",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "20_Button_screw_M2_2",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "12_Cable_3_D5",
+      "b": "11_PG7_3_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "03_Carrier_RevD_JST_XA",
+      "b": "11_PG7_3_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "03_Carrier_RevD_JST_XA",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "19_Nut_2_M3_simplified",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_24.75_RevI",
+      "b": "14_XT60E_M_Inside_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "15_XT60_M2p5x6_24.75_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_2_D12_reference_RevI",
+      "b": "12_Cable_2_D5",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_2_D12_reference_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_2_D12_reference_RevI",
+      "b": "11_PG7_1_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "25_RT1_MF72_5D13_5ohm_5A",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "09_Button_cradle_RevD",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "17_Spacer_2_D5_d3p2_L5",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "06_TFT_active_area_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "31_TFT_M2x5_1_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "31_TFT_M2x5_2_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "31_TFT_M2x5_3_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "05_TFT_GMT02002_58x28_RevI",
+      "b": "31_TFT_M2x5_4_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_3_D12_reference_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "11_PG7_3_D12_reference_RevI",
+      "b": "18_Screw_4_M3x12",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "21_J7_Mating_XAP_4",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "14_XT60E_M_Inside_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "13_KLS5-254-2_Holder",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "18_Screw_2_M3x12",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "21_J6_Mating_XAP_3",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "21_J4_Mating_XAP_8",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "06_TFT_active_area_RevI",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "22_TPS54560_58V_to_5V",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "27_SPGND_heatshrink_reference",
+      "b": "01_Upper_case_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "11_PG7_1_D12_reference_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "21_J5_Mating_XAP_3",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "18_Screw_4_M3x12",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "17_Spacer_1_D5_d3p2_L5",
+      "intersection_mm3": 0,
+      "pass_": true
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "30_Protective_glass_52x36x2_RevI",
+      "intersection_mm3": 0,
+      "pass_": true
+    }
+  ],
+  "failures": [],
+  "intentional_thread_engagement": [
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "31_TFT_M2x5_1_RevI",
+      "intersection_mm3": 4.297698750110831,
+      "reason": "M2 nominal thread engagement in 1.6 mm tap pilot; tap before installation."
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "31_TFT_M2x5_2_RevI",
+      "intersection_mm3": 4.297698750110823,
+      "reason": "M2 nominal thread engagement in 1.6 mm tap pilot; tap before installation."
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "31_TFT_M2x5_3_RevI",
+      "intersection_mm3": 4.297698750110842,
+      "reason": "M2 nominal thread engagement in 1.6 mm tap pilot; tap before installation."
+    },
+    {
+      "a": "01_Upper_case_RevI",
+      "b": "31_TFT_M2x5_4_RevI",
+      "intersection_mm3": 4.297698750110833,
+      "reason": "M2 nominal thread engagement in 1.6 mm tap pilot; tap before installation."
+    }
+  ],
+  "pg7_bore_checks": [
+    {
+      "center": [
+        155.8600862827185,
+        29,
+        14.460558784
+      ],
+      "diameter_mm": 12,
+      "empty_volume_mm3": 0,
+      "wall_probe_outside_radius_mm": 6.1
+    },
+    {
+      "center": [
+        155.8600862827185,
+        45.5,
+        14.460558784
+      ],
+      "diameter_mm": 12,
+      "empty_volume_mm3": 0,
+      "wall_probe_outside_radius_mm": 6.1
+    },
+    {
+      "center": [
+        0,
+        51,
+        15.5
+      ],
+      "diameter_mm": 12,
+      "empty_volume_mm3": 0,
+      "wall_probe_outside_radius_mm": 6.1
+    }
+  ],
+  "lcd_hole_pitch_mm": [
+    58,
+    28
+  ],
+  "lcd_holes_verified": 4,
+  "glass_mm": [
+    52,
+    36,
+    2
+  ],
+  "glass_side_clearance_mm": 0.2,
+  "negative_control_glass_overlap_mm3": 107.27999999999975,
+  "xt60_inside_flange_plane_x": 153.3600862827185,
+  "xt90_sk1_clearance_mm": 27.716220678383706,
+  "case_lid_tray_each_one_solid": true,
+  "physical_fit": "not_tested",
+  "scope": "All changed placed parts against the saved placed assembly, by solid pairs; M2 thread engagement excluded. Wire-to-wire and full electrical acceptance are separate.",
+  "nativeExactBounds": {
+    "status": "PASS",
+    "method": "IBody2.GetExtremePoint, six axes",
+    "components": 21,
+    "maxErrorMm": 0.002014947676002521
+  },
+  "nativeTftPinrow": {
+    "status": "PASS",
+    "nativePadBodies": 7,
+    "pcbShortEdgeX": 6.930043,
+    "padCenterX": 9.730043,
+    "padRowFromEdgeMm": 2.8,
+    "source": "manufacturer drawing, 2.8 mm row / 5.6 mm BL offset",
+    "nativeCenters": [
+      [
+        9.73,
+        22.215,
+        22.888
+      ],
+      [
+        9.73,
+        29.835,
+        22.888
+      ],
+      [
+        9.73,
+        17.135,
+        22.888
+      ],
+      [
+        9.73,
+        24.755,
+        22.888
+      ],
+      [
+        9.73,
+        19.675,
+        22.888
+      ],
+      [
+        9.73,
+        27.295,
+        22.888
+      ],
+      [
+        9.73,
+        14.595,
+        22.888
+      ]
+    ]
+  }
+}

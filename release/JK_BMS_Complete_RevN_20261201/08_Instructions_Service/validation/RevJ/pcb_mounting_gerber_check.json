@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "drill_file": "06_KiCad_Gerber/Carrier_RevD/gerbers/JK_BMS_Carrier_RevD-NPTH.drl",
+  "hole_diameter_mm": 3.2,
+  "world_holes_mm": [
+    [
+      8.0,
+      13.5
+    ],
+    [
+      8.0,
+      59.5
+    ],
+    [
+      27.0,
+      13.5
+    ],
+    [
+      37.0,
+      59.5
+    ]
+  ],
+  "gerber_holes_mm": [
+    [
+      87.0,
+      -100.0
+    ],
+    [
+      97.0,
+      -54.0
+    ],
+    [
+      116.0,
+      -54.0
+    ],
+    [
+      116.0,
+      -100.0
+    ]
+  ],
+  "rigid_transform": "Xcase=124-Xgerber; Ycase=-40.5-Ygerber; KiCad Gerber Y is negative",
+  "layout_unchanged": true
+}

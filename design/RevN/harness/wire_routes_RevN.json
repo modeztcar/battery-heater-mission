@@ -1,0 +1,1166 @@
+[
+ {
+  "id": "H01_POWER_IN-01",
+  "harness": "H01_POWER_IN",
+  "net": "BAT58",
+  "from": "PG7-1 / АКБ+",
+  "to": "FU1 / вхід",
+  "color": "red",
+  "AWG": "14",
+  "outer_diameter_mm": 3.2,
+  "route_mm": 37.3,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 12,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Безперервний провід через PG7-1 до XT90 (зовнішня частина — за місцем)",
+  "points_mm": [
+   [
+    149,
+    29,
+    14.46
+   ],
+   [
+    136,
+    29,
+    11
+   ],
+   [
+    125,
+    23,
+    11
+   ],
+   [
+    127,
+    12.42,
+    14.46
+   ]
+  ]
+ },
+ {
+  "id": "H01_POWER_IN-02",
+  "harness": "H01_POWER_IN",
+  "net": "GND",
+  "from": "PG7-2 / АКБ−",
+  "to": "SP_GND",
+  "color": "black",
+  "AWG": "14",
+  "outer_diameter_mm": 3.2,
+  "route_mm": 27.8,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 12,
+  "cut_length_mm": 55,
+  "inside_case": true,
+  "cut_note": "Безперервний провід через PG7-2 до XT90 (зовнішня частина — за місцем)",
+  "points_mm": [
+   [
+    149,
+    45.5,
+    14.46
+   ],
+   [
+    138,
+    52,
+    11
+   ],
+   [
+    132,
+    60,
+    10
+   ],
+   [
+    130,
+    64,
+    10
+   ]
+  ]
+ },
+ {
+  "id": "H02_58V_BRANCH-01",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "FU1 / вихід",
+  "to": "SP_58V",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 9.6,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 35,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    137,
+    18.5,
+    14.46
+   ],
+   [
+    134,
+    22,
+    12
+   ],
+   [
+    131,
+    25,
+    11
+   ]
+  ]
+ },
+ {
+  "id": "H02_58V_BRANCH-02",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "SP_58V",
+  "to": "K1 COM",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 32.0,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    131,
+    25,
+    11
+   ],
+   [
+    129,
+    40,
+    15
+   ],
+   [
+    128.2,
+    51.4,
+    21.5
+   ],
+   [
+    125,
+    51.4,
+    21.5
+   ]
+  ]
+ },
+ {
+  "id": "H02_58V_BRANCH-03",
+  "harness": "H02_58V_BRANCH",
+  "net": "58V_FUSED",
+  "from": "SP_58V",
+  "to": "RT1 / вхід",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 12.8,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 35,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    131,
+    25,
+    11
+   ],
+   [
+    133.7,
+    30,
+    14
+   ],
+   [
+    133.7,
+    35,
+    18
+   ]
+  ]
+ },
+ {
+  "id": "H03_DCDC_INPUT-01",
+  "harness": "H03_DCDC_INPUT",
+  "net": "DCDC_VIN",
+  "from": "RT1 / вихід",
+  "to": "TPS54560 VIN+",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 81.4,
+  "service_allowance_mm": 35,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 130,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    141.2,
+    35,
+    18
+   ],
+   [
+    138,
+    28,
+    13
+   ],
+   [
+    128,
+    27.2,
+    12
+   ],
+   [
+    90,
+    27.2,
+    12
+   ],
+   [
+    82.25,
+    19.35,
+    14
+   ],
+   [
+    82.25,
+    19.35,
+    26.9
+   ]
+  ]
+ },
+ {
+  "id": "H03_DCDC_INPUT-02",
+  "harness": "H03_DCDC_INPUT",
+  "net": "GND",
+  "from": "SP_GND",
+  "to": "TPS54560 VIN−",
+  "color": "black",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 106.9,
+  "service_allowance_mm": 35,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 155,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    130,
+    64,
+    10
+   ],
+   [
+    128.2,
+    60,
+    10
+   ],
+   [
+    128.2,
+    28.2,
+    10
+   ],
+   [
+    92,
+    28.2,
+    10
+   ],
+   [
+    82.25,
+    9.35,
+    14
+   ],
+   [
+    82.25,
+    9.35,
+    26.9
+   ]
+  ]
+ },
+ {
+  "id": "H04_5V_CARRIER-01",
+  "harness": "H04_5V_CARRIER",
+  "net": "+5V",
+  "from": "TPS54560 OUT+",
+  "to": "J3.1 +5V (XHP-2)",
+  "color": "red",
+  "AWG": "24",
+  "outer_diameter_mm": 1.3,
+  "route_mm": 77.1,
+  "service_allowance_mm": 35,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 125,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    118.25,
+    19.35,
+    26.9
+   ],
+   [
+    118.25,
+    19.35,
+    14
+   ],
+   [
+    115.25,
+    19.35,
+    1.5
+   ],
+   [
+    75.5,
+    21.0,
+    1.5
+   ],
+   [
+    64.0,
+    21.0,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "H04_5V_CARRIER-02",
+  "harness": "H04_5V_CARRIER",
+  "net": "GND",
+  "from": "TPS54560 OUT−",
+  "to": "J3.2 GND (XHP-2)",
+  "color": "black",
+  "AWG": "24",
+  "outer_diameter_mm": 1.3,
+  "route_mm": 78.1,
+  "service_allowance_mm": 35,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 125,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    118.25,
+    9.35,
+    26.9
+   ],
+   [
+    118.25,
+    9.35,
+    14
+   ],
+   [
+    115.25,
+    9.35,
+    1.5
+   ],
+   [
+    75.5,
+    18.5,
+    1.5
+   ],
+   [
+    64.0,
+    18.5,
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "H05_HEATER_OUT-01",
+  "harness": "H05_HEATER_OUT",
+  "net": "58V_HEAT",
+  "from": "K1 NO",
+  "to": "XT60E-M / +",
+  "color": "red",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 24.2,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    125,
+    46.3,
+    21.5
+   ],
+   [
+    128.2,
+    46.3,
+    21.5
+   ],
+   [
+    132,
+    58,
+    18.1
+   ],
+   [
+    139.8,
+    60.7,
+    18.1
+   ]
+  ]
+ },
+ {
+  "id": "H05_HEATER_OUT-02",
+  "harness": "H05_HEATER_OUT",
+  "net": "GND",
+  "from": "SP_GND",
+  "to": "XT60E-M / −",
+  "color": "black",
+  "AWG": "20",
+  "outer_diameter_mm": 1.9,
+  "route_mm": 10.4,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 35,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    130,
+    64,
+    10
+   ],
+   [
+    135,
+    62,
+    10.5
+   ],
+   [
+    139.8,
+    60.7,
+    10.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-01",
+  "harness": "H06_TFT",
+  "net": "GND",
+  "from": "J4.1 (XHP-8)",
+  "to": "TFT 1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 42.4,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    26.0,
+    11.0,
+    2.0
+   ],
+   [
+    12.0,
+    8.2,
+    1.6
+   ],
+   [
+    12.0,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    14.6,
+    20.5
+   ],
+   [
+    9.7,
+    14.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-02",
+  "harness": "H06_TFT",
+  "net": "+3V3",
+  "from": "J4.2 (XHP-8)",
+  "to": "TFT 2 / +3V3",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 41.3,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    23.5,
+    11.0,
+    2.0
+   ],
+   [
+    13.6,
+    8.2,
+    1.6
+   ],
+   [
+    13.6,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    17.1,
+    20.5
+   ],
+   [
+    9.7,
+    17.1,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-03",
+  "harness": "H06_TFT",
+  "net": "TFT_SCK",
+  "from": "J4.3 (XHP-8)",
+  "to": "TFT 3 / TFT_SCK",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 40.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    21.0,
+    11.0,
+    2.0
+   ],
+   [
+    15.2,
+    8.2,
+    1.6
+   ],
+   [
+    15.2,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    19.7,
+    20.5
+   ],
+   [
+    9.7,
+    19.7,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-04",
+  "harness": "H06_TFT",
+  "net": "TFT_MOSI",
+  "from": "J4.4 (XHP-8)",
+  "to": "TFT 4 / TFT_MOSI",
+  "color": "green",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 40.3,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    18.5,
+    11.0,
+    2.0
+   ],
+   [
+    16.8,
+    8.2,
+    1.6
+   ],
+   [
+    16.8,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    22.2,
+    20.5
+   ],
+   [
+    9.7,
+    22.2,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-05",
+  "harness": "H06_TFT",
+  "net": "TFT_RST",
+  "from": "J4.5 (XHP-8)",
+  "to": "TFT 5 / TFT_RST",
+  "color": "blue",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 43.8,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    16.0,
+    11.0,
+    2.0
+   ],
+   [
+    18.4,
+    8.2,
+    1.6
+   ],
+   [
+    18.4,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    24.8,
+    20.5
+   ],
+   [
+    9.7,
+    24.8,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-06",
+  "harness": "H06_TFT",
+  "net": "TFT_DC",
+  "from": "J4.6 (XHP-8)",
+  "to": "TFT 6 / TFT_DC",
+  "color": "white",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 50.1,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 90,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    13.51,
+    11.0,
+    2.0
+   ],
+   [
+    20.0,
+    8.2,
+    1.6
+   ],
+   [
+    20.0,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    27.3,
+    20.5
+   ],
+   [
+    9.7,
+    27.3,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-07",
+  "harness": "H06_TFT",
+  "net": "TFT_CS",
+  "from": "J4.7 (XHP-8)",
+  "to": "TFT 7 / TFT_CS",
+  "color": "orange",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 56.9,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 95,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    11.01,
+    11.0,
+    2.0
+   ],
+   [
+    21.6,
+    8.2,
+    1.6
+   ],
+   [
+    21.6,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    29.8,
+    20.5
+   ],
+   [
+    9.7,
+    29.8,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H07_SENSOR-01",
+  "harness": "H07_SENSOR",
+  "net": "GND",
+  "from": "J5.1 (XHP-3)",
+  "to": "PG7-3 / TS1 GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.3,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    9.01,
+    61.01,
+    2.0
+   ],
+   [
+    7.0,
+    64.4,
+    1.6
+   ],
+   [
+    7.0,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    54.1,
+    15.5
+   ],
+   [
+    5.5,
+    50.1,
+    15.5
+   ]
+  ]
+ },
+ {
+  "id": "H07_SENSOR-02",
+  "harness": "H07_SENSOR",
+  "net": "ONEWIRE",
+  "from": "J5.2 (XHP-3)",
+  "to": "PG7-3 / TS1 ONEWIRE",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.4,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    11.51,
+    61.01,
+    2.0
+   ],
+   [
+    8.1,
+    64.4,
+    1.6
+   ],
+   [
+    8.1,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    55.0,
+    15.5
+   ],
+   [
+    5.5,
+    51.0,
+    15.5
+   ]
+  ]
+ },
+ {
+  "id": "H07_SENSOR-03",
+  "harness": "H07_SENSOR",
+  "net": "+3V3",
+  "from": "J5.3 (XHP-3)",
+  "to": "PG7-3 / TS1 +3V3",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.8,
+  "service_allowance_mm": 20,
+  "termination_allowance_total_mm": 8,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Провід зонда DS18B20: заводський кабель через PG7-3 обтиснути в XHP-3; довжина — внутрішній припуск, не нарізати",
+  "points_mm": [
+   [
+    14.01,
+    61.01,
+    2.0
+   ],
+   [
+    9.2,
+    64.4,
+    1.6
+   ],
+   [
+    9.2,
+    64.4,
+    15.5
+   ],
+   [
+    6.5,
+    55.9,
+    15.5
+   ],
+   [
+    5.5,
+    51.9,
+    15.5
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-01",
+  "harness": "H08_KEYS",
+  "net": "GND",
+  "from": "J7.1 (XHP-4)",
+  "to": "SW1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 52.1,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 90,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    20.5,
+    61.01,
+    2.0
+   ],
+   [
+    18.5,
+    64.4,
+    1.6
+   ],
+   [
+    18.5,
+    64.4,
+    20.5
+   ],
+   [
+    40.9,
+    49.6,
+    20.5
+   ],
+   [
+    40.9,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-02",
+  "harness": "H08_KEYS",
+  "net": "BTN_UP",
+  "from": "J7.2 (XHP-4)",
+  "to": "SW1 / BTN_UP",
+  "color": "green",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 48.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 85,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    23.0,
+    61.01,
+    2.0
+   ],
+   [
+    20.1,
+    64.4,
+    1.6
+   ],
+   [
+    20.1,
+    64.4,
+    20.5
+   ],
+   [
+    37.4,
+    49.6,
+    20.5
+   ],
+   [
+    37.4,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-03",
+  "harness": "H08_KEYS",
+  "net": "BTN_DOWN",
+  "from": "J7.3 (XHP-4)",
+  "to": "SW1 / BTN_DOWN",
+  "color": "blue",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 45.6,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 85,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    25.5,
+    61.01,
+    2.0
+   ],
+   [
+    21.7,
+    64.4,
+    1.6
+   ],
+   [
+    21.7,
+    64.4,
+    20.5
+   ],
+   [
+    33.9,
+    49.6,
+    20.5
+   ],
+   [
+    33.9,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H08_KEYS-04",
+  "harness": "H08_KEYS",
+  "net": "BTN_OK",
+  "from": "J7.4 (XHP-4)",
+  "to": "SW1 / BTN_OK",
+  "color": "white",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 43.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    28.0,
+    61.01,
+    2.0
+   ],
+   [
+    23.3,
+    64.4,
+    1.6
+   ],
+   [
+    23.3,
+    64.4,
+    20.5
+   ],
+   [
+    30.4,
+    49.6,
+    20.5
+   ],
+   [
+    30.4,
+    49.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H09_RELAY_CTRL-01",
+  "harness": "H09_RELAY_CTRL",
+  "net": "+5V",
+  "from": "J6.1 (XHP-3)",
+  "to": "K1 / +5V",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.6,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    49.49,
+    2.0
+   ],
+   [
+    75.3,
+    49.49,
+    1.6
+   ],
+   [
+    75.3,
+    51.5,
+    12
+   ],
+   [
+    75.3,
+    51.5,
+    21.5
+   ],
+   [
+    76.5,
+    51.5,
+    21.5
+   ]
+  ]
+ },
+ {
+  "id": "H09_RELAY_CTRL-02",
+  "harness": "H09_RELAY_CTRL",
+  "net": "GND",
+  "from": "J6.2 (XHP-3)",
+  "to": "K1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.4,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    46.99,
+    2.0
+   ],
+   [
+    75.3,
+    46.99,
+    1.6
+   ],
+   [
+    75.3,
+    46.4,
+    12
+   ],
+   [
+    75.3,
+    46.4,
+    21.5
+   ],
+   [
+    76.5,
+    46.4,
+    21.5
+   ]
+  ]
+ },
+ {
+  "id": "H09_RELAY_CTRL-03",
+  "harness": "H09_RELAY_CTRL",
+  "net": "RELAY_IN",
+  "from": "J6.3 (XHP-3)",
+  "to": "K1 / RELAY_IN",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 32.9,
+  "service_allowance_mm": 30,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 75,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    64.0,
+    44.49,
+    2.0
+   ],
+   [
+    75.3,
+    44.49,
+    1.6
+   ],
+   [
+    75.3,
+    41.3,
+    12
+   ],
+   [
+    75.3,
+    41.3,
+    21.5
+   ],
+   [
+    76.5,
+    41.3,
+    21.5
+   ]
+  ]
+ }
+]

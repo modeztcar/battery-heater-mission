@@ -1,0 +1,53 @@
+{
+  "_hint": "The design-health first look: features/sketches/bodies/components, the material, and whether anything is broken. featureErrors > 0 means numbers from swx_mass_properties or swx_bom are suspect — run swx_rebuild_check for the names. MEMORY CRITICAL: 24.6 GB of 26.8 GB committed (91.8 %), 2.2 GB available. SOLIDWORKS holds 3.1 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": 0,
+  "components": 0,
+  "configurations": [
+    "Default"
+  ],
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem31-1796050543088.SLDASM",
+    "title": "Assem31-1796050543088.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 1825,
+  "error": "",
+  "featureErrors": 0,
+  "features": 16,
+  "material": null,
+  "memoryPressure": {
+    "commitAvailableMb": 2254,
+    "commitUsedPercent": 91.8,
+    "largestHolders": "SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3177
+  },
+  "needsRebuild": 0,
+  "output": "{\"_hint\":\"The design-health first look: features/sketches/bodies/components, the material, and whether anything is broken. featureErrors > 0 means numbers from swx_mass_properties or swx_bom are suspect — run swx_rebuild_check for the names. MEMORY CRITICAL: 24.6 GB of 26.8 GB committed (91.8 %), 2.2 GB available. SOLIDWORKS holds 3.1 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":0,\"components\":0,\"configurations\":[\"Default\"],\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem31-1796050543088.SLDASM\",\"title\":\"Assem31-1796050543088.SLDASM\",\"type\":\"assembly\"},\"featureErrors\":0,\"features\":16,\"material\":null,\"memoryPressure\":{\"commitAvailableMb\":2254,\"commitUsedPercent\":91.8,\"largestHolders\":\"SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3177},\"needsRebuild\":0,\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7143s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"sketches\":0,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":{\"linear\":\"cm\",\"linearRaw\":1,\"note\":\"raw swUserPreferenceIntegerValue_e values; the decoded names are best-effort. Every geometry number this bridge reports is in SI (metres/kg) or, where it says so, millimetres — never in document units.\",\"systemRaw\":1}}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7143s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "sketches": 0,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": {
+    "linear": "cm",
+    "linearRaw": 1,
+    "note": "raw swUserPreferenceIntegerValue_e values; the decoded names are best-effort. Every geometry number this bridge reports is in SI (metres/kg) or, where it says so, millimetres — never in document units.",
+    "systemRaw": 1
+  }
+}

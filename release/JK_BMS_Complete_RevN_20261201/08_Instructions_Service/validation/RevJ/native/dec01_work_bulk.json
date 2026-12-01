@@ -1,0 +1,12 @@
+{
+  "durationMs": 133959,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "{\"Count\":75,\"FixedCount\":75,\"TransformMaxError\":0}\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 315
+}

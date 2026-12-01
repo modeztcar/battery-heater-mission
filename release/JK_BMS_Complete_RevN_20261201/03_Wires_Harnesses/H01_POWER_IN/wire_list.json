@@ -1,0 +1,78 @@
+[
+ {
+  "id": "H01_POWER_IN-01",
+  "harness": "H01_POWER_IN",
+  "net": "BAT58",
+  "from": "PG7-1 / АКБ+",
+  "to": "FU1 / вхід",
+  "color": "red",
+  "AWG": "14",
+  "outer_diameter_mm": 3.2,
+  "route_mm": 37.3,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 12,
+  "cut_length_mm": 65,
+  "inside_case": true,
+  "cut_note": "Безперервний провід через PG7-1 до XT90 (зовнішня частина — за місцем)",
+  "points_mm": [
+   [
+    149,
+    29,
+    14.46
+   ],
+   [
+    136,
+    29,
+    11
+   ],
+   [
+    125,
+    23,
+    11
+   ],
+   [
+    127,
+    12.42,
+    14.46
+   ]
+  ]
+ },
+ {
+  "id": "H01_POWER_IN-02",
+  "harness": "H01_POWER_IN",
+  "net": "GND",
+  "from": "PG7-2 / АКБ−",
+  "to": "SP_GND",
+  "color": "black",
+  "AWG": "14",
+  "outer_diameter_mm": 3.2,
+  "route_mm": 27.8,
+  "service_allowance_mm": 12,
+  "termination_allowance_total_mm": 12,
+  "cut_length_mm": 55,
+  "inside_case": true,
+  "cut_note": "Безперервний провід через PG7-2 до XT90 (зовнішня частина — за місцем)",
+  "points_mm": [
+   [
+    149,
+    45.5,
+    14.46
+   ],
+   [
+    138,
+    52,
+    11
+   ],
+   [
+    132,
+    60,
+    10
+   ],
+   [
+    130,
+    64,
+    10
+   ]
+  ]
+ }
+]

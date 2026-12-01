@@ -1,0 +1,63 @@
+{
+  "_hint": "A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity. MEMORY CRITICAL: 19.6 GB of 23.6 GB committed (83.3 %), 3.9 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "created": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM",
+    "type": "assembly"
+  },
+  "documentIdentity": {
+    "identity": "path",
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM"
+  },
+  "durationMs": 20630,
+  "effect": {
+    "documentCount": 76,
+    "inProcessCensus": true,
+    "processCreatedAt": 1796106076,
+    "processId": 20716,
+    "reads": 1,
+    "verified": true
+  },
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 4028,
+    "commitUsedPercent": 83.3,
+    "largestHolders": "SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2567
+  },
+  "output": "{\"_hint\":\"A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity. MEMORY CRITICAL: 19.6 GB of 23.6 GB committed (83.3 %), 3.9 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"created\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"type\":\"assembly\"},\"documentIdentity\":{\"identity\":\"path\",\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\"},\"effect\":{\"documentCount\":76,\"inProcessCensus\":true,\"processCreatedAt\":1796106076,\"processId\":20716,\"reads\":1,\"verified\":true},\"memoryPressure\":{\"commitAvailableMb\":4028,\"commitUsedPercent\":83.3,\"largestHolders\":\"SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2567},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":16.0,\"estimatedSec\":15,\"etaSec\":0,\"percent\":100,\"phase\":\"new_document\",\"startKind\":\"warm\",\"stepLabel\":\"Creating a new assembly\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3737s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"template\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"timeoutSeconds\":180,\"type\":\"assembly\",\"windowEtiquette\":\"background\"}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 16.0,
+    "estimatedSec": 15,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "new_document",
+    "startKind": "warm",
+    "stepLabel": "Creating a new assembly"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3737s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "template": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+  "timeoutSeconds": 180,
+  "type": "assembly",
+  "windowEtiquette": "background"
+}

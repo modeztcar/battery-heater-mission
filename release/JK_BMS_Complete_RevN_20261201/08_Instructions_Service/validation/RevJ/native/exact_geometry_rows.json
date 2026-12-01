@@ -1,0 +1,1352 @@
+﻿[
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       130.7,
+                       28.25,
+                       18,
+                       144.2,
+                       41.75,
+                       24
+                   ],
+        "VolumeMm3":  858.83289167511,
+        "TranslationMm":  [
+                              50.7,
+                              15,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       127.90000000000002,
+                       61.900000000000006,
+                       7,
+                       132.1,
+                       66.100000000000009,
+                       13
+                   ],
+        "VolumeMm3":  83.126541613985893,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       155.99954553127,
+                       59.834041735136061,
+                       9.9500000000000011,
+                       246,
+                       100.95,
+                       11.85
+                   ],
+        "VolumeMm3":  287.90548843011612,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+        "Bodies":  7,
+        "Bounds":  [
+                       9.2448859935123053,
+                       14.148488790310614,
+                       17.793758320917533,
+                       27.303973647867455,
+                       30.193941900478187,
+                       23.392200361257473
+                   ],
+        "VolumeMm3":  74.815737532868823,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT",
+        "Bodies":  4,
+        "Bounds":  [
+                       22.128102843978212,
+                       47.526365459569625,
+                       17.824083634060784,
+                       41.206791103752664,
+                       53.979487213728,
+                       23.404116139840049
+                   ],
+        "VolumeMm3":  41.166490514213741,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       124.5769599479994,
+                       18.152328065393696,
+                       7.3315664042126576,
+                       137.92946289479232,
+                       42.021204977193065,
+                       18.855675916980577
+                   ],
+        "VolumeMm3":  125.40218409162125,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H05_HEATER_OUT_RevJ.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       124.59804851748159,
+                       45.339104639935478,
+                       9.05,
+                       140.60476240335166,
+                       65.75610512892959,
+                       19.00682465923564
+                   ],
+        "VolumeMm3":  99.381198727637482,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       128.9,
+                       22.9,
+                       8,
+                       133.1,
+                       27.1,
+                       14
+                   ],
+        "VolumeMm3":  83.126541613985921,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       212,
+                       76.25,
+                       12,
+                       232,
+                       83.75,
+                       15.7
+                   ],
+        "VolumeMm3":  551.82389281828284,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT02_THERMAL_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       155.99406853178064,
+                       59.836301202153052,
+                       12.9,
+                       246,
+                       96.949999999999989,
+                       19.04999333759622
+                   ],
+        "VolumeMm3":  331.52543750870234,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       6.4,
+                       50.35,
+                       14.75,
+                       8.5,
+                       51.7,
+                       15.6
+                   ],
+        "VolumeMm3":  2.8032500000000029,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT01_PROBE_RevI.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       -60.05223945248602,
+                       47.589962686336,
+                       14.975,
+                       -5.5,
+                       52.425,
+                       16.025000000000002
+                   ],
+        "VolumeMm3":  142.08733158454297,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H01_POWER_IN_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       124.57683013615028,
+                       12.084301837821139,
+                       8.0499999999998213,
+                       149.35619688538986,
+                       64.25855725062749,
+                       15.378040296491555
+                   ],
+        "VolumeMm3":  194.03616506803144,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       75.149999999999991,
+                       9.15,
+                       0.45000000000009616,
+                       142.84999999999997,
+                       65.300249981498,
+                       18.622903892473996
+                   ],
+        "VolumeMm3":  474.56672810825654,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       14.35,
+                       3.0500000000000003,
+                       8.35,
+                       123.64999999999999,
+                       23.968754669498257,
+                       17.930054064106518
+                   ],
+        "VolumeMm3":  361.36625131162634,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H07_SENSOR_RevI.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       5.5,
+                       38.270625419563082,
+                       14.975,
+                       28.525000000000002,
+                       52.425,
+                       20.525000000000428
+                   ],
+        "VolumeMm3":  74.1726588452699,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_18_Upper_mount_M3x12_1_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       5.25,
+                       10.75,
+                       2,
+                       10.75,
+                       16.25,
+                       17
+                   ],
+        "VolumeMm3":  148.52016269212933,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       118.6,
+                       13.1,
+                       15.035,
+                       122.39999999999999,
+                       16.9,
+                       22.035
+                   ],
+        "VolumeMm3":  36.441705068347289,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_18_Upper_mount_M3x12_2_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       24.25,
+                       10.75,
+                       2,
+                       29.75,
+                       16.25,
+                       17
+                   ],
+        "VolumeMm3":  148.52016269212933,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H09_RELAY_CTRL_RevJ.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       9.5308396810962126,
+                       37.065390971616139,
+                       9.7348867829148471,
+                       76.950570874450591,
+                       51.663603522211126,
+                       21.925000000000431
+                   ],
+        "VolumeMm3":  197.80335572873122,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.930043,
+                       6.5000000000000009,
+                       21.3,
+                       10.930043000000001,
+                       10.5,
+                       27.900000000000002
+                   ],
+        "VolumeMm3":  33.464556250923657,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       64.930043,
+                       6.5000000000000009,
+                       21.3,
+                       68.930043,
+                       10.5,
+                       27.900000000000002
+                   ],
+        "VolumeMm3":  33.464556250923643,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       64.930043,
+                       34.499999999999993,
+                       21.3,
+                       68.930043,
+                       38.5,
+                       27.900000000000002
+                   ],
+        "VolumeMm3":  33.46455625092365,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       36.5,
+                       51.5,
+                       13.700000000000001,
+                       77,
+                       67.2,
+                       15.2
+                   ],
+        "VolumeMm3":  336.44601866746916,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.930043,
+                       34.499999999999993,
+                       21.3,
+                       10.930043000000001,
+                       38.5,
+                       27.900000000000002
+                   ],
+        "VolumeMm3":  33.464556250923657,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       11.930043,
+                       4.5,
+                       28.45,
+                       63.930043000000005,
+                       40.5,
+                       30.450000000000003
+                   ],
+        "VolumeMm3":  3744.0000000000041,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_18_Upper_mount_M3x12_3_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       5.25,
+                       56.749999999999993,
+                       2,
+                       10.75,
+                       62.25,
+                       17
+                   ],
+        "VolumeMm3":  148.52016269212933,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_18_Upper_mount_M3x12_4_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       34.249999999999993,
+                       56.749999999999993,
+                       2,
+                       39.75,
+                       62.25,
+                       17
+                   ],
+        "VolumeMm3":  148.52016269212933,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       75.6,
+                       13.1,
+                       15.035,
+                       79.399999999999991,
+                       16.9,
+                       22.035
+                   ],
+        "VolumeMm3":  36.441705068353279,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       83.499999999999986,
+                       61.8,
+                       4.6,
+                       88.5,
+                       66.8,
+                       5.1000000000000005
+                   ],
+        "VolumeMm3":  7.3631077818510855,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       114.10000000000001,
+                       62.4,
+                       2.6,
+                       117.9,
+                       66.199999999999989,
+                       9.6
+                   ],
+        "VolumeMm3":  36.441705068347254,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_37_Lower_cover_M2p5x6_2_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       150.11008628271,
+                       1.2500000000000002,
+                       -5,
+                       154.61008628271,
+                       5.75,
+                       3.5
+                   ],
+        "VolumeMm3":  64.363470888204134,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       36.6,
+                       63.3,
+                       11.700000000000001,
+                       40.4,
+                       67.1,
+                       18.700000000000003
+                   ],
+        "VolumeMm3":  36.441705068353279,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       73.1,
+                       63.3,
+                       11.700000000000001,
+                       76.899999999999991,
+                       67.1,
+                       18.700000000000003
+                   ],
+        "VolumeMm3":  36.441705068353272,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       113.5,
+                       25.2,
+                       4.6,
+                       118.5,
+                       30.2,
+                       5.1000000000000005
+                   ],
+        "VolumeMm3":  7.3631077818510855,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       114.10000000000001,
+                       25.8,
+                       2.6,
+                       117.9,
+                       29.599999999999998,
+                       9.6
+                   ],
+        "VolumeMm3":  36.441705068347261,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       84.1,
+                       62.4,
+                       2.6,
+                       87.9,
+                       66.199999999999989,
+                       9.6
+                   ],
+        "VolumeMm3":  36.441705068353251,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       75,
+                       12.499999999999998,
+                       17.035,
+                       80,
+                       17.499999999999996,
+                       17.535
+                   ],
+        "VolumeMm3":  7.3631077818510349,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       118,
+                       12.499999999999998,
+                       17.035,
+                       123,
+                       17.499999999999996,
+                       17.535
+                   ],
+        "VolumeMm3":  7.3631077818510349,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       83.499999999999986,
+                       25.2,
+                       4.6,
+                       88.5,
+                       30.2,
+                       5.1000000000000005
+                   ],
+        "VolumeMm3":  7.3631077818510855,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       84.1,
+                       25.8,
+                       2.6,
+                       87.9,
+                       29.599999999999998,
+                       9.6
+                   ],
+        "VolumeMm3":  36.441705068353251,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       113.5,
+                       61.8,
+                       4.6,
+                       118.5,
+                       66.8,
+                       5.1000000000000005
+                   ],
+        "VolumeMm3":  7.3631077818510855,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_37_Lower_cover_M2p5x6_1_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       1.2500000000000002,
+                       1.2500000000000002,
+                       -5,
+                       5.75,
+                       5.75,
+                       3.5
+                   ],
+        "VolumeMm3":  64.363470888206919,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       1.2500000000000002,
+                       64.25,
+                       -5,
+                       5.75,
+                       68.75,
+                       3.5
+                   ],
+        "VolumeMm3":  64.363470888206919,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\J_37_Lower_cover_M2p5x6_4_RevJ_RevJ.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       140.61008628271003,
+                       64.25,
+                       -5,
+                       145.11008628271,
+                       68.75,
+                       3.5
+                   ],
+        "VolumeMm3":  64.36347088820412,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       149.86008628271,
+                       20.75,
+                       5.8003047461560007,
+                       179.86008628271,
+                       37.250000000000007,
+                       23.120812821844
+                   ],
+        "VolumeMm3":  3020.525603784125,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       -24,
+                       42.749999999999993,
+                       6.839745962156,
+                       6,
+                       59.25,
+                       24.160254037844
+                   ],
+        "VolumeMm3":  3020.5256037841286,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P14_12_Cable_2_D5_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       179.86008628,
+                       41.076540898024867,
+                       12,
+                       203.36,
+                       48,
+                       17
+                   ],
+        "VolumeMm3":  388.84336086078343,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+        "Bodies":  4,
+        "Bounds":  [
+                       43.87,
+                       3,
+                       15.2,
+                       69.27,
+                       64,
+                       20.299999999999997
+                   ],
+        "VolumeMm3":  5985.9383999999991,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+        "Bodies":  16,
+        "Bounds":  [
+                       16.437202644849997,
+                       46.469902103033995,
+                       22.9,
+                       51.437202644850004,
+                       60.469902103033995,
+                       31.5
+                   ],
+        "VolumeMm3":  1261.4402999783183,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              1.5
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+        "Bodies":  171,
+        "Bounds":  [
+                       76.552391125000014,
+                       29.5,
+                       3.1,
+                       126.552391125,
+                       62.5,
+                       27.100000000000009
+                   ],
+        "VolumeMm3":  22690.059485847363,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              2.5
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+        "Bodies":  34,
+        "Bounds":  [
+                       4,
+                       9.5,
+                       3.095,
+                       74,
+                       63.5,
+                       20.395
+                   ],
+        "VolumeMm3":  9800.48146375373,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       -4.336808689942E-16,
+                       3.035766082959E-15,
+                       -3.5527136788009995E-15,
+                       155.86008628271,
+                       70,
+                       30.5
+                   ],
+        "VolumeMm3":  64591.651768737254,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       17.530043,
+                       7.2,
+                       26.3,
+                       58.330042999999996,
+                       37.8,
+                       26.4
+                   ],
+        "VolumeMm3":  124.84799999999926,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P08_09_Button_cradle_RevD_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       15.63720264485,
+                       45.669902103034,
+                       21.900000000000002,
+                       52.237202644849994,
+                       61.269902103034,
+                       24.099999999999998
+                   ],
+        "VolumeMm3":  357.27734577831188,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              1.5
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+        "Bodies":  9,
+        "Bounds":  [
+                       6.930043,
+                       3.875,
+                       22.875,
+                       68.930043,
+                       41.125,
+                       26.3
+                   ],
+        "VolumeMm3":  6919.4796483545533,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.3233750069E-05,
+                       -0.2495019142,
+                       -2.5,
+                       155.86002304896,
+                       70.2495019142,
+                       4
+                   ],
+        "VolumeMm3":  31067.285305269066,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       149.86008628271,
+                       37.25,
+                       5.8003047461560007,
+                       179.86008628271,
+                       53.75,
+                       23.120812821844
+                   ],
+        "VolumeMm3":  3020.5256037841241,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P13_12_Cable_1_D5_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       179.86008628,
+                       26.500000000000004,
+                       12,
+                       203.36,
+                       34.82094137390969,
+                       17
+                   ],
+        "VolumeMm3":  396.64222367347816,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+        "Bodies":  6,
+        "Bounds":  [
+                       201.360086433919,
+                       27.297999163696996,
+                       8.989899509909,
+                       256.2859191693,
+                       48.702000836299995,
+                       20.010100490091002
+                   ],
+        "VolumeMm3":  4462.6497584499584,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P15_12_Cable_3_D5_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       -45.5,
+                       48.499999999999993,
+                       13,
+                       -24,
+                       53.5,
+                       18
+                   ],
+        "VolumeMm3":  422.15151282612845,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       144.76008628,
+                       54.712967424000006,
+                       0.91,
+                       156.36008628000002,
+                       66.712967424,
+                       28.09
+                   ],
+        "VolumeMm3":  826.04715773256851,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+        "Bodies":  4,
+        "Bounds":  [
+                       126.96008628271,
+                       4.417762801174,
+                       5.222954476966,
+                       164.06008628271002,
+                       20.417762801173996,
+                       23.698163091034
+                   ],
+        "VolumeMm3":  3024.9128288222928,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       139.76008628,
+                       58.612967424000004,
+                       8.8,
+                       155.66008628,
+                       62.812967424,
+                       20.200000000000003
+                   ],
+        "VolumeMm3":  237.70718183438578,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       149.86008628271,
+                       58.462967424,
+                       22.500000000000004,
+                       158.36008628271,
+                       62.962967424,
+                       27
+                   ],
+        "VolumeMm3":  64.017060726693188,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       149.86008628271,
+                       58.462967424,
+                       2.0000000000000004,
+                       158.36008628271,
+                       62.962967424,
+                       6.5
+                   ],
+        "VolumeMm3":  64.017060726693188,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P35_20_Button_screw_M2_1_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       18.037202644849998,
+                       51.569902103033996,
+                       20,
+                       21.83720264485,
+                       55.369902103033994,
+                       27.8
+                   ],
+        "VolumeMm3":  33.172862227418044,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              1.5
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       7.1000000000000005,
+                       22.599999999999998,
+                       8.4,
+                       29.4,
+                       28.400000000000002,
+                       17.9
+                   ],
+        "VolumeMm3":  1152.7300000000009,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+        "Bodies":  3,
+        "Bounds":  [
+                       135.26008628271,
+                       9.917762801174,
+                       11.960558784,
+                       155.26008628271,
+                       14.917762801174002,
+                       16.960558784
+                   ],
+        "VolumeMm3":  392.69908169872457,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P39_21_J6_Mating_XAP_3_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       7.1000000000000005,
+                       35.1,
+                       8.4,
+                       12.9,
+                       44.900000000000006,
+                       17.9
+                   ],
+        "VolumeMm3":  511.48000000000008,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P40_21_J7_Mating_XAP_4_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       20.1,
+                       50.6,
+                       8.4,
+                       32.4,
+                       56.4,
+                       17.9
+                   ],
+        "VolumeMm3":  639.7299999999999,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P41_22_TPS54560_58V_to_5V_RevI.SLDPRT",
+        "Bodies":  18,
+        "Bounds":  [
+                       79,
+                       5,
+                       17.5,
+                       119,
+                       25,
+                       26.134999999999998
+                   ],
+        "VolumeMm3":  2524.0947345003133,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              12.5
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       -110,
+                       47.999999999999993,
+                       12.5,
+                       -60,
+                       54,
+                       18.5
+                   ],
+        "VolumeMm3":  1413.7166941154071,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P38_21_J5_Mating_XAP_3_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       20.6,
+                       35.6,
+                       8.4,
+                       30.4,
+                       41.4,
+                       17.9
+                   ],
+        "VolumeMm3":  511.47999999999985,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              0
+                          ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P36_20_Button_screw_M2_2_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       46.03720264485,
+                       51.569902103033996,
+                       20,
+                       49.837202644849995,
+                       55.369902103033994,
+                       27.8
+                   ],
+        "VolumeMm3":  33.172862227418044,
+        "TranslationMm":  [
+                              0,
+                              0,
+                              1.5
+                          ]
+    }
+]

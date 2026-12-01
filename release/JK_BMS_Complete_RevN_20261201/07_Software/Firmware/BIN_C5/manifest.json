@@ -1,0 +1,18 @@
+{
+  "firmware": "4.3.0",
+  "target": "ESP32-C5",
+  "core": "3.3.3",
+  "fqbn": "esp32:esp32:esp32c5:CDCOnBoot=cdc,PartitionScheme=no_ota,FlashSize=8M",
+  "offsets": {
+    "bootloader.bin": "0x2000",
+    "partitions.bin": "0x8000",
+    "boot_app0.bin": "0xe000",
+    "application.bin": "0x10000"
+  },
+  "sha256": {
+    "boot_app0.bin": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "bootloader.bin": "213f97fccfd6e98fe7f24a55c80e1e96c0826a98160655bb29907f997b643b67",
+    "application.bin": "e4276c44b15a413347aab9b5a886476f36d8c075db087d2a90cdab583fe34b95",
+    "partitions.bin": "6a88d59601a83a16a19a08114b59d338324b8dec267d8b43e5d61ad56ec92102"
+  }
+}

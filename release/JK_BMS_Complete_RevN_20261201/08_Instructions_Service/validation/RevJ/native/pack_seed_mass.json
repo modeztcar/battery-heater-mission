@@ -1,0 +1,50 @@
+{
+  "_hint": "SI units: kg, m^3, m^2, m. Mass is only as good as the material assignment — a 0 or default density means no material is set on the model, so report the density alongside the mass.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "boundingBox": null,
+  "centerOfMass": [
+    0.0822722257852504,
+    0.03639446619317127,
+    0.014914209810214372
+  ],
+  "centerOfMassMm": [
+    82.272226,
+    36.394466,
+    14.91421
+  ],
+  "density": 999.9999999999994,
+  "densityKgM3": 999.9999999999994,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\PackSeed\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 1329,
+  "error": "",
+  "massG": 178.34479611989656,
+  "massKg": 0.17834479611989656,
+  "materialName": null,
+  "output": "{\"_hint\":\"SI units: kg, m^3, m^2, m. Mass is only as good as the material assignment — a 0 or default density means no material is set on the model, so report the density alongside the mass.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"boundingBox\":null,\"centerOfMass\":[0.0822722257852504,0.03639446619317127,0.014914209810214372],\"centerOfMassMm\":[82.272226,36.394466,14.91421],\"density\":999.9999999999994,\"densityKgM3\":999.9999999999994,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\PackSeed\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"type\":\"assembly\"},\"massG\":178.34479611989656,\"massKg\":0.17834479611989656,\"materialName\":null,\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2870s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"surfaceAreaM2\":0.17580374190072212,\"surfaceAreaMm2\":175803.74190072212,\"timeoutSeconds\":120,\"volumeM3\":0.00017834479611989666,\"volumeMm3\":178344.79611989667}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2870s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "surfaceAreaM2": 0.17580374190072212,
+  "surfaceAreaMm2": 175803.74190072212,
+  "timeoutSeconds": 120,
+  "volumeM3": 0.00017834479611989666,
+  "volumeMm3": 178344.79611989667
+}

@@ -1,0 +1,194 @@
+{
+  "_hint": "GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.4 GB of 26.8 GB committed (91.1 %), 2.4 GB available. SOLIDWORKS holds 2.9 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": [
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 37.066,
+      "bbox": {
+        "maxMm": [
+          30.771,
+          53.958,
+          23.393
+        ],
+        "minMm": [
+          22.128,
+          47.556,
+          17.849
+        ]
+      },
+      "centerOfMassMm": [
+        26.409,
+        50.791,
+        20.752
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 3,
+      "isSolid": true,
+      "massKg": 9.27523166304722e-06,
+      "name": "WIRE_H08_KEYS_RevJ_FinalFit.step<1>[4]",
+      "sizeMm": {
+        "x": 8.643,
+        "y": 6.402,
+        "z": 5.544
+      },
+      "visible": true,
+      "volumeMm3": 9.275
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 44.913,
+      "bbox": {
+        "maxMm": [
+          41.207,
+          53.979,
+          23.404
+        ],
+        "minMm": [
+          29.692,
+          47.526,
+          17.824
+        ]
+      },
+      "centerOfMassMm": [
+        35.416,
+        50.776,
+        20.757
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 3,
+      "isSolid": true,
+      "massKg": 1.1335089114962275e-05,
+      "name": "WIRE_H08_KEYS_RevJ_FinalFit.step<1>[1]",
+      "sizeMm": {
+        "x": 11.515,
+        "y": 6.453,
+        "z": 5.58
+      },
+      "visible": true,
+      "volumeMm3": 11.335
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 42.198,
+      "bbox": {
+        "maxMm": [
+          37.726,
+          53.973,
+          23.401
+        ],
+        "minMm": [
+          27.172,
+          47.534,
+          17.831
+        ]
+      },
+      "centerOfMassMm": [
+        32.413,
+        50.78,
+        20.755
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 3,
+      "isSolid": true,
+      "massKg": 1.062229882400082e-05,
+      "name": "WIRE_H08_KEYS_RevJ_FinalFit.step<1>[2]",
+      "sizeMm": {
+        "x": 10.553,
+        "y": 6.439,
+        "z": 5.57
+      },
+      "visible": true,
+      "volumeMm3": 10.622
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 39.575,
+      "bbox": {
+        "maxMm": [
+          34.247,
+          53.966,
+          23.397
+        ],
+        "minMm": [
+          24.651,
+          47.544,
+          17.839
+        ]
+      },
+      "centerOfMassMm": [
+        29.411,
+        50.785,
+        20.754
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 3,
+      "isSolid": true,
+      "massKg": 9.933870912203431e-06,
+      "name": "WIRE_H08_KEYS_RevJ_FinalFit.step<1>[3]",
+      "sizeMm": {
+        "x": 9.596,
+        "y": 6.422,
+        "z": 5.558
+      },
+      "visible": true,
+      "volumeMm3": 9.934
+    }
+  ],
+  "bodyCount": 4,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT",
+    "title": "WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT",
+    "type": "part"
+  },
+  "documentName": "WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT",
+  "durationMs": 388,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 2432,
+    "commitUsedPercent": 91.1,
+    "largestHolders": "SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2961
+  },
+  "output": "{\"_hint\":\"GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.4 GB of 26.8 GB committed (91.1 %), 2.4 GB available. SOLIDWORKS holds 2.9 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":[{\"appearanceRgb\":[202,209,238],\"areaMm2\":37.066,\"bbox\":{\"maxMm\":[30.771,53.958,23.393],\"minMm\":[22.128,47.556,17.849]},\"centerOfMassMm\":[26.409,50.791,20.752],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":3,\"isSolid\":true,\"massKg\":9.27523166304722e-6,\"name\":\"WIRE_H08_KEYS_RevJ_FinalFit.step<1>[4]\",\"sizeMm\":{\"x\":8.643,\"y\":6.402,\"z\":5.544},\"visible\":true,\"volumeMm3\":9.275},{\"appearanceRgb\":[202,209,238],\"areaMm2\":44.913,\"bbox\":{\"maxMm\":[41.207,53.979,23.404],\"minMm\":[29.692,47.526,17.824]},\"centerOfMassMm\":[35.416,50.776,20.757],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":3,\"isSolid\":true,\"massKg\":0.000011335089114962275,\"name\":\"WIRE_H08_KEYS_RevJ_FinalFit.step<1>[1]\",\"sizeMm\":{\"x\":11.515,\"y\":6.453,\"z\":5.58},\"visible\":true,\"volumeMm3\":11.335},{\"appearanceRgb\":[202,209,238],\"areaMm2\":42.198,\"bbox\":{\"maxMm\":[37.726,53.973,23.401],\"minMm\":[27.172,47.534,17.831]},\"centerOfMassMm\":[32.413,50.78,20.755],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":3,\"isSolid\":true,\"massKg\":0.00001062229882400082,\"name\":\"WIRE_H08_KEYS_RevJ_FinalFit.step<1>[2]\",\"sizeMm\":{\"x\":10.553,\"y\":6.439,\"z\":5.57},\"visible\":true,\"volumeMm3\":10.622},{\"appearanceRgb\":[202,209,238],\"areaMm2\":39.575,\"bbox\":{\"maxMm\":[34.247,53.966,23.397],\"minMm\":[24.651,47.544,17.839]},\"centerOfMassMm\":[29.411,50.785,20.754],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":3,\"isSolid\":true,\"massKg\":9.933870912203431e-6,\"name\":\"WIRE_H08_KEYS_RevJ_FinalFit.step<1>[3]\",\"sizeMm\":{\"x\":9.596,\"y\":6.422,\"z\":5.558},\"visible\":true,\"volumeMm3\":9.934}],\"bodyCount\":4,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT\",\"title\":\"WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT\",\"type\":\"part\"},\"documentName\":\"WIRE_H08_KEYS_RevJ_FinalFit_step-1796050371073.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":2432,\"commitUsedPercent\":91.1,\"largestHolders\":\"SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2961},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6779s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":\"mm\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6779s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": "mm"
+}

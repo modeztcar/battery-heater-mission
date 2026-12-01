@@ -1,0 +1,46 @@
+{
+  "_hint": "The design-health first look: features/sketches/bodies/components, the material, and whether anything is broken. featureErrors > 0 means numbers from swx_mass_properties or swx_bom are suspect — run swx_rebuild_check for the names.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": 0,
+  "components": 75,
+  "configurations": [
+    "Default"
+  ],
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\PackSeed\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 1044,
+  "error": "",
+  "featureErrors": 0,
+  "features": 91,
+  "material": null,
+  "needsRebuild": 1,
+  "output": "{\"_hint\":\"The design-health first look: features/sketches/bodies/components, the material, and whether anything is broken. featureErrors > 0 means numbers from swx_mass_properties or swx_bom are suspect — run swx_rebuild_check for the names.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":0,\"components\":75,\"configurations\":[\"Default\"],\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\PackSeed\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"type\":\"assembly\"},\"featureErrors\":0,\"features\":91,\"material\":null,\"needsRebuild\":1,\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2872s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"sketches\":0,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":{\"linear\":\"cm\",\"linearRaw\":1,\"note\":\"raw swUserPreferenceIntegerValue_e values; the decoded names are best-effort. Every geometry number this bridge reports is in SI (metres/kg) or, where it says so, millimetres — never in document units.\",\"systemRaw\":1}}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2872s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "sketches": 0,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": {
+    "linear": "cm",
+    "linearRaw": 1,
+    "note": "raw swUserPreferenceIntegerValue_e values; the decoded names are best-effort. Every geometry number this bridge reports is in SI (metres/kg) or, where it says so, millimetres — never in document units.",
+    "systemRaw": 1
+  }
+}

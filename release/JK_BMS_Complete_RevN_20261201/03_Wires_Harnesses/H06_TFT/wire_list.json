@@ -1,0 +1,303 @@
+[
+ {
+  "id": "H06_TFT-01",
+  "harness": "H06_TFT",
+  "net": "GND",
+  "from": "J4.1 (XHP-8)",
+  "to": "TFT 1 / GND",
+  "color": "black",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 42.4,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    26.0,
+    11.0,
+    2.0
+   ],
+   [
+    12.0,
+    8.2,
+    1.6
+   ],
+   [
+    12.0,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    14.6,
+    20.5
+   ],
+   [
+    9.7,
+    14.6,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-02",
+  "harness": "H06_TFT",
+  "net": "+3V3",
+  "from": "J4.2 (XHP-8)",
+  "to": "TFT 2 / +3V3",
+  "color": "red",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 41.3,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    23.5,
+    11.0,
+    2.0
+   ],
+   [
+    13.6,
+    8.2,
+    1.6
+   ],
+   [
+    13.6,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    17.1,
+    20.5
+   ],
+   [
+    9.7,
+    17.1,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-03",
+  "harness": "H06_TFT",
+  "net": "TFT_SCK",
+  "from": "J4.3 (XHP-8)",
+  "to": "TFT 3 / TFT_SCK",
+  "color": "yellow",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 40.5,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    21.0,
+    11.0,
+    2.0
+   ],
+   [
+    15.2,
+    8.2,
+    1.6
+   ],
+   [
+    15.2,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    19.7,
+    20.5
+   ],
+   [
+    9.7,
+    19.7,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-04",
+  "harness": "H06_TFT",
+  "net": "TFT_MOSI",
+  "from": "J4.4 (XHP-8)",
+  "to": "TFT 4 / TFT_MOSI",
+  "color": "green",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 40.3,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    18.5,
+    11.0,
+    2.0
+   ],
+   [
+    16.8,
+    8.2,
+    1.6
+   ],
+   [
+    16.8,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    22.2,
+    20.5
+   ],
+   [
+    9.7,
+    22.2,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-05",
+  "harness": "H06_TFT",
+  "net": "TFT_RST",
+  "from": "J4.5 (XHP-8)",
+  "to": "TFT 5 / TFT_RST",
+  "color": "blue",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 43.8,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 80,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    16.0,
+    11.0,
+    2.0
+   ],
+   [
+    18.4,
+    8.2,
+    1.6
+   ],
+   [
+    18.4,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    24.8,
+    20.5
+   ],
+   [
+    9.7,
+    24.8,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-06",
+  "harness": "H06_TFT",
+  "net": "TFT_DC",
+  "from": "J4.6 (XHP-8)",
+  "to": "TFT 6 / TFT_DC",
+  "color": "white",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 50.1,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 90,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    13.51,
+    11.0,
+    2.0
+   ],
+   [
+    20.0,
+    8.2,
+    1.6
+   ],
+   [
+    20.0,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    27.3,
+    20.5
+   ],
+   [
+    9.7,
+    27.3,
+    22.9
+   ]
+  ]
+ },
+ {
+  "id": "H06_TFT-07",
+  "harness": "H06_TFT",
+  "net": "TFT_CS",
+  "from": "J4.7 (XHP-8)",
+  "to": "TFT 7 / TFT_CS",
+  "color": "orange",
+  "AWG": "26",
+  "outer_diameter_mm": 1.05,
+  "route_mm": 56.9,
+  "service_allowance_mm": 25,
+  "termination_allowance_total_mm": 10,
+  "cut_length_mm": 95,
+  "inside_case": true,
+  "cut_note": "Відрізати після примірки",
+  "points_mm": [
+   [
+    11.01,
+    11.0,
+    2.0
+   ],
+   [
+    21.6,
+    8.2,
+    1.6
+   ],
+   [
+    21.6,
+    8.2,
+    20.5
+   ],
+   [
+    9.7,
+    29.8,
+    20.5
+   ],
+   [
+    9.7,
+    29.8,
+    22.9
+   ]
+  ]
+ }
+]

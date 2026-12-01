@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "nativePadBodies": 7,
+  "pcbShortEdgeX": 6.930043,
+  "padCenterX": 9.730043,
+  "padRowFromEdgeMm": 2.8,
+  "source": "manufacturer drawing, 2.8 mm row / 5.6 mm BL offset",
+  "nativeCenters": [
+    [
+      9.73,
+      22.215,
+      22.888
+    ],
+    [
+      9.73,
+      29.835,
+      22.888
+    ],
+    [
+      9.73,
+      17.135,
+      22.888
+    ],
+    [
+      9.73,
+      24.755,
+      22.888
+    ],
+    [
+      9.73,
+      19.675,
+      22.888
+    ],
+    [
+      9.73,
+      27.295,
+      22.888
+    ],
+    [
+      9.73,
+      14.595,
+      22.888
+    ]
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "_hint": "Inserted, IN MEMORY — swx_save persists the assembly. `placedCount` is how many got the exact transform asked for: AddComponent5's X/Y/Z is NOT the component's origin, so the bridge writes each component's transform itself and `xMm/yMm/zMm` mean 'put the component's ORIGIN here'. Verify with swx_bom (what is in it, with quantities and custom-property columns) and swx_interference (count:0 is clean). `method` names the COM call that worked on this install; the bridge remembers it, so the next batch pays one call per component. MEMORY CRITICAL: 26.3 GB of 26.8 GB committed (97.9 %), 0.6 GB available. SOLIDWORKS holds 4.6 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 4.6 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "activateErrors": 0,
+  "assembly": {
+    "config": "Default",
+    "dirty": true,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem31-1796050543088.SLDASM",
+    "title": "Assem31-1796050543088.SLDASM",
+    "type": "assembly"
+  },
+  "componentCount": 5,
+  "durationMs": 16169,
+  "error": "",
+  "failed": [],
+  "failedCount": 0,
+  "fixedCount": 0,
+  "inserted": [
+    {
+      "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+      "method": "AddComponent5/0",
+      "name": "P01_01_Upper_case_RevJ_RevJ_FinalFit-1",
+      "positionMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preloaded": true,
+      "rotationDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+      "method": "AddComponent5/0",
+      "name": "P01_01_Upper_case_RevJ_RevJ_FinalFit-1",
+      "positionMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preloaded": true,
+      "rotationDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+      "method": "AddComponent5/0",
+      "name": "P03_03_Carrier_RevD_JST_XA_RevI-1",
+      "positionMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preloaded": true,
+      "rotationDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+      "method": "AddComponent5/0",
+      "name": "P04_04_WeAct_envelope_USB_two_ports_RevI-1",
+      "positionMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preloaded": true,
+      "rotationDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\Parts\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+      "method": "AddComponent5/0",
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8-1",
+      "positionMm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "preloaded": true,
+      "rotationDeg": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "insertedCount": 5,
+  "memoryPressure": {
+    "commitAvailableMb": 571,
+    "commitUsedPercent": 97.9,
+    "largestHolders": "SLDWORKS.exe 4.6 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 4692
+  },
+  "method": "AddComponent5/0",
+  "output": "{\"_hint\":\"Inserted, IN MEMORY — swx_save persists the assembly. `placedCount` is how many got the exact transform asked for: AddComponent5's X/Y/Z is NOT the component's origin, so the bridge writes each component's transform itself and `xMm/yMm/zMm` mean 'put the component's ORIGIN here'. Verify with swx_bom (what is in it, with quantities and custom-property columns) and swx_interference (count:0 is clean). `method` names the COM call that worked on this install; the bridge remembers it, so the next batch pays one call per component. MEMORY CRITICAL: 26.3 GB of 26.8 GB committed (97.9 %), 0.6 GB available. SOLIDWORKS holds 4.6 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 4.6 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"activateErrors\":0,\"assembly\":{\"config\":\"Default\",\"dirty\":true,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem31-1796050543088.SLDASM\",\"title\":\"Assem31-1796050543088.SLDASM\",\"type\":\"assembly\"},\"componentCount\":5,\"failed\":[],\"failedCount\":0,\"fixedCount\":0,\"inserted\":[{\"filePath\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT\",\"method\":\"AddComponent5/0\",\"name\":\"P01_01_Upper_case_RevJ_RevJ_FinalFit-1\",\"positionMm\":[0.0,0.0,0.0],\"preloaded\":true,\"rotationDeg\":[0.0,0.0,0.0]},{\"filePath\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT\",\"method\":\"AddComponent5/0\",\"name\":\"P01_01_Upper_case_RevJ_RevJ_FinalFit-1\",\"positionMm\":[0.0,0.0,0.0],\"preloaded\":true,\"rotationDeg\":[0.0,0.0,0.0]},{\"filePath\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT\",\"method\":\"AddComponent5/0\",\"name\":\"P03_03_Carrier_RevD_JST_XA_RevI-1\",\"positionMm\":[0.0,0.0,0.0],\"preloaded\":true,\"rotationDeg\":[0.0,0.0,0.0]},{\"filePath\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT\",\"method\":\"AddComponent5/0\",\"name\":\"P04_04_WeAct_envelope_USB_two_ports_RevI-1\",\"positionMm\":[0.0,0.0,0.0],\"preloaded\":true,\"rotationDeg\":[0.0,0.0,0.0]},{\"filePath\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\Parts\\\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT\",\"method\":\"AddComponent5/0\",\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8-1\",\"positionMm\":[0.0,0.0,0.0],\"preloaded\":true,\"rotationDeg\":[0.0,0.0,0.0]}],\"insertedCount\":5,\"memoryPressure\":{\"commitAvailableMb\":571,\"commitUsedPercent\":97.9,\"largestHolders\":\"SLDWORKS.exe 4.6 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":4692},\"method\":\"AddComponent5/0\",\"placedCount\":5,\"placementNotes\":[],\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":13.4,\"estimatedSec\":15,\"etaSec\":0,\"percent\":100,\"phase\":\"add_component\",\"startKind\":\"warm\",\"stepLabel\":\"Inserting 5 component(s)\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7145s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"requested\":5,\"rotationsRequested\":0,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":120,\"userPresent\":{\"evidence\":{\"basis\":\"documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)\",\"foregroundIsSolidworks\":false,\"foregroundWindow\":{\"className\":\"Tauri Window\",\"hwnd\":263970,\"pid\":7940,\"title\":\"Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203\"},\"foreignDocuments\":{\"count\":1,\"listTruncated\":false,\"rule\":\"a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's\",\"titles\":[\"WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT\"]},\"idleThresholdSecs\":120,\"measurementUnreadable\":false,\"present\":true,\"processCreatedAt\":1796043091,\"processId\":21360,\"secondsSinceLastInput\":153,\"takenOverByUser\":true,\"takenOverEarlier\":false},\"note\":\"the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override\",\"takenOverByUser\":true},\"windowEtiquette\":\"background\"}",
+  "placedCount": 5,
+  "placementNotes": [],
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 13.4,
+    "estimatedSec": 15,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "add_component",
+    "startKind": "warm",
+    "stepLabel": "Inserting 5 component(s)"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7145s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "requested": 5,
+  "rotationsRequested": 0,
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 120,
+  "userPresent": {
+    "evidence": {
+      "basis": "documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)",
+      "foregroundIsSolidworks": false,
+      "foregroundWindow": {
+        "className": "Tauri Window",
+        "hwnd": 263970,
+        "pid": 7940,
+        "title": "Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203"
+      },
+      "foreignDocuments": {
+        "count": 1,
+        "listTruncated": false,
+        "rule": "a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's",
+        "titles": [
+          "WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT"
+        ]
+      },
+      "idleThresholdSecs": 120,
+      "measurementUnreadable": false,
+      "present": true,
+      "processCreatedAt": 1796043091,
+      "processId": 21360,
+      "secondsSinceLastInput": 153,
+      "takenOverByUser": true,
+      "takenOverEarlier": false
+    },
+    "note": "the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override",
+    "takenOverByUser": true
+  },
+  "windowEtiquette": "background"
+}
