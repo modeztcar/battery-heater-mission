@@ -1,0 +1,35 @@
+{
+  "_hint": "Target it with `path` (unambiguous) or `name` (its title — NOT unique, so a title matching two open documents is refused with ambiguous_target); with neither, the ACTIVE document is closed. On a document this bridge did not create: save:true WRITES their file and needs confirm:true + reason (errorCode not_bridge_document), and save:false on one with unsaved changes needs the same (errorCode unsaved_documents). Every close is recorded in swx_action_ledger. MEMORY CRITICAL: 23.9 GB of 26.8 GB committed (89.1 %), 2.9 GB available. SOLIDWORKS holds 2.3 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.3 GB, chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bridgeCreatedDocument": true,
+  "closed": "J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT",
+  "document": "J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT",
+  "durationMs": 1816,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 3006,
+    "commitUsedPercent": 89.1,
+    "largestHolders": "msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.3 GB, chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2339
+  },
+  "output": "{\"_hint\":\"Target it with `path` (unambiguous) or `name` (its title — NOT unique, so a title matching two open documents is refused with ambiguous_target); with neither, the ACTIVE document is closed. On a document this bridge did not create: save:true WRITES their file and needs confirm:true + reason (errorCode not_bridge_document), and save:false on one with unsaved changes needs the same (errorCode unsaved_documents). Every close is recorded in swx_action_ledger. MEMORY CRITICAL: 23.9 GB of 26.8 GB committed (89.1 %), 2.9 GB available. SOLIDWORKS holds 2.3 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.3 GB, chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bridgeCreatedDocument\":true,\"closed\":\"J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT\",\"document\":\"J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":3006,\"commitUsedPercent\":89.1,\"largestHolders\":\"msedgewebview2.exe 2.7 GB (43 processes), SLDWORKS.exe 2.3 GB, chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2339},\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT\",\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6862s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"saved\":false,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180}",
+  "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit-1796050451082.SLDPRT",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6862s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "saved": false,
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180
+}

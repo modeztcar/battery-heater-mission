@@ -1,0 +1,10 @@
+from bridge_io import *
+from pathlib import PureWindowsPath
+source=json.loads((V/'assembly_identity.json').read_text())['path'];work='C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/RevJ_Native_Work_20261201';seed=work+'/PackSeed/JK_BMS_RevJ_UpperMount.SLDASM'
+script="$ErrorActionPreference='Stop'\n[IO.Directory]::CreateDirectory('"+work+"/PackSeed')|Out-Null\nif(Test-Path -LiteralPath '"+seed+"'){throw 'Seed already exists'}\n[IO.File]::Copy('"+source.replace('\\','/')+"','"+seed+"',$false)\nif((Get-FileHash -LiteralPath '"+seed+"').Hash -ne (Get-FileHash -LiteralPath '"+source.replace('\\','/')+"').Hash){throw 'Seed hash mismatch'}\nWrite-Output 'EXACT_NATIVE_SEED_COPY_VERIFIED'";ps(script,'distinct_pack_seed_copy',60)
+d=call('swx_new_document',dict(type='assembly',template=seed,ignoreMemoryPressure=True,reason=reason+' Створення окремої власної копії з відмінним ім’ям для PackAndGo; відкрита read-only збірка не змінюється.'),'distinct_pack_seed_owned',600);identity=d.get('created') or d['documentIdentity'];target=identity['path']
+if PureWindowsPath(target).name!='JK_BMS_RevJ_UpperMount.SLDASM':
+ out='C:/Users/Admin/AppData/Local/adom-solidworks-bridge/exports/RevJ_DistinctPack_20261201/JK_BMS_RevJ_UpperMount.SLDASM';d=call('swx_save_as',dict(path=target,outputPath=out,copy=False,ignoreMemoryPressure=True,reason=reason),'distinct_pack_seed_name');identity=d['doc'];target=identity['path']
+(V/'pack_assembly_identity.json').write_text(json.dumps(identity,indent=2));mass=call('swx_mass_properties',dict(path=target),'pack_seed_mass');expected=json.loads((V/'mass.json').read_text())['volumeMm3'];assert abs(mass['volumeMm3']-expected)<.001
+info=call('swx_design_info',dict(path=target),'pack_seed_design');assert info['components']==75 and info['featureErrors']==0
+out=work+'/05_SOLIDWORKS/Assembly/PackAndGo';result=call('swx_pack_and_go',dict(path=target,out=out,includeDrawings=False,reason=reason),'owned_distinct_native_pack',600);print('OWNED_NATIVE_PACK_COMPLETE',result.get('statuses'),flush=True)

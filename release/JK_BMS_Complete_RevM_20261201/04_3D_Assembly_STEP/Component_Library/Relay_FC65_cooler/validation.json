@@ -1,0 +1,42 @@
+{
+  "valid": true,
+  "components": 99,
+  "solids_after_import": 171,
+  "overall_mm": [
+    50.0,
+    33.0,
+    24.0000001
+  ],
+  "pcb_mm": [
+    50,
+    33,
+    1.6
+  ],
+  "mounting_holes": {
+    "diameter_mm": 3,
+    "centers_mm": [
+      [
+        3,
+        2.5
+      ],
+      [
+        47,
+        2.5
+      ],
+      [
+        3,
+        30.5
+      ],
+      [
+        47,
+        30.5
+      ]
+    ],
+    "pitch_mm": [
+      44,
+      28
+    ]
+  },
+  "source": "https://prom.ua/ua/p3188130280-odnokanalnyj-relejnyj-modul.html",
+  "status": "Photo-based approximation; mounting pitches from seller; component geometry estimated"
+}

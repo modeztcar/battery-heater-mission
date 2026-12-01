@@ -1,0 +1,25 @@
+{
+  "_hint": "Open one (swx_open), create one (swx_new_document), or name one with              targetDocument (a title) or path (unambiguous). Nothing was changed.",
+  "_reportIssues": "THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \"<one-line symptom>\" --category bug-report --body \"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)",
+  "_timeoutHint": "ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "durationMs": 1988,
+  "error": "swx_pack_and_go: no document to act on",
+  "errorCode": "no_target_document",
+  "output": "{\"_hint\":\"Open one (swx_open), create one (swx_new_document), or name one with              targetDocument (a title) or path (unambiguous). Nothing was changed.\",\"_reportIssues\":\"THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \\\"<one-line symptom>\\\" --category bug-report --body \\\"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\\\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)\",\"_timeoutHint\":\"ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"error\":\"swx_pack_and_go: no document to act on\",\"errorCode\":\"no_target_document\",\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 934s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":false,\"timeoutSeconds\":600}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 934s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "error",
+  "statusVerb": "swx_status",
+  "success": false,
+  "timeoutSeconds": 600
+}

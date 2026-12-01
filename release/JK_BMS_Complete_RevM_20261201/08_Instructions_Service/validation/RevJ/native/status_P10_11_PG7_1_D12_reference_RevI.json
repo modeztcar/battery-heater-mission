@@ -1,0 +1,228 @@
+{
+  "_hint": "swx_docs lists open documents; swx_open opens one (background). swx_bom / swx_mass_properties / swx_interference are the analysis verbs; swx_find_files searches disk without needing SOLIDWORKS open. `launch` reports any launch in flight (stage, route, routes already tried); `solidworks.responding` / `.privateMemoryMB` / `.handles` are read WITHOUT COM, so they still answer when SOLIDWORKS is wedged.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "abAvailable": true,
+  "bridgeVersion": "0.11.4",
+  "com": {
+    "attached": true,
+    "busy": false,
+    "hostPid": 19360,
+    "openDocs": null,
+    "processId": null,
+    "running": false,
+    "version": null
+  },
+  "durationMs": 272,
+  "error": "",
+  "launch": {
+    "_hint": "No launch has been attempted by this bridge. swx_start begins one.",
+    "crashRecovery": "off",
+    "inFlight": false,
+    "preferredRoute": null,
+    "routesAvailable": [
+      "shellExecute",
+      "powershell",
+      "explorer",
+      "cmdStart"
+    ]
+  },
+  "memory": {
+    "commitAvailableMb": 4400,
+    "commitLimitMb": 26422,
+    "commitUsedMb": 22022,
+    "commitUsedPercent": 83.3,
+    "largestHolders": "msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.3 GB (19 processes), Spotify.exe 1.1 GB (7 processes), bambu-studio.exe 0.8 GB, SLDWORKS.exe 0.7 GB",
+    "physicalAvailableMb": 3362,
+    "physicalTotalMb": 16142,
+    "pressure": "ok",
+    "pressureWhy": [],
+    "readOnly": "Facts, read-only. The bridge never closes, stops or kills a process that is not SOLIDWORKS, whatever it holds — report the largest holders to the user and let them decide. The only memory the bridge returns itself is a SOLIDWORKS session it started, with no documents open (swx_stop, then swx_start).",
+    "rule": "critical: commit available under 8 % of the limit or under 4 GB; high: under 15 %, or SOLIDWORKS over sessionBudgetMb (SWX_SW_MEMORY_BUDGET_MB). Verbs that create or load geometry are refused at critical (low_commit_memory).",
+    "sessionBudgetMb": 6144,
+    "sessionBudgetSource": "default",
+    "solidworks": {
+      "handles": 8624,
+      "overBudget": false,
+      "pid": 21360,
+      "privateMb": 740
+    },
+    "topImages": [
+      {
+        "name": "msedgewebview2.exe",
+        "privateMb": 2844,
+        "processes": 43
+      },
+      {
+        "name": "chrome.exe",
+        "privateMb": 1367,
+        "processes": 19
+      },
+      {
+        "name": "Spotify.exe",
+        "privateMb": 1171,
+        "processes": 7
+      },
+      {
+        "name": "bambu-studio.exe",
+        "privateMb": 868,
+        "processes": 1
+      },
+      {
+        "name": "SLDWORKS.exe",
+        "privateMb": 740,
+        "processes": 1
+      }
+    ],
+    "topProcesses": [
+      {
+        "name": "msedgewebview2.exe",
+        "pid": 16856,
+        "privateMb": 914
+      },
+      {
+        "name": "bambu-studio.exe",
+        "pid": 29916,
+        "privateMb": 868
+      },
+      {
+        "name": "SLDWORKS.exe",
+        "pid": 21360,
+        "privateMb": 740
+      },
+      {
+        "name": "Spotify.exe",
+        "pid": 19452,
+        "privateMb": 537
+      },
+      {
+        "name": "msedgewebview2.exe",
+        "pid": 28780,
+        "privateMb": 435
+      }
+    ]
+  },
+  "mock": false,
+  "orphanedSelftestDocuments": null,
+  "output": "{\"_hint\":\"swx_docs lists open documents; swx_open opens one (background). swx_bom / swx_mass_properties / swx_interference are the analysis verbs; swx_find_files searches disk without needing SOLIDWORKS open. `launch` reports any launch in flight (stage, route, routes already tried); `solidworks.responding` / `.privateMemoryMB` / `.handles` are read WITHOUT COM, so they still answer when SOLIDWORKS is wedged.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"abAvailable\":true,\"bridgeVersion\":\"0.11.4\",\"com\":{\"attached\":true,\"busy\":false,\"hostPid\":19360,\"openDocs\":null,\"processId\":null,\"running\":false,\"version\":null},\"launch\":{\"_hint\":\"No launch has been attempted by this bridge. swx_start begins one.\",\"crashRecovery\":\"off\",\"inFlight\":false,\"preferredRoute\":null,\"routesAvailable\":[\"shellExecute\",\"powershell\",\"explorer\",\"cmdStart\"]},\"memory\":{\"commitAvailableMb\":4400,\"commitLimitMb\":26422,\"commitUsedMb\":22022,\"commitUsedPercent\":83.3,\"largestHolders\":\"msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.3 GB (19 processes), Spotify.exe 1.1 GB (7 processes), bambu-studio.exe 0.8 GB, SLDWORKS.exe 0.7 GB\",\"physicalAvailableMb\":3362,\"physicalTotalMb\":16142,\"pressure\":\"ok\",\"pressureWhy\":[],\"readOnly\":\"Facts, read-only. The bridge never closes, stops or kills a process that is not SOLIDWORKS, whatever it holds — report the largest holders to the user and let them decide. The only memory the bridge returns itself is a SOLIDWORKS session it started, with no documents open (swx_stop, then swx_start).\",\"rule\":\"critical: commit available under 8 % of the limit or under 4 GB; high: under 15 %, or SOLIDWORKS over sessionBudgetMb (SWX_SW_MEMORY_BUDGET_MB). Verbs that create or load geometry are refused at critical (low_commit_memory).\",\"sessionBudgetMb\":6144,\"sessionBudgetSource\":\"default\",\"solidworks\":{\"handles\":8624,\"overBudget\":false,\"pid\":21360,\"privateMb\":740},\"topImages\":[{\"name\":\"msedgewebview2.exe\",\"privateMb\":2844,\"processes\":43},{\"name\":\"chrome.exe\",\"privateMb\":1367,\"processes\":19},{\"name\":\"Spotify.exe\",\"privateMb\":1171,\"processes\":7},{\"name\":\"bambu-studio.exe\",\"privateMb\":868,\"processes\":1},{\"name\":\"SLDWORKS.exe\",\"privateMb\":740,\"processes\":1}],\"topProcesses\":[{\"name\":\"msedgewebview2.exe\",\"pid\":16856,\"privateMb\":914},{\"name\":\"bambu-studio.exe\",\"pid\":29916,\"privateMb\":868},{\"name\":\"SLDWORKS.exe\",\"pid\":21360,\"privateMb\":740},{\"name\":\"Spotify.exe\",\"pid\":19452,\"privateMb\":537},{\"name\":\"msedgewebview2.exe\",\"pid\":28780,\"privateMb\":435}]},\"mock\":false,\"orphanedSelftestDocuments\":null,\"solidworks\":{\"canLaunchProgrammatically\":true,\"classicYears\":[2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027],\"cpuActiveSeconds\":8.578125,\"cpuFractionOfCore\":0.93,\"cpuSampleSeconds\":9.219,\"edition\":\"desktop\",\"exe\":\"C:\\\\Program Files\\\\SOLIDWORKS Corp\\\\SOLIDWORKS\\\\SLDWORKS.exe\",\"exhausted\":null,\"handles\":8624,\"hung\":false,\"hungNote\":null,\"installed\":true,\"launchRoute\":\"com\",\"mainHwnd\":5051080,\"majorVersion\":null,\"memoryAdvisory\":null,\"memoryDeltaMB\":33,\"memoryRising\":true,\"notRespondingForSeconds\":null,\"openDocs\":null,\"platform\":\"windows\",\"privateMemoryMB\":740,\"processCount\":1,\"processId\":21360,\"processes\":[{\"createdAt\":1796043091,\"image\":\"SLDWORKS.exe\",\"pid\":21360,\"ppid\":1356}],\"registryVersions\":[\"SOLIDWORKS 2017\",\"SOLIDWORKS 2018\",\"SOLIDWORKS 2019\",\"SOLIDWORKS 2020\",\"SOLIDWORKS 2021\",\"SOLIDWORKS 2022\",\"SOLIDWORKS 2023\",\"SOLIDWORKS 2024\",\"SOLIDWORKS 2025\",\"SOLIDWORKS 2026\",\"SOLIDWORKS 2027\",\"SOLIDWORKS CAM\",\"SOLIDWORKS Electrical\",\"SOLIDWORKS Inspection Addin\"],\"registryYears\":[2017,2018,2019,2020,2021,2022,2023,2024,2025,2026,2027],\"reportedProcessBasis\":\"the newest sldworks.exe (COM could not say which it is attached to)\",\"responding\":true,\"running\":true,\"shortcut\":null,\"startedAt\":1796043091,\"verdict\":\"responding\",\"verdictAdvice\":\"SOLIDWORKS is answering; nothing is wrong with the message loop.\",\"versionSupport\":{\"lacks\":null,\"majorVersion\":null,\"revision\":null,\"supported\":null,\"supportedFrom\":2021,\"tested\":null,\"testedOn\":[2026,2021],\"year\":null},\"visibleDialogs\":0,\"workingSetMB\":533},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":120,\"userPresence\":{\"active\":false,\"foreground\":{\"pid\":29916,\"title\":\"* 01_upper_cover_RevD - BambuStudio\"},\"foregroundIsSolidworks\":false,\"idleSeconds\":1140,\"idleThresholdSecs\":120,\"rule\":\"active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session.\"},\"userWrites\":\"disabled\",\"visualize\":{\"hwnd\":null,\"pid\":null,\"running\":false,\"waitingOn\":null},\"windowEtiquette\":\"background\"}",
+  "schemaVersion": 1,
+  "solidworks": {
+    "canLaunchProgrammatically": true,
+    "classicYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "cpuActiveSeconds": 8.578125,
+    "cpuFractionOfCore": 0.93,
+    "cpuSampleSeconds": 9.219,
+    "edition": "desktop",
+    "exe": "C:\\Program Files\\SOLIDWORKS Corp\\SOLIDWORKS\\SLDWORKS.exe",
+    "exhausted": null,
+    "handles": 8624,
+    "hung": false,
+    "hungNote": null,
+    "installed": true,
+    "launchRoute": "com",
+    "mainHwnd": 5051080,
+    "majorVersion": null,
+    "memoryAdvisory": null,
+    "memoryDeltaMB": 33,
+    "memoryRising": true,
+    "notRespondingForSeconds": null,
+    "openDocs": null,
+    "platform": "windows",
+    "privateMemoryMB": 740,
+    "processCount": 1,
+    "processId": 21360,
+    "processes": [
+      {
+        "createdAt": 1796043091,
+        "image": "SLDWORKS.exe",
+        "pid": 21360,
+        "ppid": 1356
+      }
+    ],
+    "registryVersions": [
+      "SOLIDWORKS 2017",
+      "SOLIDWORKS 2018",
+      "SOLIDWORKS 2019",
+      "SOLIDWORKS 2020",
+      "SOLIDWORKS 2021",
+      "SOLIDWORKS 2022",
+      "SOLIDWORKS 2023",
+      "SOLIDWORKS 2024",
+      "SOLIDWORKS 2025",
+      "SOLIDWORKS 2026",
+      "SOLIDWORKS 2027",
+      "SOLIDWORKS CAM",
+      "SOLIDWORKS Electrical",
+      "SOLIDWORKS Inspection Addin"
+    ],
+    "registryYears": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "reportedProcessBasis": "the newest sldworks.exe (COM could not say which it is attached to)",
+    "responding": true,
+    "running": true,
+    "shortcut": null,
+    "startedAt": 1796043091,
+    "verdict": "responding",
+    "verdictAdvice": "SOLIDWORKS is answering; nothing is wrong with the message loop.",
+    "versionSupport": {
+      "lacks": null,
+      "majorVersion": null,
+      "revision": null,
+      "supported": null,
+      "supportedFrom": 2021,
+      "tested": null,
+      "testedOn": [
+        2026,
+        2021
+      ],
+      "year": null
+    },
+    "visibleDialogs": 0,
+    "workingSetMB": 533
+  },
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 120,
+  "userPresence": {
+    "active": false,
+    "foreground": {
+      "pid": 29916,
+      "title": "* 01_upper_cover_RevD - BambuStudio"
+    },
+    "foregroundIsSolidworks": false,
+    "idleSeconds": 1140,
+    "idleThresholdSecs": 120,
+    "rule": "active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session."
+  },
+  "userWrites": "disabled",
+  "visualize": {
+    "hwnd": null,
+    "pid": null,
+    "running": false,
+    "waitingOn": null
+  },
+  "windowEtiquette": "background"
+}

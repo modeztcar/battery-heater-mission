@@ -1,0 +1,131 @@
+[
+  {
+    "id": "H09_RELAY_CTRL-01",
+    "harness": "H09_RELAY_CTRL",
+    "net": "+5V",
+    "from": "J6.1",
+    "to": "K1 / +5V",
+    "color": "red",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 76.2,
+    "service_allowance_mm": 30,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 120,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        10,
+        37.5,
+        18.3
+      ],
+      [
+        12,
+        40.0,
+        21.4
+      ],
+      [
+        70,
+        40.0,
+        21.4
+      ],
+      [
+        73,
+        44,
+        15
+      ],
+      [
+        76.5,
+        41.04,
+        10.1
+      ]
+    ]
+  },
+  {
+    "id": "H09_RELAY_CTRL-02",
+    "harness": "H09_RELAY_CTRL",
+    "net": "GND",
+    "from": "J6.2",
+    "to": "K1 / GND",
+    "color": "black",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 75.6,
+    "service_allowance_mm": 30,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 120,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        10,
+        40.0,
+        18.3
+      ],
+      [
+        12,
+        41.4,
+        21.4
+      ],
+      [
+        70,
+        41.4,
+        21.4
+      ],
+      [
+        73,
+        46,
+        15
+      ],
+      [
+        76.5,
+        46.12,
+        10.1
+      ]
+    ]
+  },
+  {
+    "id": "H09_RELAY_CTRL-03",
+    "harness": "H09_RELAY_CTRL",
+    "net": "RELAY_IN",
+    "from": "J6.3",
+    "to": "K1 / RELAY_IN",
+    "color": "yellow",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 76.6,
+    "service_allowance_mm": 30,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 120,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        10,
+        42.5,
+        18.3
+      ],
+      [
+        12,
+        42.8,
+        21.4
+      ],
+      [
+        70,
+        42.8,
+        21.4
+      ],
+      [
+        73,
+        48,
+        15
+      ],
+      [
+        76.5,
+        51.2,
+        10.1
+      ]
+    ]
+  }
+]

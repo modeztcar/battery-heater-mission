@@ -1,0 +1,116 @@
+[
+  {
+    "id": "EXT01_PROBE-01",
+    "harness": "EXT01_PROBE",
+    "net": "GND",
+    "from": "TS1 / кабель",
+    "to": "PG7-3 / GND",
+    "color": "black",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 54.7,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 55,
+    "inside_case": false,
+    "cut_note": "Лише показаний зовнішній відрізок; заводська довжина зонда не задана",
+    "points_mm": [
+      [
+        -60,
+        50.1,
+        15.5
+      ],
+      [
+        -40,
+        48.1,
+        15.5
+      ],
+      [
+        -20,
+        50.1,
+        15.5
+      ],
+      [
+        -5.5,
+        50.1,
+        15.5
+      ]
+    ]
+  },
+  {
+    "id": "EXT01_PROBE-02",
+    "harness": "EXT01_PROBE",
+    "net": "ONEWIRE",
+    "from": "TS1 / кабель",
+    "to": "PG7-3 / ONEWIRE",
+    "color": "yellow",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 54.7,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 55,
+    "inside_case": false,
+    "cut_note": "Лише показаний зовнішній відрізок; заводська довжина зонда не задана",
+    "points_mm": [
+      [
+        -60,
+        51.0,
+        15.5
+      ],
+      [
+        -40,
+        49.0,
+        15.5
+      ],
+      [
+        -20,
+        51.0,
+        15.5
+      ],
+      [
+        -5.5,
+        51.0,
+        15.5
+      ]
+    ]
+  },
+  {
+    "id": "EXT01_PROBE-03",
+    "harness": "EXT01_PROBE",
+    "net": "+3V3",
+    "from": "TS1 / кабель",
+    "to": "PG7-3 / +3V3",
+    "color": "red",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 54.7,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 55,
+    "inside_case": false,
+    "cut_note": "Лише показаний зовнішній відрізок; заводська довжина зонда не задана",
+    "points_mm": [
+      [
+        -60,
+        51.9,
+        15.5
+      ],
+      [
+        -40,
+        49.9,
+        15.5
+      ],
+      [
+        -20,
+        51.9,
+        15.5
+      ],
+      [
+        -5.5,
+        51.9,
+        15.5
+      ]
+    ]
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "checks": [
+    {
+      "a": "16_XT90_pair_Detailed_RevH",
+      "b": "24_SK1_KSD9700_NC_external",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 27.7162206783837,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 0.0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "02_Lower_cover_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 1.8003047461556108,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "03_Carrier_RevD_JST_XA",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 75.89949570294237,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "14_XT60E_M_Detailed_RevH",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 17.491576008229938,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 0.0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "02_Lower_cover_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 1.8003047461556134,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "03_Carrier_RevD_JST_XA",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 75.89949570294237,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "14_XT60E_M_Detailed_RevH",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 1.3882745620680346,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 1.0656158495286115e-15,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "02_Lower_cover_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 2.839745962155614,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "03_Carrier_RevD_JST_XA",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 0.3297459621556129,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "14_XT60E_M_Detailed_RevH",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 145.2602351523711,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "11_PG7_2_Detailed_RevH",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 3.552713678800501e-15,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 0.0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "02_Lower_cover_RevD",
+      "intersection_mm3": 0.0,
+      "clearance_mm": 0.9100000021967954,
+      "pass": true
+    }
+  ],
+  "status": "PASS",
+  "nativeChanged": 13,
+  "note": "PG7 seal compressed nominally at wall; XT90 halves disconnected in service view, face gap 5 mm. Physical fit untested."
+}

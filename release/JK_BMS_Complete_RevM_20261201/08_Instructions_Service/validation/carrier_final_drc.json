@@ -1,0 +1,37 @@
+{
+  "_hint": "summary.clean is true only with zero errors and zero unconnected items; warnings are listed but do not fail the board.",
+  "_timeoutHint": "ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `kicad_status` until it reports done.",
+  "bridgeVersion": "1.1.9",
+  "check": "drc",
+  "cliElapsedMs": 52476,
+  "cliExitCode": 0,
+  "cliVersion": "10.0.7",
+  "data": {
+    "summary": {
+      "errors": 0,
+      "total": 0,
+      "warnings": 0
+    },
+    "violations": []
+  },
+  "durationMs": 52539,
+  "elapsedMs": 52480,
+  "error": "",
+  "mechanism": "cli",
+  "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/JK_BMS_Carrier_RevD.kicad_pcb",
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "kicad_status",
+  "success": true,
+  "summary": {
+    "clean": true,
+    "errors": 0,
+    "excluded": 0,
+    "first": [],
+    "kicadVersion": "10.0.7",
+    "source": "JK_BMS_Carrier_RevD.kicad_pcb",
+    "unconnected": 0,
+    "warnings": 0
+  },
+  "timeoutSeconds": 300
+}

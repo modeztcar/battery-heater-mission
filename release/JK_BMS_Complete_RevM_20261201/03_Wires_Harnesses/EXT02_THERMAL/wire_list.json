@@ -1,0 +1,78 @@
+[
+  {
+    "id": "EXT02_THERMAL-01",
+    "harness": "EXT02_THERMAL",
+    "net": "HEAT_TO_SK1",
+    "from": "XT60E-M / + зовні",
+    "to": "SK1 / вхід",
+    "color": "red",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 59.5,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 60,
+    "inside_case": false,
+    "cut_note": "Зовнішній оглядовий відрізок; не входить у внутрішню нарізку",
+    "points_mm": [
+      [
+        156.3600862827185,
+        60.712967424,
+        18.1
+      ],
+      [
+        181,
+        71,
+        18
+      ],
+      [
+        199,
+        78.2,
+        13.85
+      ],
+      [
+        212,
+        78.2,
+        13.85
+      ]
+    ]
+  },
+  {
+    "id": "EXT02_THERMAL-02",
+    "harness": "EXT02_THERMAL",
+    "net": "HEAT_AFTER_SK1",
+    "from": "SK1 / вихід",
+    "to": "До нагрівача / +",
+    "color": "red",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 57.4,
+    "service_allowance_mm": 0,
+    "termination_allowance_total_mm": 0,
+    "cut_length_mm": 60,
+    "inside_case": false,
+    "cut_note": "Зовнішній оглядовий відрізок; довжину до нагрівача виміряти",
+    "points_mm": [
+      [
+        212,
+        81.8,
+        13.85
+      ],
+      [
+        200,
+        88,
+        13.85
+      ],
+      [
+        218,
+        96,
+        13.85
+      ],
+      [
+        246,
+        96,
+        13.85
+      ]
+    ]
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "_hint": "Imported by the translator (3D Interconnect is off), so the result is self-contained. It is a NEW open document, exactly like swx_new_document — it stays open and holds memory until you save it (swx_save_as) or close it (swx_close_doc). Importing repeatedly without closing is what leaks documents; swx_close_import_temps drains any left behind. `documentsOpened`/`netCountOk` report that exactly one document was added. swx_inspect_bodies tells you what actually arrived. Which formats work depends on the install's translators — an unsupported one is a clear refusal, not a dialog. MEMORY CRITICAL: 25.2 GB of 26.8 GB committed (94.2 %), 1.6 GB available. SOLIDWORKS holds 3.0 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.0 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "documentCount": 1,
+  "documentIdentity": {
+    "identity": "path",
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT",
+    "scratchFile": true,
+    "title": "J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT"
+  },
+  "documentsOpened": 1,
+  "durationMs": 4637,
+  "error": "",
+  "errors": 0,
+  "imported": {
+    "config": "Default",
+    "dirty": true,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT",
+    "title": "J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT",
+    "type": "part"
+  },
+  "interconnect": true,
+  "interconnectSettingReadable": true,
+  "invocation": {
+    "args": {
+      "argString": "r",
+      "errors": "byref i4",
+      "importData": "Nothing (null VT_DISPATCH)",
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevJ_Offline_20261130\\05_SOLIDWORKS\\STEP_Sources\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.step"
+    },
+    "importFileData": null,
+    "method": "LoadFile4"
+  },
+  "linked": false,
+  "memoryOverride": {
+    "commit": "24.3 GB of 26.8 GB committed (90.5 %), 2.5 GB available",
+    "overridden": true,
+    "pressure": "critical",
+    "reason": "Оновлення RevJ за прямим запитом власника: монтаж усіх вузлів на upper case, PG7 Ø12,5, порожня нижня кришка, без окремого лотка DC/DC, тільки нові файли. Власник окремо дозволив оновлення RevJ попри поточний брак committed-пам’яті."
+  },
+  "memoryPressure": {
+    "commitAvailableMb": 1599,
+    "commitUsedPercent": 94.2,
+    "largestHolders": "SLDWORKS.exe 3.0 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3096
+  },
+  "netCountOk": true,
+  "output": "{\"_hint\":\"Imported by the translator (3D Interconnect is off), so the result is self-contained. It is a NEW open document, exactly like swx_new_document — it stays open and holds memory until you save it (swx_save_as) or close it (swx_close_doc). Importing repeatedly without closing is what leaks documents; swx_close_import_temps drains any left behind. `documentsOpened`/`netCountOk` report that exactly one document was added. swx_inspect_bodies tells you what actually arrived. Which formats work depends on the install's translators — an unsupported one is a clear refusal, not a dialog. MEMORY CRITICAL: 25.2 GB of 26.8 GB committed (94.2 %), 1.6 GB available. SOLIDWORKS holds 3.0 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.0 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 420s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"documentCount\":1,\"documentIdentity\":{\"identity\":\"path\",\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT\",\"scratchFile\":true,\"title\":\"J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT\"},\"documentsOpened\":1,\"errors\":0,\"imported\":{\"config\":\"Default\",\"dirty\":true,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT\",\"title\":\"J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit-1796050413078.SLDPRT\",\"type\":\"part\"},\"interconnect\":true,\"interconnectSettingReadable\":true,\"invocation\":{\"args\":{\"argString\":\"r\",\"errors\":\"byref i4\",\"importData\":\"Nothing (null VT_DISPATCH)\",\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevJ_Offline_20261130\\\\05_SOLIDWORKS\\\\STEP_Sources\\\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.step\"},\"importFileData\":null,\"method\":\"LoadFile4\"},\"linked\":false,\"memoryOverride\":{\"commit\":\"24.3 GB of 26.8 GB committed (90.5 %), 2.5 GB available\",\"overridden\":true,\"pressure\":\"critical\",\"reason\":\"Оновлення RevJ за прямим запитом власника: монтаж усіх вузлів на upper case, PG7 Ø12,5, порожня нижня кришка, без окремого лотка DC/DC, тільки нові файли. Власник окремо дозволив оновлення RevJ попри поточний брак committed-пам’яті.\"},\"memoryPressure\":{\"commitAvailableMb\":1599,\"commitUsedPercent\":94.2,\"largestHolders\":\"SLDWORKS.exe 3.0 GB, msedgewebview2.exe 2.8 GB (44 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3096},\"netCountOk\":true,\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":3.3,\"estimatedSec\":60,\"etaSec\":0,\"percent\":100,\"phase\":\"import\",\"startKind\":\"warm\",\"stepLabel\":\"Importing J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.step\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6818s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":420,\"userActive\":true,\"userPresence\":{\"active\":true,\"foreground\":{\"pid\":7940,\"title\":\"Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203\"},\"foregroundIsSolidworks\":false,\"idleSeconds\":0,\"idleThresholdSecs\":120,\"rule\":\"active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session.\"},\"userPresent\":{\"evidence\":{\"basis\":\"documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)\",\"foregroundIsSolidworks\":false,\"foregroundWindow\":{\"className\":\"Tauri Window\",\"hwnd\":263970,\"pid\":7940,\"title\":\"Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203\"},\"foreignDocuments\":{\"count\":1,\"listTruncated\":false,\"rule\":\"a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's\",\"titles\":[\"WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT\"]},\"idleThresholdSecs\":120,\"measurementUnreadable\":false,\"present\":true,\"processCreatedAt\":1796043091,\"processId\":21360,\"secondsSinceLastInput\":153,\"takenOverByUser\":true,\"takenOverEarlier\":false},\"note\":\"the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override\",\"takenOverByUser\":true},\"via\":\"LoadFile4\",\"windowEtiquette\":\"background\"}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 3.3,
+    "estimatedSec": 60,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "import",
+    "startKind": "warm",
+    "stepLabel": "Importing J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.step"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6818s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 420,
+  "userActive": true,
+  "userPresence": {
+    "active": true,
+    "foreground": {
+      "pid": 7940,
+      "title": "Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203"
+    },
+    "foregroundIsSolidworks": false,
+    "idleSeconds": 0,
+    "idleThresholdSecs": 120,
+    "rule": "active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session."
+  },
+  "userPresent": {
+    "evidence": {
+      "basis": "documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)",
+      "foregroundIsSolidworks": false,
+      "foregroundWindow": {
+        "className": "Tauri Window",
+        "hwnd": 263970,
+        "pid": 7940,
+        "title": "Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203"
+      },
+      "foreignDocuments": {
+        "count": 1,
+        "listTruncated": false,
+        "rule": "a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's",
+        "titles": [
+          "WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT"
+        ]
+      },
+      "idleThresholdSecs": 120,
+      "measurementUnreadable": false,
+      "present": true,
+      "processCreatedAt": 1796043091,
+      "processId": 21360,
+      "secondsSinceLastInput": 153,
+      "takenOverByUser": true,
+      "takenOverEarlier": false
+    },
+    "note": "the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override",
+    "takenOverByUser": true
+  },
+  "via": "LoadFile4",
+  "windowEtiquette": "background"
+}

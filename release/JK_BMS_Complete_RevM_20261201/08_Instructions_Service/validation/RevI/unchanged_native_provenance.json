@@ -1,0 +1,428 @@
+[
+  {
+    "name": "P03_03_Carrier_RevD_JST_XA",
+    "source": "05_SOLIDWORKS/Parts/P03_03_Carrier_RevD_JST_XA_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+    "sha256": "5cdeaa58a4b3c2baf9c1f0f68b709221610e87afe2f2287aaecbdee32af85586"
+  },
+  {
+    "name": "P04_04_WeAct_envelope_USB_two_ports",
+    "source": "05_SOLIDWORKS/Parts/P04_04_WeAct_envelope_USB_two_ports_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+    "sha256": "bdca9784085da264ddc79b70b154406406b27ef64ea471d26b14f7abb1c9df1c"
+  },
+  {
+    "name": "P07_07_Tact_3bit_35x14",
+    "source": "05_SOLIDWORKS/Parts/P07_07_Tact_3bit_35x14_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+    "sha256": "dc9c056512cf18ab4e0e4f10ed8eb4dd75b8b9d41e7b90e6bd2eadf70aa3be80"
+  },
+  {
+    "name": "P08_09_Button_cradle_RevD",
+    "source": "05_SOLIDWORKS/Parts/P08_09_Button_cradle_RevD_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P08_09_Button_cradle_RevD_RevI.SLDPRT",
+    "sha256": "d703aaf325c454234c693df4b8c9f1685414a3c3176ff388ec1c9bb66b9ecbd7"
+  },
+  {
+    "name": "P09_10_Relay_FC65_cooler",
+    "source": "05_SOLIDWORKS/Parts/P09_10_Relay_FC65_cooler_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+    "sha256": "bbe164cbbbba8e78894d707c7ffe1534b0733bda1ba39c76e84ccafe60b99c2f"
+  },
+  {
+    "name": "P13_12_Cable_1_D5",
+    "source": "05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevI.SLDPRT",
+    "sha256": "304a93ac034a61625e03f96630d3ba1e4809f63c602b80828c23233ab54a2fbe"
+  },
+  {
+    "name": "P14_12_Cable_2_D5",
+    "source": "05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevI.SLDPRT",
+    "sha256": "e6ebc244380ad29951bc44654465d02e58756342003814c171ff087301cf011f"
+  },
+  {
+    "name": "P15_12_Cable_3_D5",
+    "source": "05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevI.SLDPRT",
+    "sha256": "f3047bcc9fb1137a438a7447daa2ab415567645cec90c750131f7abc462c5242"
+  },
+  {
+    "name": "P16_13_KLS5-254-2_Holder",
+    "source": "05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+    "sha256": "fcbb4a9500814c6ecd6af8c4327112647dae279459d628e8153efa99887c47b8"
+  },
+  {
+    "name": "P17_13a_Hollyland_Fuse_5x20",
+    "source": "05_SOLIDWORKS/Parts/P17_13a_Hollyland_Fuse_5x20_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+    "sha256": "c29b455a04f626b62cc989ff1ca2a3c3ff17a02c3864e7543259cb1f20b3f7b2"
+  },
+  {
+    "name": "P22_16_XT90_pair_Detailed_RevH",
+    "source": "05_SOLIDWORKS/Parts/P22_16_XT90_pair_Detailed_RevH_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+    "sha256": "c331ebdca4468c054c9a728f3f87d2755c8fd5b6fd74b830e5016b8323d9c5fa"
+  },
+  {
+    "name": "P23_17_Spacer_1_D5_d3p2_L5",
+    "source": "05_SOLIDWORKS/Parts/P23_17_Spacer_1_D5_d3p2_L5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P23_17_Spacer_1_D5_d3p2_L5_RevI.SLDPRT",
+    "sha256": "3022a84445696f4fe85d722e7ff6a9ea4ae59baa3975f91765ebfb698a17525b"
+  },
+  {
+    "name": "P24_17_Spacer_2_D5_d3p2_L5",
+    "source": "05_SOLIDWORKS/Parts/P24_17_Spacer_2_D5_d3p2_L5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P24_17_Spacer_2_D5_d3p2_L5_RevI.SLDPRT",
+    "sha256": "89f41c3b67288abb588281f874584e36e16dd705bae5c86616cb2f8840c66421"
+  },
+  {
+    "name": "P25_17_Spacer_3_D5_d3p2_L5",
+    "source": "05_SOLIDWORKS/Parts/P25_17_Spacer_3_D5_d3p2_L5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P25_17_Spacer_3_D5_d3p2_L5_RevI.SLDPRT",
+    "sha256": "6fb9aebbf4da78d482bb71a5ef4b8a0ea32276856b459d37ffaa68be082880a7"
+  },
+  {
+    "name": "P26_17_Spacer_4_D5_d3p2_L5",
+    "source": "05_SOLIDWORKS/Parts/P26_17_Spacer_4_D5_d3p2_L5_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P26_17_Spacer_4_D5_d3p2_L5_RevI.SLDPRT",
+    "sha256": "1dcaf0d23e4584965b1eaad85f0ea0b2e6d991599541e178b262c362f25aa142"
+  },
+  {
+    "name": "P27_18_Screw_1_M3x12",
+    "source": "05_SOLIDWORKS/Parts/P27_18_Screw_1_M3x12_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P27_18_Screw_1_M3x12_RevI.SLDPRT",
+    "sha256": "72acb2b40e029cb07e3e0a9a94aa6bfc090b55b6b3d6261079ca5d97c7e44bc2"
+  },
+  {
+    "name": "P28_18_Screw_2_M3x12",
+    "source": "05_SOLIDWORKS/Parts/P28_18_Screw_2_M3x12_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P28_18_Screw_2_M3x12_RevI.SLDPRT",
+    "sha256": "49f07525d8ee34d8b14ad47b02b3407e0ebc5660ff210289148f639776ab6fd7"
+  },
+  {
+    "name": "P29_18_Screw_3_M3x12",
+    "source": "05_SOLIDWORKS/Parts/P29_18_Screw_3_M3x12_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P29_18_Screw_3_M3x12_RevI.SLDPRT",
+    "sha256": "63f806b47b009c36a73472578bff02fcbb58bdab672d7a20b2d6fdb5e4af84b5"
+  },
+  {
+    "name": "P30_18_Screw_4_M3x12",
+    "source": "05_SOLIDWORKS/Parts/P30_18_Screw_4_M3x12_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P30_18_Screw_4_M3x12_RevI.SLDPRT",
+    "sha256": "a599591dad674c07ba2b71d0e556fe69028421eaccb6d6f07f04dc617490d431"
+  },
+  {
+    "name": "P31_19_Nut_1_M3_simplified",
+    "source": "05_SOLIDWORKS/Parts/P31_19_Nut_1_M3_simplified_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P31_19_Nut_1_M3_simplified_RevI.SLDPRT",
+    "sha256": "468dc32e79b95238652c713d3a1f820c421a456bd2ac42c4fda2473d038a76bc"
+  },
+  {
+    "name": "P32_19_Nut_2_M3_simplified",
+    "source": "05_SOLIDWORKS/Parts/P32_19_Nut_2_M3_simplified_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P32_19_Nut_2_M3_simplified_RevI.SLDPRT",
+    "sha256": "f5ec59f48b2c63bdbc9f4a5b8a9565a3223e9543170737d91e6b84636eb6af39"
+  },
+  {
+    "name": "P33_19_Nut_3_M3_simplified",
+    "source": "05_SOLIDWORKS/Parts/P33_19_Nut_3_M3_simplified_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P33_19_Nut_3_M3_simplified_RevI.SLDPRT",
+    "sha256": "184415322272ba28ec0eef6259513c538bbf3a12e49888287114eaae9f96d878"
+  },
+  {
+    "name": "P34_19_Nut_4_M3_simplified",
+    "source": "05_SOLIDWORKS/Parts/P34_19_Nut_4_M3_simplified_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P34_19_Nut_4_M3_simplified_RevI.SLDPRT",
+    "sha256": "4e1b69485f7df57033f1656eb2bed8cabbb2ed9d7cc6b33d322ec28293838a59"
+  },
+  {
+    "name": "P35_20_Button_screw_M2_1",
+    "source": "05_SOLIDWORKS/Parts/P35_20_Button_screw_M2_1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P35_20_Button_screw_M2_1_RevI.SLDPRT",
+    "sha256": "bf8d7e06a65247ec3997e52a5284a9411490c3c5dd1a21a0d30ae5bc52d9e82e"
+  },
+  {
+    "name": "P36_20_Button_screw_M2_2",
+    "source": "05_SOLIDWORKS/Parts/P36_20_Button_screw_M2_2_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P36_20_Button_screw_M2_2_RevI.SLDPRT",
+    "sha256": "53d0b1aa00e3fd45ba091cc0b2e194efc411669acb648abad05e8418d72f4755"
+  },
+  {
+    "name": "P37_21_J4_Mating_XAP_8",
+    "source": "05_SOLIDWORKS/Parts/P37_21_J4_Mating_XAP_8_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+    "sha256": "50201148eb912d71a0dbfb6cc62926bf60cd0c74f2bc51bd61ff12dd08c34b83"
+  },
+  {
+    "name": "P38_21_J5_Mating_XAP_3",
+    "source": "05_SOLIDWORKS/Parts/P38_21_J5_Mating_XAP_3_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P38_21_J5_Mating_XAP_3_RevI.SLDPRT",
+    "sha256": "69884d3e662d136441f837ac907de8e539cf94f51e1f4280b02d428115e51790"
+  },
+  {
+    "name": "P39_21_J6_Mating_XAP_3",
+    "source": "05_SOLIDWORKS/Parts/P39_21_J6_Mating_XAP_3_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P39_21_J6_Mating_XAP_3_RevI.SLDPRT",
+    "sha256": "b9898a6d29550e2b304feeeff9e74838cd49f8e085c11403ec73cadd17eb6a0c"
+  },
+  {
+    "name": "P40_21_J7_Mating_XAP_4",
+    "source": "05_SOLIDWORKS/Parts/P40_21_J7_Mating_XAP_4_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P40_21_J7_Mating_XAP_4_RevI.SLDPRT",
+    "sha256": "3ab4869e35d7dec6948c555b3f5adab43fd8add4ef7d2e7311525875a11d3fb6"
+  },
+  {
+    "name": "P41_22_TPS54560_58V_to_5V",
+    "source": "05_SOLIDWORKS/Parts/P41_22_TPS54560_58V_to_5V_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P41_22_TPS54560_58V_to_5V_RevI.SLDPRT",
+    "sha256": "52922d2bf4a61ff63357fc97b260140bda1c9a241267a1932d49c8cf2aa7566b"
+  },
+  {
+    "name": "P42_23_TS1_DS18B20_probe",
+    "source": "05_SOLIDWORKS/Parts/P42_23_TS1_DS18B20_probe_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+    "sha256": "64dd5fc29c7725ff3b9b893588e9af1ef0e8c008eef68e828c1f9757aca2ff12"
+  },
+  {
+    "name": "P43_24_SK1_KSD9700_NC_external",
+    "source": "05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+    "sha256": "425ad80b3703cf76f0e4ac1bb96d32dc292ca4821f00ab2fe67c4788ecd57a86"
+  },
+  {
+    "name": "P44_25_RT1_MF72_5D13_5ohm_5A",
+    "source": "05_SOLIDWORKS/Parts/P44_25_RT1_MF72_5D13_5ohm_5A_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+    "sha256": "7d7978d4f568931c7ffabc114a795791747bf3a297d1eba088d8fc0b926e0093"
+  },
+  {
+    "name": "P45_26_SP58_heatshrink_reference",
+    "source": "05_SOLIDWORKS/Parts/P45_26_SP58_heatshrink_reference_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+    "sha256": "aaf7cc3a2513ddb0c8132cfa68f5e96e593af7ecce716925c83f24a59cefa6ed"
+  },
+  {
+    "name": "P46_27_SPGND_heatshrink_reference",
+    "source": "05_SOLIDWORKS/Parts/P46_27_SPGND_heatshrink_reference_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+    "sha256": "8449f48b8c04776556445d57f23564132880e43570c3dbdc7df5cea90bdb9e10"
+  },
+  {
+    "name": "P47_28_CS1_100nF_near_probe",
+    "source": "05_SOLIDWORKS/Parts/P47_28_CS1_100nF_near_probe_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+    "sha256": "bb21124bdee3df9cbc8df206bcd4bc4b1a2ca426c9fa133426daffff733695fd"
+  },
+  {
+    "name": "LIB_Button_Cradle_RevD",
+    "source": "05_SOLIDWORKS/Parts/LIB_Button_Cradle_RevD_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Button_Cradle_RevD_RevI.SLDPRT",
+    "sha256": "d64fcecc50c48ec03829a1a7b3f380d7d3402723fa869dfdb027b444f77ea5ca"
+  },
+  {
+    "name": "LIB_C_0805_2012Metric",
+    "source": "05_SOLIDWORKS/Parts/LIB_C_0805_2012Metric_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_C_0805_2012Metric_RevI.SLDPRT",
+    "sha256": "ec2bc3b33e74cb9f799fab726200384f145fd068e9a800f0bfcf2d66de25fc4b"
+  },
+  {
+    "name": "LIB_DS18B20_Probe_6x50_REFERENCE",
+    "source": "05_SOLIDWORKS/Parts/LIB_DS18B20_Probe_6x50_REFERENCE_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_DS18B20_Probe_6x50_REFERENCE_RevI.SLDPRT",
+    "sha256": "e2dea55d665144cb62e358ca901956678e799a78db9fcabcdad87064be36edca"
+  },
+  {
+    "name": "LIB_D_SMA",
+    "source": "05_SOLIDWORKS/Parts/LIB_D_SMA_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_D_SMA_RevI.SLDPRT",
+    "sha256": "ba288b0a8167ffc47b53d24ecae537b99b757a30513d0407d5f19622b42e05d1"
+  },
+  {
+    "name": "LIB_Hollyland_GT1-4602A_10A_5x20",
+    "source": "05_SOLIDWORKS/Parts/LIB_Hollyland_GT1-4602A_10A_5x20_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Hollyland_GT1-4602A_10A_5x20_RevI.SLDPRT",
+    "sha256": "6187c8eb58913236b92c1ad75aefbbb312d3cb54209ce3d659c4ad776f03d302"
+  },
+  {
+    "name": "LIB_JST_SXA-001T-P0p6",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_SXA-001T-P0p6_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_SXA-001T-P0p6_RevI.SLDPRT",
+    "sha256": "c1ce7cae011b5e38293729c78be65f75730ff4f2b7c752ae25919652e177ec52"
+  },
+  {
+    "name": "LIB_JST_XAP-03V-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XAP-03V-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XAP-03V-1_RevI.SLDPRT",
+    "sha256": "6b86100b193ffaaf60c0958864ff73d4b298c12ac808d47e1ae5092c43495701"
+  },
+  {
+    "name": "LIB_JST_XAP-04V-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XAP-04V-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XAP-04V-1_RevI.SLDPRT",
+    "sha256": "098994cbbc62a4c68ba09a2a1737eae02150b38865581718d3bd55074247a07f"
+  },
+  {
+    "name": "LIB_JST_XAP-08V-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XAP-08V-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XAP-08V-1_RevI.SLDPRT",
+    "sha256": "8aabd9279c8d7d1788079aa4c7b768c8f2d03d488b206267de76831e1ac0f747"
+  },
+  {
+    "name": "LIB_JST_XA_B03B-XASK-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XA_B03B-XASK-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XA_B03B-XASK-1_RevI.SLDPRT",
+    "sha256": "26eeb500010c36a259747a11d4df20569b2c40fded4ecf7d213182ea8b55d603"
+  },
+  {
+    "name": "LIB_JST_XA_B04B-XASK-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XA_B04B-XASK-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XA_B04B-XASK-1_RevI.SLDPRT",
+    "sha256": "e7bccedd3301fed7e3492bdca5fc9d9f8a7c9279fe29243953c93eee5b8a71e7"
+  },
+  {
+    "name": "LIB_JST_XA_B08B-XASK-1",
+    "source": "05_SOLIDWORKS/Parts/LIB_JST_XA_B08B-XASK-1_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_JST_XA_B08B-XASK-1_RevI.SLDPRT",
+    "sha256": "63f46f153dff993621f5bc47583f1faa67b522a2c0699afab0e7d2ad65c26793"
+  },
+  {
+    "name": "LIB_KLS5-254-2_Holder",
+    "source": "05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_RevI.SLDPRT",
+    "sha256": "39b7cb9c966e095bd81f26dabff5feda0f77a39ef660d8df4dcbaf545b33eee7"
+  },
+  {
+    "name": "LIB_KLS5_KSD9700_60C_NC",
+    "source": "05_SOLIDWORKS/Parts/LIB_KLS5_KSD9700_60C_NC_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_KLS5_KSD9700_60C_NC_RevI.SLDPRT",
+    "sha256": "ebf9d3c611a09e0a3a6a48a34164d6ea67419c8257a8c77471954377a04ecd2a"
+  },
+  {
+    "name": "LIB_KLS6_MF72_5D13_5ohm_5A",
+    "source": "05_SOLIDWORKS/Parts/LIB_KLS6_MF72_5D13_5ohm_5A_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_KLS6_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+    "sha256": "6d21e60a877752da806f3cc425fec6f2809b8495910c2e56964bb52c71d87fee"
+  },
+  {
+    "name": "LIB_Nut_M3",
+    "source": "05_SOLIDWORKS/Parts/LIB_Nut_M3_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Nut_M3_RevI.SLDPRT",
+    "sha256": "c8ef3ff708c941f7c2fae7c277272862e795e156dc757b777c498691f894483b"
+  },
+  {
+    "name": "LIB_PinSocket_1x16_P2.54mm_Vertical",
+    "source": "05_SOLIDWORKS/Parts/LIB_PinSocket_1x16_P2.54mm_Vertical_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_PinSocket_1x16_P2.54mm_Vertical_RevI.SLDPRT",
+    "sha256": "d12a3a59113d3b8c2379c4d7120ea3f9e28679a14a88148888fe3b2596fb0b4d"
+  },
+  {
+    "name": "LIB_R_0805_2012Metric",
+    "source": "05_SOLIDWORKS/Parts/LIB_R_0805_2012Metric_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_R_0805_2012Metric_RevI.SLDPRT",
+    "sha256": "890ab967d7252ae8aa9870ac4f05167bf09b73da42145437522dce2459d2bcf6"
+  },
+  {
+    "name": "LIB_Relay_FC65_5V_30A_Detailed",
+    "source": "05_SOLIDWORKS/Parts/LIB_Relay_FC65_5V_30A_Detailed_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Relay_FC65_5V_30A_Detailed_RevI.SLDPRT",
+    "sha256": "ffebbe35f1cdb710d2a99ad7f7bd99245b91c72ec2d815f1f2116b39dd431704"
+  },
+  {
+    "name": "LIB_Screw_M3x12",
+    "source": "05_SOLIDWORKS/Parts/LIB_Screw_M3x12_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Screw_M3x12_RevI.SLDPRT",
+    "sha256": "69bb4b36ff9aa3b56706e73abc6ca1d960513fa031039bf5d37a63baf5f56caf"
+  },
+  {
+    "name": "LIB_Spacer_M3_5mm",
+    "source": "05_SOLIDWORKS/Parts/LIB_Spacer_M3_5mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Spacer_M3_5mm_RevI.SLDPRT",
+    "sha256": "e94201dd3ac4b24f972f0ca28a6ab203a9753d49255ad7ecc82a6ae0226c3d2e"
+  },
+  {
+    "name": "LIB_TPS54560_40x20_5V",
+    "source": "05_SOLIDWORKS/Parts/LIB_TPS54560_40x20_5V_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_TPS54560_40x20_5V_RevI.SLDPRT",
+    "sha256": "ad41bc984497362841eba4d11daa0f59754073e9c74557ccbbec0c62a36b1a1e"
+  },
+  {
+    "name": "LIB_Tact_Switch_Module_3bit_35x14",
+    "source": "05_SOLIDWORKS/Parts/LIB_Tact_Switch_Module_3bit_35x14_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_Tact_Switch_Module_3bit_35x14_RevI.SLDPRT",
+    "sha256": "a2cebde914384b963f40cf11d6b2bf29102d1ad72921c293072ab1a1c079a35d"
+  },
+  {
+    "name": "LIB_TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal",
+    "source": "05_SOLIDWORKS/Parts/LIB_TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal_RevI.SLDPRT",
+    "sha256": "978a07fb75dc4b27948f3bedb877e637ec0f6d0574d6ce5ff1141ea36ba60824"
+  },
+  {
+    "name": "LIB_WeAct_ESP32_C5_A",
+    "source": "05_SOLIDWORKS/Parts/LIB_WeAct_ESP32_C5_A_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_WeAct_ESP32_C5_A_RevI.SLDPRT",
+    "sha256": "6659cfc487df88cc3d55cf6420f992a612199e63d3a5bcdfe2ca71f4725ab3fb"
+  },
+  {
+    "name": "LIB_XT60E_M",
+    "source": "05_SOLIDWORKS/Parts/LIB_XT60E_M_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_XT60E_M_RevI.SLDPRT",
+    "sha256": "9076e99124d54390c3406886c570d912c110f81a56f4cb92e876c23939933782"
+  },
+  {
+    "name": "LIB_XT90_pair_REFERENCE",
+    "source": "05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevI.SLDPRT",
+    "sha256": "db9104f2ef0acf653a8bf11376a1c818a31ce04300853e29f22855112b79393d"
+  },
+  {
+    "name": "WIRE_EXT01_PROBE",
+    "source": "05_SOLIDWORKS/Parts/WIRE_EXT01_PROBE_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_EXT01_PROBE_RevI.SLDPRT",
+    "sha256": "ea49f680a92a9f0299e4ed2cb355dc88525f6e712872691a26ae36f2063eb466"
+  },
+  {
+    "name": "WIRE_H01_POWER_IN",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H01_POWER_IN_RevF2_L60_55mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H01_POWER_IN_RevI.SLDPRT",
+    "sha256": "9eaf9b7c604e8e90894e441b565d3f24f39a6f8d361945f9404dbf80a83585e0"
+  },
+  {
+    "name": "WIRE_H02_58V_BRANCH",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H02_58V_BRANCH_L35_45_75mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H02_58V_BRANCH_RevI.SLDPRT",
+    "sha256": "ef8ba833b8a1d7c3fc5fe697d4f54f5af949daf39e5906dd1fadb86c14fee22c"
+  },
+  {
+    "name": "WIRE_H03_DCDC_INPUT",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H03_DCDC_INPUT_RevF2_L55_130mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H03_DCDC_INPUT_RevI.SLDPRT",
+    "sha256": "e6e996f25da617ed0f7c3a257bb3c11bac5a09938fc972d79b550ad2861946c0"
+  },
+  {
+    "name": "WIRE_H04_5V_CARRIER",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H04_5V_CARRIER_L150_170mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H04_5V_CARRIER_RevI.SLDPRT",
+    "sha256": "98a4064f79f80afc29d750a318b70c033fae05f97e21244e6e22ed1b1b735d54"
+  },
+  {
+    "name": "WIRE_H07_SENSOR",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H07_SENSOR_L60_60_55mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H07_SENSOR_RevI.SLDPRT",
+    "sha256": "019e76c422aac7058bab3220293ed5a479f5af226ef749f08afe2076a8e13baf"
+  },
+  {
+    "name": "WIRE_H08_KEYS",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H08_KEYS_L65_65_65_65mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H08_KEYS_RevI.SLDPRT",
+    "sha256": "d8bda09bbd5ef13eda40d77caeff2b86934e18bbbe9141cabba28969eb35c22f"
+  },
+  {
+    "name": "WIRE_H09_RELAY_CTRL",
+    "source": "05_SOLIDWORKS/Parts/WIRE_H09_RELAY_CTRL_L110_110_110mm_RevH.SLDPRT",
+    "destination": "05_SOLIDWORKS/Parts/WIRE_H09_RELAY_CTRL_RevI.SLDPRT",
+    "sha256": "0718582f80e9481e32dbbf45df8bd76b6d11b42ccba34cb932b0351b894b085f"
+  }
+]

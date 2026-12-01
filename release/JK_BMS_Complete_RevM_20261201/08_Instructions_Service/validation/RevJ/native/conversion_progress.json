@@ -1,0 +1,326 @@
+{
+  "LIB_PG7_cable_gland": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436296014,
+    "relative_error": 1.369196965722355e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevJ.SLDPRT",
+    "sha256": "ed865f35a70c7c49fc2d7188e80c8079817c74059eabf5e245598efee24a45c0"
+  },
+  "WIRE_H05_HEATER_OUT": {
+    "verified": true,
+    "volume_mm3": 99.381,
+    "expected_volume_mm3": 99.38119872765682,
+    "relative_error": 1.9996504305359627e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H05_HEATER_OUT_RevJ.SLDPRT",
+    "sha256": "197b83c330353d75e30111028ed23e590e84c8f9327cda75fce1045552cbb5f2"
+  },
+  "WIRE_H09_RELAY_CTRL": {
+    "verified": true,
+    "volume_mm3": 197.804,
+    "expected_volume_mm3": 197.80335572873776,
+    "relative_error": 3.2571300920162453e-06,
+    "body_count": 3,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H09_RELAY_CTRL_RevJ.SLDPRT",
+    "sha256": "dae3d6808f2dd746c6b7263f9e58d97e40464621ffa93b88515fc9d1bd4039b9"
+  },
+  "J_18_Upper_mount_M3x12_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 148.52,
+    "expected_volume_mm3": 148.52016269212902,
+    "relative_error": 1.0954211607410135e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_18_Upper_mount_M3x12_1_RevJ_RevJ.SLDPRT",
+    "sha256": "1ab8f9aadd7ab5a83d05a9d81c8a5d4fe03ffd4798bb322d361fa2b481430eb2"
+  },
+  "J_18_Upper_mount_M3x12_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 148.52,
+    "expected_volume_mm3": 148.52016269212902,
+    "relative_error": 1.0954211607410135e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_18_Upper_mount_M3x12_2_RevJ_RevJ.SLDPRT",
+    "sha256": "2dc3afbaddc1a60a53d90d7593013b754103bd220ef4cfdeaff68b2059b52525"
+  },
+  "J_18_Upper_mount_M3x12_3_RevJ": {
+    "verified": true,
+    "volume_mm3": 148.52,
+    "expected_volume_mm3": 148.52016269212905,
+    "relative_error": 1.0954211609323792e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_18_Upper_mount_M3x12_3_RevJ_RevJ.SLDPRT",
+    "sha256": "05f2bcc1875b3ac1b94cb74621bb17f08439b596371bb275f381e66594af90f0"
+  },
+  "J_18_Upper_mount_M3x12_4_RevJ": {
+    "verified": true,
+    "volume_mm3": 148.52,
+    "expected_volume_mm3": 148.52016269212902,
+    "relative_error": 1.0954211607410135e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_18_Upper_mount_M3x12_4_RevJ_RevJ.SLDPRT",
+    "sha256": "0a186919a601455569e0306e781d166213f55cd80f7a908da0ee080f14d3f54e"
+  },
+  "J_37_Lower_cover_M2p5x6_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 64.363,
+    "expected_volume_mm3": 64.36347088820726,
+    "relative_error": 7.3160785265680385e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_37_Lower_cover_M2p5x6_1_RevJ_RevJ.SLDPRT",
+    "sha256": "29c5a7c6f14c4ed76535f3e05894a1f04730be2a25e2fbc370c652479d60e59a"
+  },
+  "J_37_Lower_cover_M2p5x6_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 64.363,
+    "expected_volume_mm3": 64.36347088820735,
+    "relative_error": 7.316078527892773e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_37_Lower_cover_M2p5x6_2_RevJ_RevJ.SLDPRT",
+    "sha256": "f8b559da370c8289ea726056670d424bd9bee53c4aeec57862e31e033d99881d"
+  },
+  "J_37_Lower_cover_M2p5x6_3_RevJ": {
+    "verified": true,
+    "volume_mm3": 64.363,
+    "expected_volume_mm3": 64.36347088820725,
+    "relative_error": 7.316078526347249e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.SLDPRT",
+    "sha256": "059541848b021417a35f69cf9e9266cc891c8425b9860d2d002bd2fb07c33376"
+  },
+  "J_37_Lower_cover_M2p5x6_4_RevJ": {
+    "verified": true,
+    "volume_mm3": 64.363,
+    "expected_volume_mm3": 64.36347088820735,
+    "relative_error": 7.316078527892773e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_37_Lower_cover_M2p5x6_4_RevJ_RevJ.SLDPRT",
+    "sha256": "79c79e0624025bd34a47cb5771358f21456e82edd6ffd25db751fb5077e97494"
+  },
+  "P10_11_PG7_1_Standard12p5_RevJ": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436296014,
+    "relative_error": 1.369196965722355e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+    "sha256": "b2236654b7e25827698b55d892102edb137424cf1e776392918861bc9b521dc7"
+  },
+  "P11_11_PG7_2_Standard12p5_RevJ": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436296014,
+    "relative_error": 1.369196965722355e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+    "sha256": "7f75fcd7a84cc2935c203d649f63302e35c9c27ff90855833bd3dca1b0e11b3d"
+  },
+  "P12_11_PG7_3_Standard12p5_RevJ": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.483643629603,
+    "relative_error": 1.3691969656621325e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+    "sha256": "20216e98e567ab6e53138eb0c4d4e99c64308a4528f3ebcb5c2eab4fe5836951"
+  },
+  "J_34_DCDC_washer_M2_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851076,
+    "relative_error": 1.4638092266007627e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "e3635111acc66ff3533d8dfca00dc701b277fbc6880f45906cd78048c6bc4be9"
+  },
+  "J_34_DCDC_washer_M2_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851076,
+    "relative_error": 1.4638092266007627e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "1cdbabfaa7862d7bd1563a327818234e5d9f12224ca194e46ad541902b981b42"
+  },
+  "J_35_Relay_edge_washer_M2_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851074,
+    "relative_error": 1.463809226576638e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "8e1d027df9ad9c7acd394a2eeaa4208c724815b0eccc4d5a588ba80d2da670f6"
+  },
+  "J_35_Relay_edge_washer_M2_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851074,
+    "relative_error": 1.463809226576638e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "120c4b58d0fb8b06077e366b53d308d8fb0ddbfdb188e65d453db5f008d129da"
+  },
+  "J_35_Relay_edge_washer_M2_3_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851075,
+    "relative_error": 1.4638092265887004e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "6c57e1c250b8565727bacfe9f9e4a7f8a3ab2afac218d9406ee0b15c008d8bf3"
+  },
+  "J_35_Relay_edge_washer_M2_4_RevJ": {
+    "verified": true,
+    "volume_mm3": 7.363,
+    "expected_volume_mm3": 7.363107781851075,
+    "relative_error": 1.4638092265887004e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "91a86b84ce7c09eb4b8dcbe63ef772a51af44b6cf35aad9a3a31a64ef5a86423"
+  },
+  "WIRE_H04_5V_CARRIER": {
+    "verified": true,
+    "volume_mm3": 361.366,
+    "expected_volume_mm3": 361.36625131161003,
+    "relative_error": 6.95448479571477e-07,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT",
+    "sha256": "c0b0dbb02ce22a7988f84259845f8ec7a64cee61512e101095b4a1de683820a4"
+  },
+  "WIRE_H08_KEYS": {
+    "verified": true,
+    "volume_mm3": 41.166,
+    "expected_volume_mm3": 41.16649051421244,
+    "relative_error": 1.1915375984623593e-05,
+    "body_count": 4,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT",
+    "sha256": "d96d30303fd2d148172bb433d83e64492aa3545794faae9b817b31880ce695b9"
+  },
+  "LIB_Cable_tie_100x2p5_REFERENCE_RevJ": {
+    "verified": true,
+    "volume_mm3": 260.0,
+    "expected_volume_mm3": 260.0,
+    "relative_error": 0.0,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/LIB_Cable_tie_100x2p5_REFERENCE_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "09e76a5b1c80eb413ffb8501a66d676826a17a0298d13d47f5d8b433eddb0e9a"
+  },
+  "P01_01_Upper_case_RevJ": {
+    "verified": true,
+    "volume_mm3": 64591.652,
+    "expected_volume_mm3": 64591.728100002016,
+    "relative_error": 1.1781694692550422e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "1adab82ee2c0c242388101850b7863f94a0a968c539eab76c2f51eaf7fc2d381"
+  },
+  "J_32_ESP32_removable_retainer_RevJ": {
+    "verified": true,
+    "volume_mm3": 336.446,
+    "expected_volume_mm3": 336.4460186674693,
+    "relative_error": 5.54842923169271e-08,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "31d7866d2137dabfe886d3321e66dce616892661f96140ef7f9754b37ca40fa5"
+  },
+  "J_33_Upper_retainer_M2x5_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.44170506835229,
+    "relative_error": 8.093245010225506e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "f6bfac5a45e2ee39d10983fbffcaa069e87be11405eccaeb2806344043387823"
+  },
+  "J_33_Upper_retainer_M2x5_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.4417050683523,
+    "relative_error": 8.093245010030524e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "22d0fc43600045cf937b63f0e0ed8eccec0581778941697859eeaec1889e78ae"
+  },
+  "J_33_Upper_retainer_M2x5_3_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.44170506835226,
+    "relative_error": 8.093245011005435e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "785590ff128ffd1d2808fde795461214f990ca271b4ca6a8b0a99acf1730e467"
+  },
+  "J_33_Upper_retainer_M2x5_4_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.44170506835228,
+    "relative_error": 8.093245010615471e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "9d5ccb12a68280e05501329ed95046cdc8486713ce41a7f3595186180abf8432"
+  },
+  "J_36_Relay_edge_screw_M2x5_1_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.4417050683523,
+    "relative_error": 8.093245010030524e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "a665eebf129810fde5573ee2c8efbf3cf469d51a3a57edbcaaa286cc5e68b777"
+  },
+  "J_36_Relay_edge_screw_M2x5_2_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.4417050683523,
+    "relative_error": 8.093245010030524e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "276975699bc7b95773838a56b01df991fd169a5aaac0f4491e86fd979c866163"
+  },
+  "J_36_Relay_edge_screw_M2x5_3_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.44170506835229,
+    "relative_error": 8.093245010225506e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "c0ecbb3e2d88d5efad6dbb373ee229be589be90d930fb728e2204fe2a1cc1966"
+  },
+  "J_36_Relay_edge_screw_M2x5_4_RevJ": {
+    "verified": true,
+    "volume_mm3": 36.442,
+    "expected_volume_mm3": 36.44170506835229,
+    "relative_error": 8.093245010225506e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+    "sha256": "48d7be54000b0bb9573c797317ba81b39b38f840b704debc5acdfa59d23b84cc"
+  },
+  "P02_02_Lower_cover_RevJ": {
+    "verified": true,
+    "volume_mm3": 31067.285,
+    "expected_volume_mm3": 31067.285305269557,
+    "relative_error": 9.826077638586958e-09,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+    "sha256": "35c9ec757b2162ac41b9c2c5082056e941bf5506e777b2bdd9082953b8016c59"
+  },
+  "WIRE_H02_58V_BRANCH": {
+    "verified": true,
+    "volume_mm3": 125.402,
+    "expected_volume_mm3": 125.40218409162041,
+    "relative_error": 1.4680096821692051e-06,
+    "body_count": 3,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT",
+    "sha256": "caf47f5a46c2e8c2b4bd682b21a64b69df9d4aacc9253d255d4a1c7de926fe66"
+  },
+  "WIRE_H03_DCDC_INPUT": {
+    "verified": true,
+    "volume_mm3": 474.567,
+    "expected_volume_mm3": 474.5667281082596,
+    "relative_error": 5.729262594547994e-07,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+    "sha256": "2a5f0ad274875ff0901811d2d481eeaf2329323e86e1c2cf27a106d20f90b8cf"
+  }
+}

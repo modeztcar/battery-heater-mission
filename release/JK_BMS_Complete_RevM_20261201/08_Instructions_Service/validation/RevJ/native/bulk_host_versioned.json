@@ -1,0 +1,12 @@
+{
+  "durationMs": 1095,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevJ_Offline_20261130/scripts/revj/insert_component\r\ns_bulk.ps1 : Exception calling \"Run\" with \"3\" argument(s): \"Operation unavailable (Exception from HRESULT: 0x800401E3 (\r\nMK_E_UNAVAILABLE))\"\r\nAt C:/Users/Admin/AppData/Local/Temp/adom-run-1796050646286-926f0ac110904aae8b37ead13520194e.ps1:1 char:1\r\n+ & 'C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complet ...\r\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (:) [insert_components_bulk.ps1], MethodInvocationException\r\n    + FullyQualifiedErrorId : COMException,insert_components_bulk.ps1\r\n \r\n",
+  "stdout": "",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 315
+}

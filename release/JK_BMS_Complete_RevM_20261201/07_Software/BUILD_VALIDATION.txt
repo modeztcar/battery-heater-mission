@@ -1,0 +1,28 @@
+Firmware v4.3.0 — FULL ESP32-C5 BUILD VERIFIED, 2026-10-14
+
+Full Arduino CLI build succeeded (exit code 0), Linux host.
+Arduino-ESP32: 3.3.3
+FQBN: esp32:esp32:esp32c5:CDCOnBoot=cdc,PartitionScheme=no_ota,FlashSize=8M
+NimBLE-Arduino: 2.5.1
+Adafruit GFX Library: 1.12.6
+Adafruit ST7735 and ST7789 Library: 1.11.0
+Adafruit BusIO: 1.17.4
+All sketch sources, including the bundled OneWire ESP32-C5 code, were compiled and linked.
+
+Sketch uses 1521998 bytes (72%) of program storage space. Maximum is 2097152 bytes.
+Global variables use 70828 bytes (21%) of dynamic memory, leaving 256852 bytes for local variables. Maximum is 327680 bytes.
+
+Also compiled successfully with PartitionScheme=noota_ffat as seen in the user's preview.
+FATFS is not the intended storage profile: the runtime expects a spiffs-labeled partition
+for LittleFS. The supplied binaries use no_ota (SPIFFS-labeled partition).
+
+Firmware_C5 contains compiled bootloader, partitions, boot_app0 and application;
+manifest.json records offsets and SHA-256 hashes. Source code is unchanged from v4.3.0.
+Windows installer recovery and optional Python/esptool flashing are documented in WINDOWS_RECOVERY_UA.md.
+
+Previously passed host tests: DS18B20 CRC/qualification/faults, heater shutdown,
+USB command parser, Python GUI logic, TFT bounds/cache and game rendering.
+
+NOT verified: compilation on the user's Windows installation, physical board operation,
+USB/BLE/Wi-Fi links, actual DS18B20 timing/wiring, LCD colors or relay polarity.
+The Windows flashing script has not been run against hardware.

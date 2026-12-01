@@ -1,0 +1,26 @@
+{
+  "positions_mm": [
+    [
+      3.5,
+      3.5
+    ],
+    [
+      152.3600862827185,
+      3.5
+    ],
+    [
+      3.5,
+      66.5
+    ],
+    [
+      142.8600862827185,
+      66.5
+    ]
+  ],
+  "screw": "M2.5x6 DIN912",
+  "tap": "M2.5x0.45",
+  "upperPilotMm": 2.0,
+  "lowerClearanceMm": 2.8,
+  "reasonForMovedCorner": "Clear the inside XT60 flange; seal the former lower-cover hole",
+  "allElectronicsFixedToUpper": true
+}

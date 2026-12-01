@@ -1,0 +1,131 @@
+[
+  {
+    "id": "H07_SENSOR-01",
+    "harness": "H07_SENSOR",
+    "net": "GND",
+    "from": "J5.1",
+    "to": "PG7-3 / TS1 GND",
+    "color": "black",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 30.7,
+    "service_allowance_mm": 20,
+    "termination_allowance_total_mm": 8,
+    "cut_length_mm": 60,
+    "inside_case": true,
+    "cut_note": "Внутрішній припуск зонда; повний заводський кабель за цим числом не обрізати",
+    "points_mm": [
+      [
+        28.0,
+        38.5,
+        18.3
+      ],
+      [
+        28.0,
+        42,
+        20
+      ],
+      [
+        9,
+        45,
+        20
+      ],
+      [
+        7,
+        50.1,
+        15.5
+      ],
+      [
+        5.5,
+        50.1,
+        15.5
+      ]
+    ]
+  },
+  {
+    "id": "H07_SENSOR-02",
+    "harness": "H07_SENSOR",
+    "net": "ONEWIRE",
+    "from": "J5.2",
+    "to": "PG7-3 / TS1 ONEWIRE",
+    "color": "yellow",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 28.5,
+    "service_allowance_mm": 20,
+    "termination_allowance_total_mm": 8,
+    "cut_length_mm": 60,
+    "inside_case": true,
+    "cut_note": "Внутрішній припуск зонда; повний заводський кабель за цим числом не обрізати",
+    "points_mm": [
+      [
+        25.5,
+        38.5,
+        18.3
+      ],
+      [
+        25.5,
+        42,
+        20
+      ],
+      [
+        9,
+        46,
+        20
+      ],
+      [
+        7,
+        51.0,
+        15.5
+      ],
+      [
+        5.5,
+        51.0,
+        15.5
+      ]
+    ]
+  },
+  {
+    "id": "H07_SENSOR-03",
+    "harness": "H07_SENSOR",
+    "net": "+3V3",
+    "from": "J5.3",
+    "to": "PG7-3 / TS1 +3V3",
+    "color": "red",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 26.4,
+    "service_allowance_mm": 20,
+    "termination_allowance_total_mm": 8,
+    "cut_length_mm": 55,
+    "inside_case": true,
+    "cut_note": "Внутрішній припуск зонда; повний заводський кабель за цим числом не обрізати",
+    "points_mm": [
+      [
+        23.0,
+        38.5,
+        18.3
+      ],
+      [
+        23.0,
+        42,
+        20
+      ],
+      [
+        9,
+        47,
+        20
+      ],
+      [
+        7,
+        51.9,
+        15.5
+      ],
+      [
+        5.5,
+        51.9,
+        15.5
+      ]
+    ]
+  }
+]

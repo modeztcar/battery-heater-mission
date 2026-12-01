@@ -1,0 +1,46 @@
+{
+  "_hint": "This bridge is in its DEFAULT posture: it will not write to anything the user already has — not their documents, and not over their files. That covers everything except documents it created itself (swx_new_document / swx_import) and destinations that do not exist yet. Work on a document you created, or open a copy. Five rounds of review found five different routes by which the bridge could write to the user's data, so writing is now refused unless somebody deliberately turns it on: the bridge process must be started with SWX_ALLOW_USER_WRITES=1 AND the call must carry allowUserWrites:true, confirm:true and a reason. Ask the user — an AI cannot grant this to itself. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.1 %), 3.5 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.2 GB, msedgewebview2.exe 1.9 GB (30 processes), chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.5 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_reportIssues": "THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \"<one-line symptom>\" --category bug-report --body \"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)",
+  "_timeoutHint": "ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bridgeCreatedDocument": false,
+  "bridgeDocuments": [],
+  "destination": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Assembly\\PackAndGo",
+  "destinationExists": false,
+  "durationMs": 11988,
+  "error": "swx_pack_and_go would collect files from 'JK_BMS_RevJ_Wired.SLDASM (C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\RevJ_UpperMount_20261201\\JK_BMS_RevJ_Wired.SLDASM)', which this bridge did not create",
+  "errorCode": "user_writes_disabled",
+  "memoryPressure": {
+    "commitAvailableMb": 3607,
+    "commitUsedPercent": 85.1,
+    "largestHolders": "SLDWORKS.exe 2.2 GB, msedgewebview2.exe 1.9 GB (30 processes), chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.5 GB (10 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2270
+  },
+  "output": "{\"_hint\":\"This bridge is in its DEFAULT posture: it will not write to anything the user already has — not their documents, and not over their files. That covers everything except documents it created itself (swx_new_document / swx_import) and destinations that do not exist yet. Work on a document you created, or open a copy. Five rounds of review found five different routes by which the bridge could write to the user's data, so writing is now refused unless somebody deliberately turns it on: the bridge process must be started with SWX_ALLOW_USER_WRITES=1 AND the call must carry allowUserWrites:true, confirm:true and a reason. Ask the user — an AI cannot grant this to itself. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.1 %), 3.5 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.2 GB, msedgewebview2.exe 1.9 GB (30 processes), chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.5 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_reportIssues\":\"THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \\\"<one-line symptom>\\\" --category bug-report --body \\\"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\\\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)\",\"_timeoutHint\":\"ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bridgeCreatedDocument\":false,\"bridgeDocuments\":[],\"destination\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Assembly\\\\PackAndGo\",\"destinationExists\":false,\"error\":\"swx_pack_and_go would collect files from 'JK_BMS_RevJ_Wired.SLDASM (C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\RevJ_UpperMount_20261201\\\\JK_BMS_RevJ_Wired.SLDASM)', which this bridge did not create\",\"errorCode\":\"user_writes_disabled\",\"memoryPressure\":{\"commitAvailableMb\":3607,\"commitUsedPercent\":85.1,\"largestHolders\":\"SLDWORKS.exe 2.2 GB, msedgewebview2.exe 1.9 GB (30 processes), chrome.exe 1.0 GB (26 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.5 GB (10 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2270},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 1655s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"requires\":{\"args\":[\"allowUserWrites:true\",\"confirm:true\",\"reason:\\\"...\\\"\"],\"env\":\"SWX_ALLOW_USER_WRITES=1\"},\"statusVerb\":\"swx_status\",\"success\":false,\"targetDocument\":\"JK_BMS_RevJ_Wired.SLDASM\",\"timeoutSeconds\":600,\"userWrites\":\"disabled\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 1655s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "requires": {
+    "args": [
+      "allowUserWrites:true",
+      "confirm:true",
+      "reason:\"...\""
+    ],
+    "env": "SWX_ALLOW_USER_WRITES=1"
+  },
+  "schemaVersion": 1,
+  "status": "error",
+  "statusVerb": "swx_status",
+  "success": false,
+  "targetDocument": "JK_BMS_RevJ_Wired.SLDASM",
+  "timeoutSeconds": 600,
+  "userWrites": "disabled"
+}

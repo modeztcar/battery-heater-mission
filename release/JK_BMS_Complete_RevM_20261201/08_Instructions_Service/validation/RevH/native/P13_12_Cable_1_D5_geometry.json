@@ -1,0 +1,118 @@
+{
+  "_hint": "GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.0 GB of 26.6 GB committed (90.3 %), 2.6 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": [
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 354.975,
+      "bbox": {
+        "maxMm": [
+          200.231,
+          34.821,
+          17.0
+        ],
+        "minMm": [
+          179.86,
+          26.5,
+          12.0
+        ]
+      },
+      "centerOfMassMm": [
+        189.771,
+        29.841,
+        14.5
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 5,
+      "isSolid": true,
+      "massKg": 0.00039463160437518065,
+      "name": "P13_12_Cable_1_D5_RevH.step<1>[1]",
+      "sizeMm": {
+        "x": 20.371,
+        "y": 8.321,
+        "z": 5.0
+      },
+      "visible": true,
+      "volumeMm3": 394.632
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 11.058,
+      "bbox": {
+        "maxMm": [
+          203.36,
+          32.877,
+          14.9
+        ],
+        "minMm": [
+          199.36,
+          32.077,
+          14.1
+        ]
+      },
+      "centerOfMassMm": [
+        201.36,
+        32.477,
+        14.5
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 3,
+      "isSolid": true,
+      "massKg": 2.0106192982974693e-06,
+      "name": "P13_12_Cable_1_D5_RevH.step<1>[2]",
+      "sizeMm": {
+        "x": 4.0,
+        "y": 0.8,
+        "z": 0.8
+      },
+      "visible": true,
+      "volumeMm3": 2.011
+    }
+  ],
+  "bodyCount": 2,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT",
+    "title": "P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT",
+    "type": "part"
+  },
+  "documentName": "P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT",
+  "durationMs": 581,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 2640,
+    "commitUsedPercent": 90.3,
+    "largestHolders": "SLDWORKS.exe 2.5 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2587
+  },
+  "output": "{\"_hint\":\"GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.0 GB of 26.6 GB committed (90.3 %), 2.6 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":[{\"appearanceRgb\":[202,209,238],\"areaMm2\":354.975,\"bbox\":{\"maxMm\":[200.231,34.821,17.0],\"minMm\":[179.86,26.5,12.0]},\"centerOfMassMm\":[189.771,29.841,14.5],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":5,\"isSolid\":true,\"massKg\":0.00039463160437518065,\"name\":\"P13_12_Cable_1_D5_RevH.step<1>[1]\",\"sizeMm\":{\"x\":20.371,\"y\":8.321,\"z\":5.0},\"visible\":true,\"volumeMm3\":394.632},{\"appearanceRgb\":[202,209,238],\"areaMm2\":11.058,\"bbox\":{\"maxMm\":[203.36,32.877,14.9],\"minMm\":[199.36,32.077,14.1]},\"centerOfMassMm\":[201.36,32.477,14.5],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":3,\"isSolid\":true,\"massKg\":2.0106192982974693e-6,\"name\":\"P13_12_Cable_1_D5_RevH.step<1>[2]\",\"sizeMm\":{\"x\":4.0,\"y\":0.8,\"z\":0.8},\"visible\":true,\"volumeMm3\":2.011}],\"bodyCount\":2,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT\",\"title\":\"P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT\",\"type\":\"part\"},\"documentName\":\"P13_12_Cable_1_D5_RevH_step-1795951996103.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":2640,\"commitUsedPercent\":90.3,\"largestHolders\":\"SLDWORKS.exe 2.5 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2587},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2822s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":\"mm\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 2822s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": "mm"
+}

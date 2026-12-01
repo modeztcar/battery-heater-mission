@@ -1,0 +1,558 @@
+{
+  "_hint": "nets is {net: [Ref.Pin]} across every sheet. Pass expect to check a schematic pin by pin, parts:true for each part's pins with their electrical types.",
+  "_timeoutHint": "ab waits up to 130s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `kicad_status` until it reports done.",
+  "bridgeVersion": "1.1.9",
+  "compileErrors": [],
+  "durationMs": 832,
+  "elapsedMs": 779,
+  "error": "",
+  "mechanism": "cli",
+  "netCount": 20,
+  "nets": {
+    "/+3V3": [
+      "A1.3",
+      "LCD1.2",
+      "R1.1",
+      "TS1.3"
+    ],
+    "/+5V": [
+      "D1.1",
+      "K1.1",
+      "PS1.3"
+    ],
+    "/58V_FUSED": [
+      "FU1.2",
+      "K1.4",
+      "RT1.1"
+    ],
+    "/BTN_DOWN": [
+      "A1.12",
+      "SW1.3"
+    ],
+    "/BTN_OK": [
+      "A1.13",
+      "SW1.4"
+    ],
+    "/BTN_UP": [
+      "A1.11",
+      "SW1.2"
+    ],
+    "/GND": [
+      "A1.2",
+      "EH1.2",
+      "K1.2",
+      "LCD1.1",
+      "PS1.2",
+      "PS1.4",
+      "R2.2",
+      "SW1.1",
+      "TS1.1",
+      "X1.2"
+    ],
+    "/ONEWIRE": [
+      "A1.10",
+      "R1.2",
+      "TS1.2"
+    ],
+    "/RELAY_IN": [
+      "A1.4",
+      "K1.3",
+      "R2.1"
+    ],
+    "/TFT_CS": [
+      "A1.9",
+      "LCD1.7"
+    ],
+    "/TFT_DC": [
+      "A1.8",
+      "LCD1.6"
+    ],
+    "/TFT_MOSI": [
+      "A1.6",
+      "LCD1.4"
+    ],
+    "/TFT_RST": [
+      "A1.7",
+      "LCD1.5"
+    ],
+    "/TFT_SCK": [
+      "A1.5",
+      "LCD1.3"
+    ],
+    "Net-(A1-5V)": [
+      "A1.1",
+      "D1.2"
+    ],
+    "Net-(EH1-+)": [
+      "EH1.1",
+      "SK1.2"
+    ],
+    "Net-(K1-NO)": [
+      "K1.5",
+      "SK1.1"
+    ],
+    "Net-(PS1-VIN+)": [
+      "PS1.1",
+      "RT1.2"
+    ],
+    "Net-(X1-+58V)": [
+      "FU1.1",
+      "X1.1"
+    ],
+    "unconnected-(K1-NC-Pad6)": [
+      "K1.6"
+    ]
+  },
+  "parts": [
+    {
+      "comment": "ESP32-C5 + carrier",
+      "description": "",
+      "designator": "A1",
+      "footprint": "",
+      "libReference": "System:Controller",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "5V",
+          "net": "Net-(A1-5V)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "2"
+        },
+        {
+          "electrical": "power_out",
+          "name": "3V3",
+          "net": "/+3V3",
+          "number": "3"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO24_/_RELAY",
+          "net": "/RELAY_IN",
+          "number": "4"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO6_/_SCK",
+          "net": "/TFT_SCK",
+          "number": "5"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO8_/_MOSI",
+          "net": "/TFT_MOSI",
+          "number": "6"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO5_/_RST",
+          "net": "/TFT_RST",
+          "number": "7"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO4_/_DC",
+          "net": "/TFT_DC",
+          "number": "8"
+        },
+        {
+          "electrical": "output",
+          "name": "GPIO10_/_CS",
+          "net": "/TFT_CS",
+          "number": "9"
+        },
+        {
+          "electrical": "bidirectional",
+          "name": "GPIO1_/_DQ",
+          "net": "/ONEWIRE",
+          "number": "10"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO0_/_UP",
+          "net": "/BTN_UP",
+          "number": "11"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO9_/_DOWN",
+          "net": "/BTN_DOWN",
+          "number": "12"
+        },
+        {
+          "electrical": "input",
+          "name": "GPIO23_/_OK",
+          "net": "/BTN_OK",
+          "number": "13"
+        }
+      ]
+    },
+    {
+      "comment": "SS14",
+      "description": "",
+      "designator": "D1",
+      "footprint": "",
+      "libReference": "System:Diode",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "A",
+          "net": "/+5V",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "K",
+          "net": "Net-(A1-5V)",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "58 В / 3 А ≈ 174 Вт",
+      "description": "",
+      "designator": "EH1",
+      "footprint": "",
+      "libReference": "System:Heater",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "+",
+          "net": "Net-(EH1-+)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "-",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "10 A / 5×20",
+      "description": "",
+      "designator": "FU1",
+      "footprint": "",
+      "libReference": "System:Fuse",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "Net-(X1-+58V)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/58V_FUSED",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "FC-65 / 5 V / оптопара",
+      "description": "",
+      "designator": "K1",
+      "footprint": "",
+      "libReference": "System:RelayModule",
+      "pins": [
+        {
+          "electrical": "power_in",
+          "name": "DC+_/_5V",
+          "net": "/+5V",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "DC-_/_GND",
+          "net": "/GND",
+          "number": "2"
+        },
+        {
+          "electrical": "input",
+          "name": "IN_/_HIGH",
+          "net": "/RELAY_IN",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "COM",
+          "net": "/58V_FUSED",
+          "number": "4"
+        },
+        {
+          "electrical": "passive",
+          "name": "NO",
+          "net": "Net-(K1-NO)",
+          "number": "5"
+        },
+        {
+          "electrical": "passive+no_connect",
+          "name": "NC",
+          "net": "unconnected-(K1-NC-Pad6)",
+          "number": "6"
+        }
+      ]
+    },
+    {
+      "comment": "TFT 2.0″ / 240×320",
+      "description": "",
+      "designator": "LCD1",
+      "footprint": "",
+      "libReference": "System:TFT",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "power_in",
+          "name": "3V3",
+          "net": "/+3V3",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "SCK",
+          "net": "/TFT_SCK",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "MOSI",
+          "net": "/TFT_MOSI",
+          "number": "4"
+        },
+        {
+          "electrical": "passive",
+          "name": "RST",
+          "net": "/TFT_RST",
+          "number": "5"
+        },
+        {
+          "electrical": "passive",
+          "name": "DC",
+          "net": "/TFT_DC",
+          "number": "6"
+        },
+        {
+          "electrical": "passive",
+          "name": "CS",
+          "net": "/TFT_CS",
+          "number": "7"
+        }
+      ]
+    },
+    {
+      "comment": "TPS54560, модуль",
+      "description": "",
+      "designator": "PS1",
+      "footprint": "",
+      "libReference": "System:TPS54560",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "VIN+",
+          "net": "Net-(PS1-VIN+)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "VIN-",
+          "net": "/GND",
+          "number": "2"
+        },
+        {
+          "electrical": "power_out",
+          "name": "5V+",
+          "net": "/+5V",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "5V-",
+          "net": "/GND",
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "comment": "4.7 кОм, на carrier",
+      "description": "",
+      "designator": "R1",
+      "footprint": "",
+      "libReference": "System:Resistor",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/+3V3",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/ONEWIRE",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "10 кОм, на carrier",
+      "description": "",
+      "designator": "R2",
+      "footprint": "",
+      "libReference": "System:Resistor",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/RELAY_IN",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "5 Ом / 5 А",
+      "description": "",
+      "designator": "RT1",
+      "footprint": "",
+      "libReference": "System:NTC",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "/58V_FUSED",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "Net-(PS1-VIN+)",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "60 °C / NC",
+      "description": "",
+      "designator": "SK1",
+      "footprint": "",
+      "libReference": "System:ThermostatNC",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "Net-(K1-NO)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "",
+          "net": "Net-(EH1-+)",
+          "number": "2"
+        }
+      ]
+    },
+    {
+      "comment": "Tact Switch Module 3 bit",
+      "description": "",
+      "designator": "SW1",
+      "footprint": "",
+      "libReference": "System:Buttons",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "COM_/_GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "UP",
+          "net": "/BTN_UP",
+          "number": "2"
+        },
+        {
+          "electrical": "passive",
+          "name": "DOWN",
+          "net": "/BTN_DOWN",
+          "number": "3"
+        },
+        {
+          "electrical": "passive",
+          "name": "OK",
+          "net": "/BTN_OK",
+          "number": "4"
+        }
+      ]
+    },
+    {
+      "comment": "DS18B20, 3 дроти",
+      "description": "",
+      "designator": "TS1",
+      "footprint": "",
+      "libReference": "System:DS18B20",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "GND",
+          "net": "/GND",
+          "number": "1"
+        },
+        {
+          "electrical": "bidirectional",
+          "name": "DQ",
+          "net": "/ONEWIRE",
+          "number": "2"
+        },
+        {
+          "electrical": "power_in",
+          "name": "3V3",
+          "net": "/+3V3",
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "comment": "АКБ / JK BMS",
+      "description": "",
+      "designator": "X1",
+      "footprint": "",
+      "libReference": "System:Battery",
+      "pins": [
+        {
+          "electrical": "passive",
+          "name": "+58V",
+          "net": "Net-(X1-+58V)",
+          "number": "1"
+        },
+        {
+          "electrical": "passive",
+          "name": "B-",
+          "net": "/GND",
+          "number": "2"
+        }
+      ]
+    }
+  ],
+  "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_TPS54560_Schematic_RevE_20261127/JK_BMS_Power_RevE.kicad_sch",
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "kicad_status",
+  "success": true,
+  "timeoutSeconds": 130
+}

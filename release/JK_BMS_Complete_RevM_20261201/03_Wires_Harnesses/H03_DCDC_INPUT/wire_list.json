@@ -1,0 +1,98 @@
+[
+  {
+    "id": "H03_DCDC_INPUT-01",
+    "harness": "H03_DCDC_INPUT",
+    "net": "DCDC_VIN",
+    "from": "RT1 / вихід",
+    "to": "TPS54560 VIN+",
+    "color": "red",
+    "AWG": "20",
+    "outer_diameter_mm": 1.7,
+    "route_mm": 95.5,
+    "service_allowance_mm": 35,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 145,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        141.2,
+        35,
+        18
+      ],
+      [
+        142,
+        33,
+        16
+      ],
+      [
+        142,
+        22,
+        11
+      ],
+      [
+        76,
+        22,
+        11
+      ],
+      [
+        76,
+        10,
+        15
+      ],
+      [
+        81,
+        10,
+        17.5
+      ]
+    ]
+  },
+  {
+    "id": "H03_DCDC_INPUT-02",
+    "harness": "H03_DCDC_INPUT",
+    "net": "GND",
+    "from": "SP_GND",
+    "to": "TPS54560 VIN−",
+    "color": "black",
+    "AWG": "20",
+    "outer_diameter_mm": 1.7,
+    "route_mm": 113.6,
+    "service_allowance_mm": 35,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 160,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        130,
+        64,
+        10
+      ],
+      [
+        128.5,
+        64,
+        1.3
+      ],
+      [
+        78,
+        64.5,
+        1.3
+      ],
+      [
+        78,
+        24,
+        1.3
+      ],
+      [
+        78,
+        24,
+        14
+      ],
+      [
+        81,
+        20,
+        17.5
+      ]
+    ]
+  }
+]

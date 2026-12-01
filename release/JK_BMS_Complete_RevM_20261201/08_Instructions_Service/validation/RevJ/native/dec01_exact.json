@@ -1,0 +1,12 @@
+{
+  "durationMs": 89636,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "EXACT_BOUNDS_READ 75\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 315
+}

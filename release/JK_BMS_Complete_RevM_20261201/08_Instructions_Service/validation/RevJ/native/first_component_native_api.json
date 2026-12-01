@@ -1,0 +1,62 @@
+{
+  "_hint": "Pass one or the other. Naming a document two ways and letting the bridge                      pick is exactly how a change lands somewhere the caller did not intend. MEMORY CRITICAL: 24.6 GB of 26.8 GB committed (91.6 %), 2.2 GB available. SOLIDWORKS holds 3.1 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_reportIssues": "THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \"<one-line symptom>\" --category bug-report --body \"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "durationMs": 1507,
+  "error": "swx_add_component was given targetDocument:'C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem31-1796050543088.SLDASM' AND path:'C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem31-1796050543088.SLDASM', which name different documents",
+  "errorCode": "ambiguous_target",
+  "memoryPressure": {
+    "commitAvailableMb": 2295,
+    "commitUsedPercent": 91.6,
+    "largestHolders": "SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3177
+  },
+  "output": "{\"_hint\":\"Pass one or the other. Naming a document two ways and letting the bridge                      pick is exactly how a change lands somewhere the caller did not intend. MEMORY CRITICAL: 24.6 GB of 26.8 GB committed (91.6 %), 2.2 GB available. SOLIDWORKS holds 3.1 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_reportIssues\":\"THIS MAY BE A SOLIDWORKS BRIDGE BUG. PLEASE REPORT IT. Check for a duplicate with `adom-wiki issue list adom/solidworks-bridge`, then file: `adom-wiki issue create adom/solidworks-bridge --title \\\"<one-line symptom>\\\" --category bug-report --body \\\"<what you ran, what you expected, what happened, the VERBATIM response JSON, the bridge version from bridge_list, and the OS>\\\"`. Reports from real machines are the only way this bridge gets correct. (An ab-core problem, such as the relay, bridge lifecycle or caller identity, belongs on adom/adom-bridge instead.)\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"error\":\"swx_add_component was given targetDocument:'C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem31-1796050543088.SLDASM' AND path:'C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem31-1796050543088.SLDASM', which name different documents\",\"errorCode\":\"ambiguous_target\",\"memoryPressure\":{\"commitAvailableMb\":2295,\"commitUsedPercent\":91.6,\"largestHolders\":\"SLDWORKS.exe 3.1 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3177},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7105s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":false,\"timeoutSeconds\":120,\"userPresent\":{\"evidence\":{\"basis\":\"documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)\",\"foregroundIsSolidworks\":false,\"foregroundWindow\":{\"className\":\"Tauri Window\",\"hwnd\":263970,\"pid\":7940,\"title\":\"Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203\"},\"foreignDocuments\":{\"count\":1,\"listTruncated\":false,\"rule\":\"a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's\",\"titles\":[\"WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT\"]},\"idleThresholdSecs\":120,\"measurementUnreadable\":false,\"present\":true,\"processCreatedAt\":1796043091,\"processId\":21360,\"secondsSinceLastInput\":153,\"takenOverByUser\":true,\"takenOverEarlier\":false},\"note\":\"the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override\",\"takenOverByUser\":true}}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 7105s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "error",
+  "statusVerb": "swx_status",
+  "success": false,
+  "timeoutSeconds": 120,
+  "userPresent": {
+    "evidence": {
+      "basis": "documents are open that this bridge did not open or create (in a session the user launched, every document is theirs)",
+      "foregroundIsSolidworks": false,
+      "foregroundWindow": {
+        "className": "Tauri Window",
+        "hwnd": 263970,
+        "pid": 7940,
+        "title": "Hydrogen  v1.0.773 · release · Nov 25 2:24 PM · signed · AB 2.1.203"
+      },
+      "foreignDocuments": {
+        "count": 1,
+        "listTruncated": false,
+        "rule": "a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's",
+        "titles": [
+          "WIRE_H03_DCDC_INPUT_RevJ_FinalFit.step.SLDPRT"
+        ]
+      },
+      "idleThresholdSecs": 120,
+      "measurementUnreadable": false,
+      "present": true,
+      "processCreatedAt": 1796043091,
+      "processId": 21360,
+      "secondsSinceLastInput": 153,
+      "takenOverByUser": true,
+      "takenOverEarlier": false
+    },
+    "note": "the user has taken over this session; documents may be added, and nothing will be closed or quit without the user-present override",
+    "takenOverByUser": true
+  }
+}

@@ -1,0 +1,1358 @@
+{
+  "status": "PASS",
+  "components": 75,
+  "checks": [
+    {
+      "component": "P01_01_Upper_case_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.923944502659125e-15,
+      "relativeVolumeError": 1.1817498464078184e-06,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P02_02_Lower_cover_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0009600557258915288,
+      "relativeVolumeError": 1.5808498687012008e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P03_03_Carrier_RevD_JST_XA",
+      "bodies": 34,
+      "expectedBodies": 34,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 1.0393714530791411e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P04_04_WeAct_envelope_USB_two_ports",
+      "bodies": 4,
+      "expectedBodies": 4,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 4.558156003273913e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P05_05_TFT_GMT02002_58x28_RevI",
+      "bodies": 9,
+      "expectedBodies": 9,
+      "boundsErrorMm": 2.6645352591003757e-15,
+      "relativeVolumeError": 1.0515180308267329e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P06_06_TFT_active_area_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 1.9919418614317538e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P07_07_Tact_3bit_35x14",
+      "bodies": 16,
+      "expectedBodies": 16,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 2.1629910708938633e-15,
+      "translationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P08_09_Button_cradle_RevD",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 7.955083009388303e-16,
+      "translationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P09_10_Relay_FC65_cooler",
+      "bodies": 171,
+      "expectedBodies": 171,
+      "boundsErrorMm": 9.999999406318238e-08,
+      "relativeVolumeError": 6.065900897940975e-12,
+      "translationMm": [
+        0,
+        0,
+        2.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        2.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P10_11_PG7_1_Standard12p5_RevJ",
+      "bodies": 5,
+      "expectedBodies": 5,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 1.3891866162599033e-05,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P11_11_PG7_2_Standard12p5_RevJ",
+      "bodies": 5,
+      "expectedBodies": 5,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 1.3891866162297923e-05,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P12_11_PG7_3_Standard12p5_RevJ",
+      "bodies": 5,
+      "expectedBodies": 5,
+      "boundsErrorMm": 1.7905676941154525e-12,
+      "relativeVolumeError": 1.3891866163201243e-05,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P13_12_Cable_1_D5",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.000000082740371e-07,
+      "relativeVolumeError": 3.8694123258679035e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P14_12_Cable_2_D5",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.0000000116860974e-07,
+      "relativeVolumeError": 2.572871939321688e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P15_12_Cable_3_D5",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 6.732585000141889e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P16_13_KLS5-254-2_Holder",
+      "bodies": 4,
+      "expectedBodies": 4,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 1.9543424541676995e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P17_13a_Hollyland_Fuse_5x20",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 2.895011550061012e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P18_14_XT60E_M_Inside_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 2.842170943040401e-14,
+      "relativeVolumeError": 3.729706316904186e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P19_14_XT60E_M_male_contacts_RevI",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 3.1511187472688107e-06,
+      "relativeVolumeError": 0.0003065154233363467,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P20_15_XT60_M2p5x6_24.75_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 3.995737729442115e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P21_15_XT60_M2p5x6_4.25_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 4.439708588269015e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P22_16_XT90_pair_Detailed_RevH",
+      "bodies": 6,
+      "expectedBodies": 6,
+      "boundsErrorMm": 1.5392257068924664e-07,
+      "relativeVolumeError": 0.0024744504701394126,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P35_20_Button_screw_M2_1",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 2.1419397906907844e-16,
+      "translationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P36_20_Button_screw_M2_2",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 0.0,
+      "translationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        1.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P37_21_J4_Mating_XAP_8",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 1.9724798993973595e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P38_21_J5_Mating_XAP_3",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 0.0,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P39_21_J6_Mating_XAP_3",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 7.77946218866146e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P40_21_J7_Mating_XAP_4",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 1.77710655622866e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P41_22_TPS54560_58V_to_5V",
+      "bodies": 18,
+      "expectedBodies": 18,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 5.044551478509235e-15,
+      "translationMm": [
+        0,
+        0,
+        12.5
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        12.5
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P42_23_TS1_DS18B20_probe",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 4.825019250101687e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P43_24_SK1_KSD9700_NC_external",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 1.4421410062310859e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P44_25_RT1_MF72_5D13_5ohm_5A",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 5.294945679123936e-16,
+      "translationMm": [
+        50.7,
+        15,
+        0
+      ],
+      "expectedTranslationMm": [
+        50.7,
+        15,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P45_26_SP58_heatshrink_reference",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 1.709544802331948e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P46_27_SPGND_heatshrink_reference",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 6.838179209327791e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P47_28_CS1_100nF_near_probe",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 1.7763568394002505e-15,
+      "relativeVolumeError": 3.16838819120708e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_EXT01_PROBE",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 1.0000000116860974e-07,
+      "relativeVolumeError": 8.601284096747917e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_EXT02_THERMAL",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.000000082740371e-07,
+      "relativeVolumeError": 3.086283656492135e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_EXT03_HEATER_RETURN",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 9.99999993922529e-08,
+      "relativeVolumeError": 6.041595895324657e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H01_POWER_IN",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.0000225714179578e-07,
+      "relativeVolumeError": 4.833719584565757e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H02_58V_BRANCH",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 1.0000084582628688e-07,
+      "relativeVolumeError": 6.686011366311954e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H03_DCDC_INPUT",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.0000043459967856e-07,
+      "relativeVolumeError": 6.468099082124019e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H04_5V_CARRIER",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.0000005090660125e-07,
+      "relativeVolumeError": 4.514550308402792e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H05_HEATER_OUT",
+      "bodies": 2,
+      "expectedBodies": 2,
+      "boundsErrorMm": 1.0000000116860974e-07,
+      "relativeVolumeError": 1.946140066230407e-13,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H06_TFT",
+      "bodies": 7,
+      "expectedBodies": 7,
+      "boundsErrorMm": 1.0000002248489182e-07,
+      "relativeVolumeError": 6.477115133370496e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H07_SENSOR",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 9.99998235329258e-08,
+      "relativeVolumeError": 2.161152689994687e-13,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H08_KEYS",
+      "bodies": 4,
+      "expectedBodies": 4,
+      "boundsErrorMm": 1.0000003669574653e-07,
+      "relativeVolumeError": 3.158620494968028e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "WIRE_H09_RELAY_CTRL",
+      "bodies": 3,
+      "expectedBodies": 3,
+      "boundsErrorMm": 9.999957484296829e-08,
+      "relativeVolumeError": 3.3047938670755314e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P49_30_Protective_glass_52x36x2_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 1.0931426704001542e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P50_31_TFT_M2x5_1_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 6.369808675474269e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P51_31_TFT_M2x5_2_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 6.369808675474269e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P52_31_TFT_M2x5_3_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 8.493078233965683e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "P53_31_TFT_M2x5_4_RevI",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 0.0,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_32_ESP32_removable_retainer_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.7763568394002505e-15,
+      "relativeVolumeError": 3.37905136080626e-16,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_18_Upper_mount_M3x12_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 2.1050259982714974e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_18_Upper_mount_M3x12_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 0.0,
+      "relativeVolumeError": 2.1050259982714974e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_18_Upper_mount_M3x12_3_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 1.9136599984286337e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_18_Upper_mount_M3x12_4_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 7.105427357601002e-15,
+      "relativeVolumeError": 2.1050259982714974e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_33_Upper_retainer_M2x5_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 2.710231041204121e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_33_Upper_retainer_M2x5_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 1.374613585646694e-13,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_33_Upper_retainer_M2x5_3_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 2.788223301382659e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_33_Upper_retainer_M2x5_4_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 2.7297291062487562e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_34_DCDC_washer_M2_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 5.548772137616946e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_34_DCDC_washer_M2_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 3.552713678800501e-15,
+      "relativeVolumeError": 5.548772137616946e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_35_Relay_edge_washer_M2_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 1.5681312562830502e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_36_Relay_edge_screw_M2x5_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 4.440892098500626e-16,
+      "relativeVolumeError": 2.6127407159809507e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_35_Relay_edge_washer_M2_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.881784197001252e-16,
+      "relativeVolumeError": 1.5681312562830502e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_36_Relay_edge_screw_M2x5_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 1.382412811664548e-13,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_35_Relay_edge_washer_M2_3_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 1.4475057750305077e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_36_Relay_edge_screw_M2x5_3_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 2.6322387810255852e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_35_Relay_edge_washer_M2_4_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.881784197001252e-16,
+      "relativeVolumeError": 1.4475057750305077e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_36_Relay_edge_screw_M2x5_4_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 1.4210854715202004e-14,
+      "relativeVolumeError": 1.3824128116645482e-13,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_37_Lower_cover_M2p5x6_1_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 2.220446049250313e-16,
+      "relativeVolumeError": 5.298976398541887e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_37_Lower_cover_M2p5x6_2_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 4.9898694419602703e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_37_Lower_cover_M2p5x6_3_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 2.220446049250313e-16,
+      "relativeVolumeError": 5.078185715269309e-15,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    },
+    {
+      "component": "J_37_Lower_cover_M2p5x6_4_RevJ",
+      "bodies": 1,
+      "expectedBodies": 1,
+      "boundsErrorMm": 8.498091119690798e-12,
+      "relativeVolumeError": 5.011948510287528e-14,
+      "translationMm": [
+        0,
+        0,
+        0
+      ],
+      "expectedTranslationMm": [
+        0,
+        0,
+        0
+      ],
+      "pass_": true
+    }
+  ],
+  "nativeVolumeSumMm3": 178344.79611989664,
+  "method": "Each native body: exact six-axis GetExtremePoint plus component translation; per-body mass properties"
+}

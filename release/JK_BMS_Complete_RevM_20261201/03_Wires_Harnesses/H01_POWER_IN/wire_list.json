@@ -1,0 +1,78 @@
+[
+  {
+    "id": "H01_POWER_IN-01",
+    "harness": "H01_POWER_IN",
+    "net": "BAT58",
+    "from": "PG7-1 / АКБ+",
+    "to": "FU1 / вхід",
+    "color": "red",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 36.3,
+    "service_allowance_mm": 12,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 60,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        149,
+        29,
+        14.46
+      ],
+      [
+        136,
+        29,
+        11
+      ],
+      [
+        125,
+        23,
+        11
+      ],
+      [
+        127,
+        12.42,
+        14.46
+      ]
+    ]
+  },
+  {
+    "id": "H01_POWER_IN-02",
+    "harness": "H01_POWER_IN",
+    "net": "GND",
+    "from": "PG7-2 / АКБ−",
+    "to": "SP_GND",
+    "color": "black",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 32.2,
+    "service_allowance_mm": 12,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 55,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        149,
+        45.5,
+        14.46
+      ],
+      [
+        135,
+        47,
+        9
+      ],
+      [
+        131,
+        59,
+        9
+      ],
+      [
+        130,
+        64,
+        10
+      ]
+    ]
+  }
+]

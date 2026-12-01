@@ -1,0 +1,21 @@
+[
+  {
+    "title": "GoldenMorning GMT020-02 manufacturer mounting drawing",
+    "file": "08_Instructions_Service/sources/RevI_CAD/GoldenMorning_GMT02002_drawing.webp",
+    "url": "https://goldenmorninglcd.com/wp-content/uploads/2023/08/Drawing2.0-inch-TFT.webp",
+    "sha256": "e9dfa88962037ca2820b84e50e23c6ea1aeb2969f7272c15b4f576d629de2181",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "title": "GoldenMorning 7 pin assignment",
+    "file": "08_Instructions_Service/sources/RevI_CAD/GoldenMorning_GMT02002_7P_pinout.webp",
+    "url": "https://goldenmorninglcd.com/wp-content/uploads/2023/08/Pin-Assignment2.0-inchTFTPins-7P.webp",
+    "sha256": "061c5cc8514dbee7ca777b90f2227c80ea644bc47472ed10b319357f6b956df1",
+    "retrieved": "2026-11-30"
+  },
+  {
+    "title": "Community CAD candidate, not downloaded: HTTP 403",
+    "url": "https://grabcad.com/library/gmt020-02-1",
+    "included": false
+  }
+]

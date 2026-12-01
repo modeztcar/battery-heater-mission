@@ -1,0 +1,41 @@
+{
+  "_hint": "Pull the file with ab pull_file to bring it into the container.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `kicad_status` until it reports done.",
+  "bridgeVersion": "1.1.9",
+  "cliElapsedMs": 1925,
+  "cliVersion": "10.0.7",
+  "data": {
+    "bytes": 215508,
+    "files": [
+      "JK_BMS_Power_RevE.pdf"
+    ],
+    "output_path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_TPS54560_Schematic_RevE_20261127/JK_BMS_Power_RevE.pdf"
+  },
+  "drillError": null,
+  "drillFiles": [],
+  "durationMs": 2049,
+  "elapsedMs": 1961,
+  "error": "",
+  "mechanism": "cli",
+  "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_TPS54560_Schematic_RevE_20261127/JK_BMS_Power_RevE.kicad_sch",
+  "progress": {
+    "confidence": "typical",
+    "elapsedSec": 1.9,
+    "estimatedSec": 1.9,
+    "etaSec": 0.0,
+    "measured": {
+      "phase": "kicad.export",
+      "seconds": 1.93,
+      "startKind": "warm"
+    },
+    "percent": 100,
+    "phase": "kicad.export",
+    "startKind": "warm",
+    "stepLabel": "done"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "kicad_status",
+  "success": true,
+  "timeoutSeconds": 180
+}

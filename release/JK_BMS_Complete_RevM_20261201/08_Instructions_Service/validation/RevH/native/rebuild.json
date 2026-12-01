@@ -1,0 +1,53 @@
+{
+  "_hint": "errorCount==0 → the model rebuilds clean. featureErrors names the broken features — this is the design-health first check, and worth running before any BOM or mass number is quoted. MEMORY CRITICAL: 24.5 GB of 26.6 GB committed (92 %), 2.1 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.9 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "doc": {
+    "config": "Default",
+    "dirty": true,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem32-1795953363120.SLDASM",
+    "title": "Assem32-1795953363120.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 10736,
+  "error": "",
+  "errorCount": 0,
+  "featureErrors": [],
+  "featuresWalked": 76,
+  "memoryPressure": {
+    "commitAvailableMb": 2173,
+    "commitUsedPercent": 92.0,
+    "largestHolders": "SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.9 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3240
+  },
+  "output": "{\"_hint\":\"errorCount==0 → the model rebuilds clean. featureErrors names the broken features — this is the design-health first check, and worth running before any BOM or mass number is quoted. MEMORY CRITICAL: 24.5 GB of 26.6 GB committed (92 %), 2.1 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.9 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"doc\":{\"config\":\"Default\",\"dirty\":true,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem32-1795953363120.SLDASM\",\"title\":\"Assem32-1795953363120.SLDASM\",\"type\":\"assembly\"},\"errorCount\":0,\"featureErrors\":[],\"featuresWalked\":76,\"memoryPressure\":{\"commitAvailableMb\":2173,\"commitUsedPercent\":92.0,\"largestHolders\":\"SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.9 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3240},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":5.1,\"estimatedSec\":45,\"etaSec\":0,\"percent\":100,\"phase\":\"rebuild\",\"startKind\":\"warm\",\"stepLabel\":\"Force-rebuilding and scanning features\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4221s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"rebuilt\":true,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":300,\"unreadableFeatures\":0,\"whatsWrongCount\":0}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 5.1,
+    "estimatedSec": 45,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "rebuild",
+    "startKind": "warm",
+    "stepLabel": "Force-rebuilding and scanning features"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4221s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "rebuilt": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 300,
+  "unreadableFeatures": 0,
+  "whatsWrongCount": 0
+}

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "H06_TFT-01",
+    "harness": "H06_TFT",
+    "net": "GND",
+    "from": "J4.1",
+    "to": "TFT 1 / GND",
+    "color": "black",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 20.9,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 60,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        27.0,
+        25.5,
+        18.3
+      ],
+      [
+        18.411225379796925,
+        20.076675133973147,
+        20.831454940612726
+      ],
+      [
+        9.730042999999998,
+        14.595,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 219.176
+  },
+  {
+    "id": "H06_TFT-02",
+    "harness": "H06_TFT",
+    "net": "+3V3",
+    "from": "J4.2",
+    "to": "TFT 2 / +3V3",
+    "color": "red",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 17.6,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 55,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        24.5,
+        25.5,
+        18.3
+      ],
+      [
+        17.171632620628863,
+        21.349561841754888,
+        20.828886037964974
+      ],
+      [
+        9.730042999999998,
+        17.135,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 154.653
+  },
+  {
+    "id": "H06_TFT-03",
+    "harness": "H06_TFT",
+    "net": "TFT_SCK",
+    "from": "J4.3",
+    "to": "TFT 3 / TFT_SCK",
+    "color": "yellow",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 14.3,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        22.0,
+        25.5,
+        18.3
+      ],
+      [
+        15.93711274617759,
+        22.621724366799693,
+        20.824420967712275
+      ],
+      [
+        9.730042999999998,
+        19.675,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 102.832
+  },
+  {
+    "id": "H06_TFT-04",
+    "harness": "H06_TFT",
+    "net": "TFT_MOSI",
+    "from": "J4.4",
+    "to": "TFT 4 / TFT_MOSI",
+    "color": "green",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 11.3,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        19.5,
+        25.5,
+        18.3
+      ],
+      [
+        14.711154833693053,
+        23.889823376774505,
+        20.816002913475852
+      ],
+      [
+        9.730042999999998,
+        22.215,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 63.712
+  },
+  {
+    "id": "H06_TFT-05",
+    "harness": "H06_TFT",
+    "net": "TFT_RST",
+    "from": "J4.5",
+    "to": "TFT 5 / TFT_RST",
+    "color": "blue",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 8.6,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 45,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        17.0,
+        25.5,
+        18.3
+      ],
+      [
+        13.496986092826997,
+        25.141023274161885,
+        20.799402022868936
+      ],
+      [
+        9.730042999999998,
+        24.755000000000003,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 37.294
+  },
+  {
+    "id": "H06_TFT-06",
+    "harness": "H06_TFT",
+    "net": "TFT_DC",
+    "from": "J4.6",
+    "to": "TFT 6 / TFT_DC",
+    "color": "white",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 6.9,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 45,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        14.5,
+        25.5,
+        18.3
+      ],
+      [
+        12.271322455183652,
+        26.33868181473027,
+        20.773538792971394
+      ],
+      [
+        9.730042999999998,
+        27.295,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 23.578
+  },
+  {
+    "id": "H06_TFT-07",
+    "harness": "H06_TFT",
+    "net": "TFT_CS",
+    "from": "J4.7",
+    "to": "TFT 7 / TFT_CS",
+    "color": "orange",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 6.7,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 45,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        12.0,
+        25.5,
+        18.3
+      ],
+      [
+        10.944223662262042,
+        27.516245428479063,
+        20.77011728310057
+      ],
+      [
+        9.730042999999998,
+        29.835,
+        22.875
+      ]
+    ],
+    "route_geometry": "single circular arc, sag 0.25 mm",
+    "bend_radius_mm": 22.563
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "M08",
+    "url": "https://3dforma.com.ua/",
+    "http": 0,
+    "checked": "30.11.2026",
+    "image_source_url": "",
+    "image_kind": "Схема за CAD / даними продавця",
+    "fetch_note": null
+  },
+  {
+    "id": "P41",
+    "url": "https://printec.ua/p2693402100-izolyatsionnaya-plastikovaya-shajba.html",
+    "http": 200,
+    "checked": "30.11.2026",
+    "image_source_url": "https://images.prom.ua/6769155736_w640_h640_izolyatsionnaya-plastikovaya-shajba.jpg",
+    "image_kind": "Зображення продавця",
+    "fetch_note": null
+  },
+  {
+    "id": "P42",
+    "url": "https://electronica.in.ua/ua/p1645010720-styazhki-dlya-kabelya.html",
+    "http": 200,
+    "checked": "30.11.2026",
+    "image_source_url": "https://images.prom.ua/3949587055_w640_h640_styazhki-dlya-kabelya.jpg",
+    "image_kind": "Зображення продавця",
+    "fetch_note": null
+  },
+  {
+    "id": "P43",
+    "url": "https://mibox.com.ua/ru/vynt-sjh-m2x5-din-912-s-tsylyndrycheskoi-holovkoi-s-vnutrennym-shestyhrannykom-chernyi-ru",
+    "http": 200,
+    "checked": "30.11.2026",
+    "image_source_url": "https://mibox.com.ua/image/catalog/Aksessuary%20k%20korpusam%20i%20radioelektronike/Metizu/screews_black/DIN%20912/DIN912.png",
+    "image_kind": "Зображення продавця",
+    "fetch_note": null
+  }
+]

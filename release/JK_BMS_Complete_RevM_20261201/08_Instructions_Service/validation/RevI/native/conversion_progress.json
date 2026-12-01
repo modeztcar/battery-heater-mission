@@ -1,0 +1,227 @@
+{
+  "P01_01_Upper_case_RevI": {
+    "verified": true,
+    "volume_mm3": 55717.043,
+    "expected_volume_mm3": 55716.94878613488,
+    "relative_error": 1.69093726716694e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P01_01_Upper_case_RevI_RevI.SLDPRT",
+    "sha256": "66520fa107f7fb0ce488d38e95d417835c5d08c96cbf8bb1f76d5e37aad7fa42"
+  },
+  "P02_02_Lower_cover_RevI": {
+    "verified": true,
+    "volume_mm3": 34974.133,
+    "expected_volume_mm3": 34974.13279695419,
+    "relative_error": 5.80559963693972e-09,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P02_02_Lower_cover_RevI_RevI.SLDPRT",
+    "sha256": "8c213af8a78c3cae54b44f254995a843384254593be262249612e5073b2b2a75"
+  },
+  "P06_06_TFT_active_area_RevI": {
+    "verified": true,
+    "volume_mm3": 124.848,
+    "expected_volume_mm3": 124.84800000000175,
+    "relative_error": 1.4000505654634612e-14,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+    "sha256": "1484a5bc9e28220d6d2444f00dae5ad197fc0b0f8d0ed99332e49583e95427b7"
+  },
+  "P10_11_PG7_1_D12_reference_RevI": {
+    "verified": true,
+    "volume_mm3": 3057.622,
+    "expected_volume_mm3": 3057.579552022187,
+    "relative_error": 1.3882869469398587e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P10_11_PG7_1_D12_reference_RevI_RevI.SLDPRT",
+    "sha256": "5c54ab4ad6bb40b38fb07d846b0c682e2185a4b9f1fc5d6b38d937aba149097d"
+  },
+  "P11_11_PG7_2_D12_reference_RevI": {
+    "verified": true,
+    "volume_mm3": 3057.622,
+    "expected_volume_mm3": 3057.579552022186,
+    "relative_error": 1.3882869469696047e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P11_11_PG7_2_D12_reference_RevI_RevI.SLDPRT",
+    "sha256": "44e3430465410e33cb94d9c8b9dcbc88119736eb492b31d81d608e5255c5616a"
+  },
+  "P12_11_PG7_3_D12_reference_RevI": {
+    "verified": true,
+    "volume_mm3": 3057.622,
+    "expected_volume_mm3": 3057.579552022185,
+    "relative_error": 1.3882869469993508e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P12_11_PG7_3_D12_reference_RevI_RevI.SLDPRT",
+    "sha256": "191b89d6781c623d0b95afd72c115baf5430eee294856cd99ff0efeb4f0757b6"
+  },
+  "P18_14_XT60E_M_Inside_RevI": {
+    "verified": true,
+    "volume_mm3": 826.047,
+    "expected_volume_mm3": 826.0471577325377,
+    "relative_error": 1.90948587131389e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+    "sha256": "2de917aac76ee3325a8942d3599ab17cd6be7b1c2779e30bc8dee0cab3dfe5b6"
+  },
+  "P19_14_XT60E_M_male_contacts_RevI": {
+    "verified": true,
+    "volume_mm3": 237.707,
+    "expected_volume_mm3": 237.7800650916983,
+    "relative_error": 0.0003072801400324868,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+    "sha256": "80ef5318f941fac7f101f71f34c2b2cd989f57f14935599fa381d2940f6126ac"
+  },
+  "P20_15_XT60_M2p5x6_24.75_RevI": {
+    "verified": true,
+    "volume_mm3": 64.017,
+    "expected_volume_mm3": 64.01706072669344,
+    "relative_error": 9.486017127104794e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+    "sha256": "975406a18a00a4b2a6f6c2b30594d2830a9e472255267f8343074f2fb3260cd8"
+  },
+  "P21_15_XT60_M2p5x6_4.25_RevI": {
+    "verified": true,
+    "volume_mm3": 64.017,
+    "expected_volume_mm3": 64.01706072669347,
+    "relative_error": 9.486017131544498e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+    "sha256": "6f41607a3480f10befd4884c4473a5c02616e9d14a48e3ab452856bc7d1ad395"
+  },
+  "P48_29_TPS54560_tray_Lplus0p5_RevI": {
+    "verified": true,
+    "volume_mm3": 1506.063,
+    "expected_volume_mm3": 1506.062999999999,
+    "relative_error": 7.548611028995209e-16,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P48_29_TPS54560_tray_Lplus0p5_RevI_RevI.SLDPRT",
+    "sha256": "aa081a7d22be68ce61239c922edbef78493e41765878782b50096554f8495a2c"
+  },
+  "LIB_PG7_cable_gland": {
+    "verified": true,
+    "volume_mm3": 3057.622,
+    "expected_volume_mm3": 3057.5795520221864,
+    "relative_error": 1.3882869469547318e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevI.SLDPRT",
+    "sha256": "aee264722b755d5756b9a4f9467c8893fc5b131eb10ccb5fe56db67d4cdd8721"
+  },
+  "LIB_Screw_M2p5_XT60": {
+    "verified": true,
+    "volume_mm3": 64.017,
+    "expected_volume_mm3": 64.01706072669347,
+    "relative_error": 9.486017131544498e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/LIB_Screw_M2p5_XT60_RevI.SLDPRT",
+    "sha256": "13ab6e16a60fd1ed0fa241cc18896cb407c1e06b5b95fcea4159693def1f2319"
+  },
+  "WIRE_EXT02_THERMAL": {
+    "verified": true,
+    "volume_mm3": 331.525,
+    "expected_volume_mm3": 331.52543750871257,
+    "relative_error": 1.3196836896780455e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT02_THERMAL_RevI.SLDPRT",
+    "sha256": "b2f67f95358e4f0ee2247aae72344eb3646ca3e4f59f92f0f8eba534d56667a5"
+  },
+  "WIRE_EXT03_HEATER_RETURN": {
+    "verified": true,
+    "volume_mm3": 287.905,
+    "expected_volume_mm3": 287.9054884300987,
+    "relative_error": 1.6964945733368003e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+    "sha256": "4f00cb6ed2d341017cd77f4ada3e7239ef4c0e69ee6cbcc037d75bec65489881"
+  },
+  "WIRE_H05_HEATER_OUT": {
+    "verified": true,
+    "volume_mm3": 101.089,
+    "expected_volume_mm3": 101.08930503415924,
+    "relative_error": 3.0174721167269508e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H05_HEATER_OUT_RevI.SLDPRT",
+    "sha256": "2e3dcc1d29b86d6f225a06f84d23b1a39ef0415c2aa47a5e7b2ac4dfefbe4470"
+  },
+  "P49_30_Protective_glass_52x36x2_RevI": {
+    "verified": true,
+    "volume_mm3": 3744.0,
+    "expected_volume_mm3": 3744.0,
+    "relative_error": 0.0,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+    "sha256": "6a1521d23bd47f3eb398a582ff7a5a448838690fbd86e0e782482d7d73082054"
+  },
+  "P50_31_TFT_M2x5_1_RevI": {
+    "verified": true,
+    "volume_mm3": 33.465,
+    "expected_volume_mm3": 33.464556250923636,
+    "relative_error": 1.326027074856391e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+    "sha256": "dcccea960adcfa6e87a06ca69ceff30e1ffe650515e93f0e80117dfe1b2c43a7"
+  },
+  "P51_31_TFT_M2x5_2_RevI": {
+    "verified": true,
+    "volume_mm3": 33.465,
+    "expected_volume_mm3": 33.464556250923636,
+    "relative_error": 1.326027074856391e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+    "sha256": "3e9b11d1db6db6edf6aac4350f26464fce1491f5532b4977caf9ed5a9ca65dfb"
+  },
+  "P52_31_TFT_M2x5_3_RevI": {
+    "verified": true,
+    "volume_mm3": 33.465,
+    "expected_volume_mm3": 33.46455625092367,
+    "relative_error": 1.3260270747502262e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+    "sha256": "58495d984b430165c963c9b724725073995fdd613893843dab8dc1484d1c9a0f"
+  },
+  "P53_31_TFT_M2x5_4_RevI": {
+    "verified": true,
+    "volume_mm3": 33.465,
+    "expected_volume_mm3": 33.46455625092365,
+    "relative_error": 1.326027074813925e-05,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+    "sha256": "91e2d289c688630fbc9f883a1162df3ac565291d75fa32f3e4a7fb7b927670cd"
+  },
+  "LIB_Glass_spacer_52x36x1_RevI": {
+    "verified": true,
+    "volume_mm3": 172.0,
+    "expected_volume_mm3": 171.99999999999977,
+    "relative_error": 1.3219399735071649e-15,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/LIB_Glass_spacer_52x36x1_RevI_RevI.SLDPRT",
+    "sha256": "90f1d5fb0033c6b4998e965f79fad73aeefcf36f86034ba2f238f9af72b3f516"
+  },
+  "P05_05_TFT_GMT02002_58x28_RevI": {
+    "verified": true,
+    "volume_mm3": 6919.482,
+    "expected_volume_mm3": 6919.479648354546,
+    "relative_error": 3.398587138682969e-07,
+    "body_count": 9,
+    "native": "05_SOLIDWORKS/Parts/P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+    "sha256": "00b33ccdc5eadae3226a366669047cf5a2da3c983453bd0dfe6cddcd27132f36"
+  },
+  "LIB_TFT_GMT020_02_7P": {
+    "verified": true,
+    "volume_mm3": 6919.482,
+    "expected_volume_mm3": 6919.479648354546,
+    "relative_error": 3.398587138682969e-07,
+    "body_count": 9,
+    "native": "05_SOLIDWORKS/Parts/LIB_TFT_GMT020_02_7P_RevI_PinRow2p8.SLDPRT",
+    "sha256": "55d28a6fae6058c9e411dd8a596f0f5afbfdabe325f35b13bb59afae70d46ded"
+  },
+  "WIRE_H06_TFT": {
+    "verified": true,
+    "volume_mm3": 74.815,
+    "expected_volume_mm3": 74.81573753286398,
+    "relative_error": 9.857990956189164e-06,
+    "body_count": 7,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+    "sha256": "c1a057667896b2c846e637e4e579c84931b5674ac5b4b7407670b7bb79fa33a9"
+  }
+}

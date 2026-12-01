@@ -1,0 +1,23 @@
+from bridge_io import *
+import sys,hashlib
+WORK='C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/RevJ_Native_Work_20261201';WM=Path('/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/RevJ_Native_Work_20261201');Q=json.loads((R/'08_Instructions_Service/validation/solidworks_conversion_queue.json').read_text());stage=sys.argv[1]
+def b64(s):return base64.b64encode(s.encode()).decode()
+def run_owned_script(name,plan,label,timeout=300):
+ local=R/'scripts/revj'/name;remote=WORK+'/scripts/revj/'+name;pp=WORK+'/plans/'+label+'.json'
+ script="$ErrorActionPreference='Stop'\n[IO.Directory]::CreateDirectory('"+WORK+"/plans')|Out-Null\n[IO.File]::WriteAllText('"+pp+"',[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('"+b64(json.dumps(plan,ensure_ascii=False))+"')),[Text.UTF8Encoding]::new($false))\n[IO.File]::WriteAllText('"+remote+"',[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String('"+b64(local.read_text())+"')),[Text.UTF8Encoding]::new($false))\n& '"+remote+"' -PlanPath '"+pp+"'\nif(-not $?) {throw 'Native SDK script failed'}"
+ return ps(script,label,timeout)
+if stage=='prepare':
+ script="$ErrorActionPreference='Stop'\n$root='"+WORK+"'\nif(-not(Test-Path -LiteralPath ($root+'/native_files_sha256.json'))){Expand-Archive -LiteralPath ($root+'/RevJ_Native_Bundle_20261201.zip') -DestinationPath $root}\n$manifest=Get-Content -LiteralPath ($root+'/native_files_sha256.json') -Raw|ConvertFrom-Json\n$count=0\nforeach($p in $manifest.PSObject.Properties){$actual=(Get-FileHash -LiteralPath ($root+'/'+$p.Name) -Algorithm SHA256).Hash;if($actual -ne $p.Value){throw ('Staging hash mismatch: '+$p.Name)};$count++}\nWrite-Output ('NATIVE_STAGING_SHA256_VERIFIED '+$count)"
+ print(ps(script,'dec01_staging_verified',180).get('stdout'),flush=True)
+elif stage in ['assemble','continue']:
+ memory('dec01_work_before_assembly');docs=call('swx_docs',{},'dec01_work_docs');assert docs['count']==(0 if stage=='assemble' else 1),docs
+ d=call('swx_new_document',dict(type='assembly',ignoreMemoryPressure=True,reason=reason),'dec01_work_new_assembly') if stage=='assemble' else json.loads((V/'dec01_work_new_assembly.json').read_text());target=d['documentIdentity']['path'];plan=dict(targetDocument=target,projectRoot=WORK,resultPath=WORK+'/plans/bulk_insert_result.json',components=[dict(filePath=WORK+'/'+q['native'],sha256=hashlib.sha256((R/q['native']).read_bytes()).hexdigest(),translation_mm=q.get('assembly_translation_mm',[0,0,0])) for q in Q if q['assembly']]);(V/'bulk_plan.json').write_text(json.dumps(plan,indent=2));run_owned_script('insert_components_bulk.ps1',plan,'dec01_work_bulk',300)
+ bulk=json.loads((WM/'plans/bulk_insert_result.json').read_text(encoding='utf-8-sig'));(V/'bulk_insert_result.json').write_text(json.dumps(bulk,indent=2));assert bulk['Count']==bulk['FixedCount']==75 and bulk['TransformMaxError']<1e-9
+ call('swx_rebuild_check',dict(path=target),'rebuild');call('swx_save',dict(path=target),'checkpoint_save')
+ output='C:/Users/Admin/AppData/Local/adom-solidworks-bridge/exports/RevJ_UpperMount_20261201/JK_BMS_RevJ_Wired.SLDASM';saved=call('swx_save_as',dict(path=target,outputPath=output,copy=False,ignoreMemoryPressure=True,reason=reason),'assembly_save_as');identity=saved['doc'];(V/'assembly_identity.json').write_text(json.dumps(identity,indent=2));call('swx_save',dict(path=identity['path']),'assembly_saved')
+ for verb,label in [('swx_bom','bom'),('swx_mass_properties','mass'),('swx_design_info','design_info')]:call(verb,dict(path=identity['path']),label)
+ print('FULL_NATIVE_ASSEMBLY_READY',75,flush=True)
+elif stage=='readback':
+ identity=json.loads((V/'assembly_identity.json').read_text());p=R/'scripts/revj/exact_bounds.ps1';p.write_text(p.read_text().replace('RevJ_UpperMount_Final_20261130','RevJ_UpperMount_20261201'));plan=dict(targetDocument=identity['path'],files=[Path(q['native']).name for q in Q if q['assembly']],resultPath=WORK+'/plans/exact_geometry_rows.json');run_owned_script('exact_bounds.ps1',plan,'dec01_exact',300);shutil.copy2(WM/'plans/exact_geometry_rows.json',V/'exact_geometry_rows.json');print('EXACT_NATIVE_ROWS_SAVED',flush=True)
+elif stage=='pack':
+ identity=json.loads((V/'pack_assembly_identity.json').read_text());folder=WORK+'/05_SOLIDWORKS/Assembly/PackAndGo';plan=dict(targetDocument=identity['path'],projectRoot=WORK,outputFolder=folder,resultPath=WORK+'/plans/typed_pack_result.json');run_owned_script('pack_native.ps1',plan,'dec01_pack',300);shutil.copytree(WM/'05_SOLIDWORKS/Assembly/PackAndGo',R/'05_SOLIDWORKS/Assembly/PackAndGo',dirs_exist_ok=True);shutil.copy2(WM/'plans/typed_pack_result.json',V/'typed_pack_result.json');print('API_PACK_READY',flush=True)

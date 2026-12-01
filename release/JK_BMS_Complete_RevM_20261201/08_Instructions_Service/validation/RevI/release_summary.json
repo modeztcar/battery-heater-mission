@@ -1,0 +1,25 @@
+{
+  "revision": "RevI",
+  "date": "2026-11-30",
+  "nativeComponents": 65,
+  "nativePartSources": 96,
+  "nativeUpdated": 25,
+  "placedParts": 53,
+  "viewerElements": 102,
+  "pcbComponents": 15,
+  "wires": 34,
+  "internalWires": 28,
+  "internalCutTotalsMm": {
+    "20": 540,
+    "24": 320,
+    "26": 1115
+  },
+  "printFiles": 5,
+  "optionalPrint": "Glass_spacer_52x36x1_RevI.stl",
+  "shoppingRows": 55,
+  "scheme": "RevE unchanged",
+  "pcb": "RevD unchanged",
+  "firmware": "v4.3.0 unchanged",
+  "nativePinRowFromEdgeMm": 2.8,
+  "physicalFit": "not_tested"
+}

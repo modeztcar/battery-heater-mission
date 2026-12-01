@@ -1,0 +1,1275 @@
+{
+  "_hint": "Quantities aggregate resolved component instances per (file, configuration); suppressed components are excluded. format:'csv' adds `csv` (the text) and `csvPath` (a file on the DESKTOP disk), with one column per custom property found anywhere in the tree. topLevelOnly:true gives the top-level-only view; the default is the full flattened tree. MEMORY CRITICAL: 19.8 GB of 23.6 GB committed (83.9 %), 3.8 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 20767,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 3886,
+    "commitUsedPercent": 83.9,
+    "largestHolders": "SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2569
+  },
+  "output": "{\"_hint\":\"Quantities aggregate resolved component instances per (file, configuration); suppressed components are excluded. format:'csv' adds `csv` (the text) and `csvPath` (a file on the DESKTOP disk), with one column per custom property found anywhere in the tree. topLevelOnly:true gives the top-level-only view; the default is the full flattened tree. MEMORY CRITICAL: 19.8 GB of 23.6 GB committed (83.9 %), 3.8 GB available. SOLIDWORKS holds 2.5 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"type\":\"assembly\"},\"memoryPressure\":{\"commitAvailableMb\":3886,\"commitUsedPercent\":83.9,\"largestHolders\":\"SLDWORKS.exe 2.5 GB, msedgewebview2.exe 2.2 GB (42 processes), chrome.exe 1.3 GB (29 processes), Spotify.exe 0.9 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2569},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":6.0,\"estimatedSec\":60,\"etaSec\":0,\"percent\":100,\"phase\":\"bom\",\"startKind\":\"warm\",\"stepLabel\":\"Walking assembly components\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3757s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"rowCount\":75,\"rows\":[{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_18_Upper_mount_M3x12_1_RevJ_RevJ.SLDPRT\",\"name\":\"J_18_Upper_mount_M3x12_1_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_18_Upper_mount_M3x12_2_RevJ_RevJ.SLDPRT\",\"name\":\"J_18_Upper_mount_M3x12_2_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_18_Upper_mount_M3x12_3_RevJ_RevJ.SLDPRT\",\"name\":\"J_18_Upper_mount_M3x12_3_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_18_Upper_mount_M3x12_4_RevJ_RevJ.SLDPRT\",\"name\":\"J_18_Upper_mount_M3x12_4_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 12\",\"value\":\"Open CASCADE STEP translator 7.9 12\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 12\",\"value\":\"Open CASCADE STEP translator 7.9 12\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 5\",\"value\":\"Open CASCADE STEP translator 7.9 5\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 5\",\"value\":\"Open CASCADE STEP translator 7.9 5\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 7\",\"value\":\"Open CASCADE STEP translator 7.9 7\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 7\",\"value\":\"Open CASCADE STEP translator 7.9 7\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_37_Lower_cover_M2p5x6_1_RevJ_RevJ.SLDPRT\",\"name\":\"J_37_Lower_cover_M2p5x6_1_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 5\",\"value\":\"Open CASCADE STEP translator 7.9 5\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 5\",\"value\":\"Open CASCADE STEP translator 7.9 5\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_37_Lower_cover_M2p5x6_2_RevJ_RevJ.SLDPRT\",\"name\":\"J_37_Lower_cover_M2p5x6_2_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.SLDPRT\",\"name\":\"J_37_Lower_cover_M2p5x6_3_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 7\",\"value\":\"Open CASCADE STEP translator 7.9 7\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 7\",\"value\":\"Open CASCADE STEP translator 7.9 7\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\J_37_Lower_cover_M2p5x6_4_RevJ_RevJ.SLDPRT\",\"name\":\"J_37_Lower_cover_M2p5x6_4_RevJ_RevJ\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT\",\"name\":\"P01_01_Upper_case_RevJ_RevJ_FinalFit\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT\",\"name\":\"P02_02_Lower_cover_RevJ_RevJ_Clear\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 1\",\"value\":\"Open CASCADE STEP translator 7.9 1\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT\",\"name\":\"P03_03_Carrier_RevD_JST_XA_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT\",\"name\":\"P04_04_WeAct_envelope_USB_two_ports_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT\",\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P06_06_TFT_active_area_RevI_RevI.SLDPRT\",\"name\":\"P06_06_TFT_active_area_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P07_07_Tact_3bit_35x14_RevI.SLDPRT\",\"name\":\"P07_07_Tact_3bit_35x14_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P08_09_Button_cradle_RevD_RevI.SLDPRT\",\"name\":\"P08_09_Button_cradle_RevD_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 28\",\"value\":\"Open CASCADE STEP translator 7.9 28\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 28\",\"value\":\"Open CASCADE STEP translator 7.9 28\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P09_10_Relay_FC65_cooler_RevI.SLDPRT\",\"name\":\"P09_10_Relay_FC65_cooler_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT\",\"name\":\"P10_11_PG7_1_Standard12p5_RevJ\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT\",\"name\":\"P11_11_PG7_2_Standard12p5_RevJ\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT\",\"name\":\"P12_11_PG7_3_Standard12p5_RevJ\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P13_12_Cable_1_D5_RevI.SLDPRT\",\"name\":\"P13_12_Cable_1_D5_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P14_12_Cable_2_D5_RevI.SLDPRT\",\"name\":\"P14_12_Cable_2_D5_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P15_12_Cable_3_D5_RevI.SLDPRT\",\"name\":\"P15_12_Cable_3_D5_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT\",\"name\":\"P16_13_KLS5-254-2_Holder_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT\",\"name\":\"P17_13a_Hollyland_Fuse_5x20_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT\",\"name\":\"P18_14_XT60E_M_Inside_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 21\",\"value\":\"Open CASCADE STEP translator 7.9 21\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 21\",\"value\":\"Open CASCADE STEP translator 7.9 21\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT\",\"name\":\"P19_14_XT60E_M_male_contacts_RevI_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT\",\"name\":\"P20_15_XT60_M2p5x6_24.75_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 24\",\"value\":\"Open CASCADE STEP translator 7.9 24\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 24\",\"value\":\"Open CASCADE STEP translator 7.9 24\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT\",\"name\":\"P21_15_XT60_M2p5x6_4.25_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 23\",\"value\":\"Open CASCADE STEP translator 7.9 23\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 23\",\"value\":\"Open CASCADE STEP translator 7.9 23\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT\",\"name\":\"P22_16_XT90_pair_Detailed_RevH_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P35_20_Button_screw_M2_1_RevI.SLDPRT\",\"name\":\"P35_20_Button_screw_M2_1_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P36_20_Button_screw_M2_2_RevI.SLDPRT\",\"name\":\"P36_20_Button_screw_M2_2_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 20\",\"value\":\"Open CASCADE STEP translator 7.9 20\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 20\",\"value\":\"Open CASCADE STEP translator 7.9 20\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT\",\"name\":\"P37_21_J4_Mating_XAP_8_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 40\",\"value\":\"Open CASCADE STEP translator 7.9 40\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 40\",\"value\":\"Open CASCADE STEP translator 7.9 40\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P38_21_J5_Mating_XAP_3_RevI.SLDPRT\",\"name\":\"P38_21_J5_Mating_XAP_3_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 46\",\"value\":\"Open CASCADE STEP translator 7.9 46\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 46\",\"value\":\"Open CASCADE STEP translator 7.9 46\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P39_21_J6_Mating_XAP_3_RevI.SLDPRT\",\"name\":\"P39_21_J6_Mating_XAP_3_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 39\",\"value\":\"Open CASCADE STEP translator 7.9 39\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 39\",\"value\":\"Open CASCADE STEP translator 7.9 39\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P40_21_J7_Mating_XAP_4_RevI.SLDPRT\",\"name\":\"P40_21_J7_Mating_XAP_4_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 33\",\"value\":\"Open CASCADE STEP translator 7.9 33\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 33\",\"value\":\"Open CASCADE STEP translator 7.9 33\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P41_22_TPS54560_58V_to_5V_RevI.SLDPRT\",\"name\":\"P41_22_TPS54560_58V_to_5V_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT\",\"name\":\"P42_23_TS1_DS18B20_probe_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 36\",\"value\":\"Open CASCADE STEP translator 7.9 36\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 36\",\"value\":\"Open CASCADE STEP translator 7.9 36\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT\",\"name\":\"P43_24_SK1_KSD9700_NC_external_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT\",\"name\":\"P44_25_RT1_MF72_5D13_5ohm_5A_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 27\",\"value\":\"Open CASCADE STEP translator 7.9 27\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 27\",\"value\":\"Open CASCADE STEP translator 7.9 27\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT\",\"name\":\"P45_26_SP58_heatshrink_reference_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT\",\"name\":\"P46_27_SPGND_heatshrink_reference_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 43\",\"value\":\"Open CASCADE STEP translator 7.9 43\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 43\",\"value\":\"Open CASCADE STEP translator 7.9 43\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT\",\"name\":\"P47_28_CS1_100nF_near_probe_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT\",\"name\":\"P49_30_Protective_glass_52x36x2_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT\",\"name\":\"P50_31_TFT_M2x5_1_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 14\",\"value\":\"Open CASCADE STEP translator 7.9 14\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 14\",\"value\":\"Open CASCADE STEP translator 7.9 14\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT\",\"name\":\"P51_31_TFT_M2x5_2_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 15\",\"value\":\"Open CASCADE STEP translator 7.9 15\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 15\",\"value\":\"Open CASCADE STEP translator 7.9 15\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT\",\"name\":\"P52_31_TFT_M2x5_3_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 16\",\"value\":\"Open CASCADE STEP translator 7.9 16\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 16\",\"value\":\"Open CASCADE STEP translator 7.9 16\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT\",\"name\":\"P53_31_TFT_M2x5_4_RevI_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_EXT01_PROBE_RevI.SLDPRT\",\"name\":\"WIRE_EXT01_PROBE_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_EXT02_THERMAL_RevI.SLDPRT\",\"name\":\"WIRE_EXT02_THERMAL_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT\",\"name\":\"WIRE_EXT03_HEATER_RETURN_RevI\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H01_POWER_IN_RevI.SLDPRT\",\"name\":\"WIRE_H01_POWER_IN_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT\",\"name\":\"WIRE_H02_58V_BRANCH_RevJ_Clear\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT\",\"name\":\"WIRE_H03_DCDC_INPUT_RevJ_Clear\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT\",\"name\":\"WIRE_H04_5V_CARRIER_RevJ_FinalFit\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H05_HEATER_OUT_RevJ.SLDPRT\",\"name\":\"WIRE_H05_HEATER_OUT_RevJ\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT\",\"name\":\"WIRE_H06_TFT_RevI_PinRow2p8\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H07_SENSOR_RevI.SLDPRT\",\"name\":\"WIRE_H07_SENSOR_RevI\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT\",\"name\":\"WIRE_H08_KEYS_RevJ_FinalFit\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_RevJ_Portability_20261201\\\\Перенесена збірка\\\\WIRE_H09_RELAY_CTRL_RevJ.SLDPRT\",\"name\":\"WIRE_H09_RELAY_CTRL_RevJ\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0}],\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":300,\"topLevelOnly\":false}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 6.0,
+    "estimatedSec": 60,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "bom",
+    "startKind": "warm",
+    "stepLabel": "Walking assembly components"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3757s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "rowCount": 75,
+  "rows": [
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_18_Upper_mount_M3x12_1_RevJ_RevJ.SLDPRT",
+      "name": "J_18_Upper_mount_M3x12_1_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_18_Upper_mount_M3x12_2_RevJ_RevJ.SLDPRT",
+      "name": "J_18_Upper_mount_M3x12_2_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_18_Upper_mount_M3x12_3_RevJ_RevJ.SLDPRT",
+      "name": "J_18_Upper_mount_M3x12_3_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_18_Upper_mount_M3x12_4_RevJ_RevJ.SLDPRT",
+      "name": "J_18_Upper_mount_M3x12_4_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_33_Upper_retainer_M2x5_1_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_33_Upper_retainer_M2x5_2_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_34_DCDC_washer_M2_1_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_34_DCDC_washer_M2_2_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_35_Relay_edge_washer_M2_1_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_35_Relay_edge_washer_M2_2_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_35_Relay_edge_washer_M2_3_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_35_Relay_edge_washer_M2_4_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 12",
+          "value": "Open CASCADE STEP translator 7.9 12"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 12",
+          "value": "Open CASCADE STEP translator 7.9 12"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_36_Relay_edge_screw_M2x5_1_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 5",
+          "value": "Open CASCADE STEP translator 7.9 5"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 5",
+          "value": "Open CASCADE STEP translator 7.9 5"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_36_Relay_edge_screw_M2x5_2_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_36_Relay_edge_screw_M2x5_3_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 7",
+          "value": "Open CASCADE STEP translator 7.9 7"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 7",
+          "value": "Open CASCADE STEP translator 7.9 7"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "J_36_Relay_edge_screw_M2x5_4_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_37_Lower_cover_M2p5x6_1_RevJ_RevJ.SLDPRT",
+      "name": "J_37_Lower_cover_M2p5x6_1_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 5",
+          "value": "Open CASCADE STEP translator 7.9 5"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 5",
+          "value": "Open CASCADE STEP translator 7.9 5"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_37_Lower_cover_M2p5x6_2_RevJ_RevJ.SLDPRT",
+      "name": "J_37_Lower_cover_M2p5x6_2_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_37_Lower_cover_M2p5x6_3_RevJ_RevJ.SLDPRT",
+      "name": "J_37_Lower_cover_M2p5x6_3_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 7",
+          "value": "Open CASCADE STEP translator 7.9 7"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 7",
+          "value": "Open CASCADE STEP translator 7.9 7"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\J_37_Lower_cover_M2p5x6_4_RevJ_RevJ.SLDPRT",
+      "name": "J_37_Lower_cover_M2p5x6_4_RevJ_RevJ",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+      "name": "P01_01_Upper_case_RevJ_RevJ_FinalFit",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+      "name": "P02_02_Lower_cover_RevJ_RevJ_Clear",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 1",
+          "value": "Open CASCADE STEP translator 7.9 1"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+      "name": "P03_03_Carrier_RevD_JST_XA_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+      "name": "P04_04_WeAct_envelope_USB_two_ports_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+      "name": "P06_06_TFT_active_area_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+      "name": "P07_07_Tact_3bit_35x14_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P08_09_Button_cradle_RevD_RevI.SLDPRT",
+      "name": "P08_09_Button_cradle_RevD_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 28",
+          "value": "Open CASCADE STEP translator 7.9 28"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 28",
+          "value": "Open CASCADE STEP translator 7.9 28"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+      "name": "P09_10_Relay_FC65_cooler_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+      "name": "P10_11_PG7_1_Standard12p5_RevJ",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+      "name": "P11_11_PG7_2_Standard12p5_RevJ",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+      "name": "P12_11_PG7_3_Standard12p5_RevJ",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P13_12_Cable_1_D5_RevI.SLDPRT",
+      "name": "P13_12_Cable_1_D5_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P14_12_Cable_2_D5_RevI.SLDPRT",
+      "name": "P14_12_Cable_2_D5_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P15_12_Cable_3_D5_RevI.SLDPRT",
+      "name": "P15_12_Cable_3_D5_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+      "name": "P16_13_KLS5-254-2_Holder_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+      "name": "P17_13a_Hollyland_Fuse_5x20_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+      "name": "P18_14_XT60E_M_Inside_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 21",
+          "value": "Open CASCADE STEP translator 7.9 21"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 21",
+          "value": "Open CASCADE STEP translator 7.9 21"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+      "name": "P19_14_XT60E_M_male_contacts_RevI_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+      "name": "P20_15_XT60_M2p5x6_24.75_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 24",
+          "value": "Open CASCADE STEP translator 7.9 24"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 24",
+          "value": "Open CASCADE STEP translator 7.9 24"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+      "name": "P21_15_XT60_M2p5x6_4.25_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 23",
+          "value": "Open CASCADE STEP translator 7.9 23"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 23",
+          "value": "Open CASCADE STEP translator 7.9 23"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+      "name": "P22_16_XT90_pair_Detailed_RevH_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P35_20_Button_screw_M2_1_RevI.SLDPRT",
+      "name": "P35_20_Button_screw_M2_1_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P36_20_Button_screw_M2_2_RevI.SLDPRT",
+      "name": "P36_20_Button_screw_M2_2_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 20",
+          "value": "Open CASCADE STEP translator 7.9 20"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 20",
+          "value": "Open CASCADE STEP translator 7.9 20"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+      "name": "P37_21_J4_Mating_XAP_8_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 40",
+          "value": "Open CASCADE STEP translator 7.9 40"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 40",
+          "value": "Open CASCADE STEP translator 7.9 40"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P38_21_J5_Mating_XAP_3_RevI.SLDPRT",
+      "name": "P38_21_J5_Mating_XAP_3_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 46",
+          "value": "Open CASCADE STEP translator 7.9 46"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 46",
+          "value": "Open CASCADE STEP translator 7.9 46"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P39_21_J6_Mating_XAP_3_RevI.SLDPRT",
+      "name": "P39_21_J6_Mating_XAP_3_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 39",
+          "value": "Open CASCADE STEP translator 7.9 39"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 39",
+          "value": "Open CASCADE STEP translator 7.9 39"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P40_21_J7_Mating_XAP_4_RevI.SLDPRT",
+      "name": "P40_21_J7_Mating_XAP_4_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 33",
+          "value": "Open CASCADE STEP translator 7.9 33"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 33",
+          "value": "Open CASCADE STEP translator 7.9 33"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P41_22_TPS54560_58V_to_5V_RevI.SLDPRT",
+      "name": "P41_22_TPS54560_58V_to_5V_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+      "name": "P42_23_TS1_DS18B20_probe_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 36",
+          "value": "Open CASCADE STEP translator 7.9 36"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 36",
+          "value": "Open CASCADE STEP translator 7.9 36"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+      "name": "P43_24_SK1_KSD9700_NC_external_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+      "name": "P44_25_RT1_MF72_5D13_5ohm_5A_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 27",
+          "value": "Open CASCADE STEP translator 7.9 27"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 27",
+          "value": "Open CASCADE STEP translator 7.9 27"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+      "name": "P45_26_SP58_heatshrink_reference_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+      "name": "P46_27_SPGND_heatshrink_reference_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 43",
+          "value": "Open CASCADE STEP translator 7.9 43"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 43",
+          "value": "Open CASCADE STEP translator 7.9 43"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+      "name": "P47_28_CS1_100nF_near_probe_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+      "name": "P49_30_Protective_glass_52x36x2_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+      "name": "P50_31_TFT_M2x5_1_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 14",
+          "value": "Open CASCADE STEP translator 7.9 14"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 14",
+          "value": "Open CASCADE STEP translator 7.9 14"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+      "name": "P51_31_TFT_M2x5_2_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 15",
+          "value": "Open CASCADE STEP translator 7.9 15"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 15",
+          "value": "Open CASCADE STEP translator 7.9 15"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+      "name": "P52_31_TFT_M2x5_3_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 16",
+          "value": "Open CASCADE STEP translator 7.9 16"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 16",
+          "value": "Open CASCADE STEP translator 7.9 16"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+      "name": "P53_31_TFT_M2x5_4_RevI_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_EXT01_PROBE_RevI.SLDPRT",
+      "name": "WIRE_EXT01_PROBE_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_EXT02_THERMAL_RevI.SLDPRT",
+      "name": "WIRE_EXT02_THERMAL_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+      "name": "WIRE_EXT03_HEATER_RETURN_RevI",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H01_POWER_IN_RevI.SLDPRT",
+      "name": "WIRE_H01_POWER_IN_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT",
+      "name": "WIRE_H02_58V_BRANCH_RevJ_Clear",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+      "name": "WIRE_H03_DCDC_INPUT_RevJ_Clear",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT",
+      "name": "WIRE_H04_5V_CARRIER_RevJ_FinalFit",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H05_HEATER_OUT_RevJ.SLDPRT",
+      "name": "WIRE_H05_HEATER_OUT_RevJ",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+      "name": "WIRE_H06_TFT_RevI_PinRow2p8",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H07_SENSOR_RevI.SLDPRT",
+      "name": "WIRE_H07_SENSOR_RevI",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT",
+      "name": "WIRE_H08_KEYS_RevJ_FinalFit",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_RevJ_Portability_20261201\\Перенесена збірка\\WIRE_H09_RELAY_CTRL_RevJ.SLDPRT",
+      "name": "WIRE_H09_RELAY_CTRL_RevJ",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    }
+  ],
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 300,
+  "topLevelOnly": false
+}

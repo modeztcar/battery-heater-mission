@@ -1,0 +1,90 @@
+{
+  "case_length": 155.8600862827185,
+  "case_width": 70,
+  "case_main_roof_z": 30.5,
+  "case_bezel_roof_z": 30.5,
+  "pg_hole_diameter": 12.5,
+  "pg_neck_reference_diameter": 12.5,
+  "lcd_center": [
+    37.930043,
+    22.5
+  ],
+  "lcd_pcb": [
+    62,
+    37.25,
+    1.2
+  ],
+  "lcd_frame": [
+    52,
+    36.5,
+    2.2
+  ],
+  "lcd_holes": [
+    [
+      8.930042999999998,
+      8.5
+    ],
+    [
+      8.930042999999998,
+      36.5
+    ],
+    [
+      66.930043,
+      8.5
+    ],
+    [
+      66.930043,
+      36.5
+    ]
+  ],
+  "lcd_hole_diameter": 2.5,
+  "lcd_post_pilot_diameter": 1.6,
+  "lcd_post_tap": "M2x0.4",
+  "lcd_inner_cavity": [
+    52.4,
+    36.9
+  ],
+  "view_opening": [
+    50,
+    34
+  ],
+  "cover_glass": [
+    52,
+    36,
+    2
+  ],
+  "glass_recess": [
+    52.4,
+    36.4,
+    2.2
+  ],
+  "glass_seat_floor_z": 28.3,
+  "glass_bottom_z": 28.45,
+  "glass_adhesive_gap": 0.15,
+  "glass_1mm_optional_spacer": 1,
+  "xt60_mount": "inside",
+  "xt60_inner_wall_x": 153.3600862827185,
+  "xt60_translation": [
+    -6.5,
+    0,
+    0
+  ],
+  "xt60_panel_opening": [
+    8.5,
+    16
+  ],
+  "xt60_hole_pitch": 20.5,
+  "xt60_hole_diameter": 2.8,
+  "placed_parts": 63,
+  "native_sources": 107,
+  "native_assembly_components": 75,
+  "native_changed": 36,
+  "physical_fit": "not_tested",
+  "lcd_header_row_from_short_edge_mm": 2.8,
+  "lcd_header_hole_diameter_mm": 0.8,
+  "lcd_header_pitch_mm": 2.54,
+  "mounting_base": "upper_case_only",
+  "lower_cover_mounts_electronics": false,
+  "separate_dcdc_tray": false,
+  "dcdc_niche_source": "Existing niche in user-modified upper case"
+}
