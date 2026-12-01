@@ -1,0 +1,17 @@
+[
+  {
+    "a": "12_Cable_1_D5",
+    "b": "16_XT90_pair_Detailed_RevH",
+    "common_mm3": 0.8550012464434513
+  },
+  {
+    "a": "12_Cable_2_D5",
+    "b": "16_XT90_pair_Detailed_RevH",
+    "common_mm3": 0.18086287732956902
+  },
+  {
+    "a": "11_PG7_1_Detailed_RevH",
+    "b": "13_KLS5-254-2_Holder",
+    "common_mm3": 0.0836197351983152
+  }
+]

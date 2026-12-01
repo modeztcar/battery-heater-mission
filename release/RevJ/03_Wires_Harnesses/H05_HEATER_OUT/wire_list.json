@@ -1,0 +1,78 @@
+[
+  {
+    "id": "H05_HEATER_OUT-01",
+    "harness": "H05_HEATER_OUT",
+    "net": "58V_HEAT",
+    "from": "K1 NO",
+    "to": "XT60E-M / +",
+    "color": "red",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 23.8,
+    "service_allowance_mm": 30,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 65,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        125,
+        46.2,
+        10.1
+      ],
+      [
+        131,
+        49,
+        10
+      ],
+      [
+        135,
+        52,
+        15
+      ],
+      [
+        139.7600862827185,
+        60.712967424,
+        18.1
+      ]
+    ]
+  },
+  {
+    "id": "H05_HEATER_OUT-02",
+    "harness": "H05_HEATER_OUT",
+    "net": "GND",
+    "from": "SP_GND",
+    "to": "XT60E-M / −",
+    "color": "black",
+    "AWG": "20",
+    "outer_diameter_mm": 1.9,
+    "route_mm": 11.3,
+    "service_allowance_mm": 12,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 35,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        130,
+        64,
+        10
+      ],
+      [
+        134,
+        65,
+        10
+      ],
+      [
+        137,
+        63,
+        10.9
+      ],
+      [
+        139.7600862827185,
+        60.712967424,
+        10.9
+      ]
+    ]
+  }
+]

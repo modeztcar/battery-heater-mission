@@ -1,0 +1,12 @@
+{
+  "durationMs": 926,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem31-1796050543088.SLDASM\"\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 45
+}

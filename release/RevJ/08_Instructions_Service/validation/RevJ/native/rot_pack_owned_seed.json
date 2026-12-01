@@ -1,0 +1,68 @@
+{
+  "_hint": "A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "created": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\PackSeed\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM",
+    "type": "assembly"
+  },
+  "documentIdentity": {
+    "identity": "path",
+    "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\PackSeed\\JK_BMS_RevJ_UpperMount.SLDASM",
+    "title": "JK_BMS_RevJ_UpperMount.SLDASM"
+  },
+  "durationMs": 20919,
+  "effect": {
+    "documentCount": 76,
+    "inProcessCensus": true,
+    "processCreatedAt": 1796106076,
+    "processId": 20716,
+    "reads": 1,
+    "verified": true
+  },
+  "error": "",
+  "output": "{\"_hint\":\"A NEW document is open and active, and the bridge has already given it a file of its own in its scratch directory (`documentIdentity.path`) so it can be addressed, owned and closed by PATH rather than by a title two documents can share. Build geometry with swx_run_script, then swx_save_as to put it where the user wants it; swx_close_doc {save:false} throws it away, and swx_uninstall removes the scratch directory. Pass keepUnsaved:true to skip the scratch file and accept the ambiguity.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"created\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\PackSeed\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\",\"type\":\"assembly\"},\"documentIdentity\":{\"identity\":\"path\",\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\PackSeed\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"title\":\"JK_BMS_RevJ_UpperMount.SLDASM\"},\"effect\":{\"documentCount\":76,\"inProcessCensus\":true,\"processCreatedAt\":1796106076,\"processId\":20716,\"reads\":1,\"verified\":true},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":15.5,\"estimatedSec\":15,\"etaSec\":0,\"percent\":100,\"phase\":\"new_document\",\"startKind\":\"warm\",\"stepLabel\":\"Creating a new assembly\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3352s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"template\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\PackSeed\\\\JK_BMS_RevJ_UpperMount.SLDASM\",\"timeoutSeconds\":180,\"type\":\"assembly\",\"userActive\":true,\"userPresence\":{\"active\":true,\"foreground\":{\"pid\":14136,\"title\":\"WhatsApp\"},\"foregroundIsSolidworks\":false,\"idleSeconds\":0,\"idleThresholdSecs\":120,\"rule\":\"active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session.\"},\"windowEtiquette\":\"background\"}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 15.5,
+    "estimatedSec": 15,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "new_document",
+    "startKind": "warm",
+    "stepLabel": "Creating a new assembly"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 3352s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "template": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\PackSeed\\JK_BMS_RevJ_UpperMount.SLDASM",
+  "timeoutSeconds": 180,
+  "type": "assembly",
+  "userActive": true,
+  "userPresence": {
+    "active": true,
+    "foreground": {
+      "pid": 14136,
+      "title": "WhatsApp"
+    },
+    "foregroundIsSolidworks": false,
+    "idleSeconds": 0,
+    "idleThresholdSecs": 120,
+    "rule": "active = the user gave input (anywhere on the machine) within idleThresholdSecs; an unreadable input time counts as active. While active, the bridge does not create documents for its own purposes (self-test, batteries) and does not end the session."
+  },
+  "windowEtiquette": "background"
+}

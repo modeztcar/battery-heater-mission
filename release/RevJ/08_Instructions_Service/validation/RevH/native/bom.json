@@ -1,0 +1,934 @@
+{
+  "_hint": "Quantities aggregate resolved component instances per (file, configuration); suppressed components are excluded. format:'csv' adds `csv` (the text) and `csvPath` (a file on the DESKTOP disk), with one column per custom property found anywhere in the tree. topLevelOnly:true gives the top-level-only view; the default is the full flattened tree. MEMORY CRITICAL: 24.0 GB of 26.6 GB committed (90.3 %), 2.6 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\RevH_Final_20261129\\JK_BMS_RevH_Wired.SLDASM",
+    "title": "JK_BMS_RevH_Wired.SLDASM",
+    "type": "assembly"
+  },
+  "durationMs": 11876,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 2650,
+    "commitUsedPercent": 90.3,
+    "largestHolders": "SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3249
+  },
+  "output": "{\"_hint\":\"Quantities aggregate resolved component instances per (file, configuration); suppressed components are excluded. format:'csv' adds `csv` (the text) and `csvPath` (a file on the DESKTOP disk), with one column per custom property found anywhere in the tree. topLevelOnly:true gives the top-level-only view; the default is the full flattened tree. MEMORY CRITICAL: 24.0 GB of 26.6 GB committed (90.3 %), 2.6 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 300s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\RevH_Final_20261129\\\\JK_BMS_RevH_Wired.SLDASM\",\"title\":\"JK_BMS_RevH_Wired.SLDASM\",\"type\":\"assembly\"},\"memoryPressure\":{\"commitAvailableMb\":2650,\"commitUsedPercent\":90.3,\"largestHolders\":\"SLDWORKS.exe 3.2 GB, msedgewebview2.exe 1.8 GB (29 processes), Spotify.exe 1.0 GB (7 processes), chrome.exe 1.0 GB (18 processes), ChatGPT.exe 1.0 GB (11 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3249},\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":3.1,\"estimatedSec\":60,\"etaSec\":0,\"percent\":100,\"phase\":\"bom\",\"startKind\":\"warm\",\"stepLabel\":\"Walking assembly components\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4259s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"rowCount\":60,\"rows\":[{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P01_01_Upper_case_RevD_RevH.SLDPRT\",\"name\":\"P01_01_Upper_case_RevD_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 44\",\"value\":\"Open CASCADE STEP translator 7.9 44\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 44\",\"value\":\"Open CASCADE STEP translator 7.9 44\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P02_02_Lower_cover_RevD_RevH.SLDPRT\",\"name\":\"P02_02_Lower_cover_RevD_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 14\",\"value\":\"Open CASCADE STEP translator 7.9 14\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 14\",\"value\":\"Open CASCADE STEP translator 7.9 14\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P03_03_Carrier_RevD_JST_XA_RevH.SLDPRT\",\"name\":\"P03_03_Carrier_RevD_JST_XA_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P04_04_WeAct_envelope_USB_two_ports_RevH.SLDPRT\",\"name\":\"P04_04_WeAct_envelope_USB_two_ports_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P05_05_TFT_ST7789_2inch_ENVELOPE_RevH.SLDPRT\",\"name\":\"P05_05_TFT_ST7789_2inch_ENVELOPE_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P06_06_TFT_active_area_RevH.SLDPRT\",\"name\":\"P06_06_TFT_active_area_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 41\",\"value\":\"Open CASCADE STEP translator 7.9 41\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 41\",\"value\":\"Open CASCADE STEP translator 7.9 41\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P07_07_Tact_3bit_35x14_RevH.SLDPRT\",\"name\":\"P07_07_Tact_3bit_35x14_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P08_09_Button_cradle_RevD_RevH.SLDPRT\",\"name\":\"P08_09_Button_cradle_RevD_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 28\",\"value\":\"Open CASCADE STEP translator 7.9 28\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 28\",\"value\":\"Open CASCADE STEP translator 7.9 28\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P09_10_Relay_FC65_cooler_RevH.SLDPRT\",\"name\":\"P09_10_Relay_FC65_cooler_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P10_11_PG7_1_Detailed_RevH_RevH.SLDPRT\",\"name\":\"P10_11_PG7_1_Detailed_RevH_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P11_11_PG7_2_Detailed_RevH_RevH.SLDPRT\",\"name\":\"P11_11_PG7_2_Detailed_RevH_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P12_11_PG7_3_Detailed_RevH_RevH.SLDPRT\",\"name\":\"P12_11_PG7_3_Detailed_RevH_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P13_12_Cable_1_D5_RevH.SLDPRT\",\"name\":\"P13_12_Cable_1_D5_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P14_12_Cable_2_D5_RevH.SLDPRT\",\"name\":\"P14_12_Cable_2_D5_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P15_12_Cable_3_D5_RevH.SLDPRT\",\"name\":\"P15_12_Cable_3_D5_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 2\",\"value\":\"Open CASCADE STEP translator 7.9 2\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P16_13_KLS5-254-2_Holder_FitRevH.SLDPRT\",\"name\":\"P16_13_KLS5-254-2_Holder_FitRevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P17_13a_Hollyland_Fuse_5x20_RevH.SLDPRT\",\"name\":\"P17_13a_Hollyland_Fuse_5x20_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P18_14_XT60E_M_Detailed_RevH_RevH.SLDPRT\",\"name\":\"P18_14_XT60E_M_Detailed_RevH_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P19_14_XT60E_M_male_contacts_RevH.SLDPRT\",\"name\":\"P19_14_XT60E_M_male_contacts_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P20_15_XT60_M2p5_24.75_RevH.SLDPRT\",\"name\":\"P20_15_XT60_M2p5_24.75_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P21_15_XT60_M2p5_4.25_RevH.SLDPRT\",\"name\":\"P21_15_XT60_M2p5_4.25_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P22_16_XT90_pair_Detailed_RevH_RevH.SLDPRT\",\"name\":\"P22_16_XT90_pair_Detailed_RevH_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P23_17_Spacer_1_D5_d3p2_L5_RevH.SLDPRT\",\"name\":\"P23_17_Spacer_1_D5_d3p2_L5_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 48\",\"value\":\"Open CASCADE STEP translator 7.9 48\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 48\",\"value\":\"Open CASCADE STEP translator 7.9 48\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P24_17_Spacer_2_D5_d3p2_L5_RevH.SLDPRT\",\"name\":\"P24_17_Spacer_2_D5_d3p2_L5_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 29\",\"value\":\"Open CASCADE STEP translator 7.9 29\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 29\",\"value\":\"Open CASCADE STEP translator 7.9 29\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P25_17_Spacer_3_D5_d3p2_L5_RevH.SLDPRT\",\"name\":\"P25_17_Spacer_3_D5_d3p2_L5_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 9\",\"value\":\"Open CASCADE STEP translator 7.9 9\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 9\",\"value\":\"Open CASCADE STEP translator 7.9 9\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P26_17_Spacer_4_D5_d3p2_L5_RevH.SLDPRT\",\"name\":\"P26_17_Spacer_4_D5_d3p2_L5_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 19\",\"value\":\"Open CASCADE STEP translator 7.9 19\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 19\",\"value\":\"Open CASCADE STEP translator 7.9 19\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P27_18_Screw_1_M3x12_RevH.SLDPRT\",\"name\":\"P27_18_Screw_1_M3x12_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 15\",\"value\":\"Open CASCADE STEP translator 7.9 15\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 15\",\"value\":\"Open CASCADE STEP translator 7.9 15\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P28_18_Screw_2_M3x12_RevH.SLDPRT\",\"name\":\"P28_18_Screw_2_M3x12_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 38\",\"value\":\"Open CASCADE STEP translator 7.9 38\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 38\",\"value\":\"Open CASCADE STEP translator 7.9 38\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P29_18_Screw_3_M3x12_RevH.SLDPRT\",\"name\":\"P29_18_Screw_3_M3x12_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 4\",\"value\":\"Open CASCADE STEP translator 7.9 4\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P30_18_Screw_4_M3x12_RevH.SLDPRT\",\"name\":\"P30_18_Screw_4_M3x12_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 47\",\"value\":\"Open CASCADE STEP translator 7.9 47\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 47\",\"value\":\"Open CASCADE STEP translator 7.9 47\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P31_19_Nut_1_M3_simplified_RevH.SLDPRT\",\"name\":\"P31_19_Nut_1_M3_simplified_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P32_19_Nut_2_M3_simplified_RevH.SLDPRT\",\"name\":\"P32_19_Nut_2_M3_simplified_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 24\",\"value\":\"Open CASCADE STEP translator 7.9 24\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 24\",\"value\":\"Open CASCADE STEP translator 7.9 24\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P33_19_Nut_3_M3_simplified_RevH.SLDPRT\",\"name\":\"P33_19_Nut_3_M3_simplified_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 3\",\"value\":\"Open CASCADE STEP translator 7.9 3\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P34_19_Nut_4_M3_simplified_RevH.SLDPRT\",\"name\":\"P34_19_Nut_4_M3_simplified_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 8\",\"value\":\"Open CASCADE STEP translator 7.9 8\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P35_20_Button_screw_M2_1_RevH.SLDPRT\",\"name\":\"P35_20_Button_screw_M2_1_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 10\",\"value\":\"Open CASCADE STEP translator 7.9 10\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P36_20_Button_screw_M2_2_RevH.SLDPRT\",\"name\":\"P36_20_Button_screw_M2_2_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 20\",\"value\":\"Open CASCADE STEP translator 7.9 20\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 20\",\"value\":\"Open CASCADE STEP translator 7.9 20\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P37_21_J4_Mating_XAP_8_RevH.SLDPRT\",\"name\":\"P37_21_J4_Mating_XAP_8_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 40\",\"value\":\"Open CASCADE STEP translator 7.9 40\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 40\",\"value\":\"Open CASCADE STEP translator 7.9 40\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P38_21_J5_Mating_XAP_3_RevH.SLDPRT\",\"name\":\"P38_21_J5_Mating_XAP_3_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 46\",\"value\":\"Open CASCADE STEP translator 7.9 46\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 46\",\"value\":\"Open CASCADE STEP translator 7.9 46\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P39_21_J6_Mating_XAP_3_RevH.SLDPRT\",\"name\":\"P39_21_J6_Mating_XAP_3_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 39\",\"value\":\"Open CASCADE STEP translator 7.9 39\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 39\",\"value\":\"Open CASCADE STEP translator 7.9 39\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P40_21_J7_Mating_XAP_4_RevH.SLDPRT\",\"name\":\"P40_21_J7_Mating_XAP_4_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 33\",\"value\":\"Open CASCADE STEP translator 7.9 33\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 33\",\"value\":\"Open CASCADE STEP translator 7.9 33\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P41_22_TPS54560_58V_to_5V_RevH.SLDPRT\",\"name\":\"P41_22_TPS54560_58V_to_5V_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P42_23_TS1_DS18B20_probe_RevH.SLDPRT\",\"name\":\"P42_23_TS1_DS18B20_probe_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 36\",\"value\":\"Open CASCADE STEP translator 7.9 36\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 36\",\"value\":\"Open CASCADE STEP translator 7.9 36\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P43_24_SK1_KSD9700_NC_external_RevH.SLDPRT\",\"name\":\"P43_24_SK1_KSD9700_NC_external_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 13\",\"value\":\"Open CASCADE STEP translator 7.9 13\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P44_25_RT1_MF72_5D13_5ohm_5A_RevH.SLDPRT\",\"name\":\"P44_25_RT1_MF72_5D13_5ohm_5A_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 27\",\"value\":\"Open CASCADE STEP translator 7.9 27\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 27\",\"value\":\"Open CASCADE STEP translator 7.9 27\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P45_26_SP58_heatshrink_reference_RevH.SLDPRT\",\"name\":\"P45_26_SP58_heatshrink_reference_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 17\",\"value\":\"Open CASCADE STEP translator 7.9 17\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P46_27_SPGND_heatshrink_reference_RevH.SLDPRT\",\"name\":\"P46_27_SPGND_heatshrink_reference_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 43\",\"value\":\"Open CASCADE STEP translator 7.9 43\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 43\",\"value\":\"Open CASCADE STEP translator 7.9 43\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P47_28_CS1_100nF_near_probe_RevH.SLDPRT\",\"name\":\"P47_28_CS1_100nF_near_probe_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\P48_29_TPS54560_tray_clearance_RevF_RevH.SLDPRT\",\"name\":\"P48_29_TPS54560_tray_clearance_RevF_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 11\",\"value\":\"Open CASCADE STEP translator 7.9 11\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 11\",\"value\":\"Open CASCADE STEP translator 7.9 11\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT01_PROBE_RevH.SLDPRT\",\"name\":\"WIRE_EXT01_PROBE_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT02_THERMAL_RevH.SLDPRT\",\"name\":\"WIRE_EXT02_THERMAL_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT03_HEATER_RETURN_RevH.SLDPRT\",\"name\":\"WIRE_EXT03_HEATER_RETURN_RevH\",\"properties\":{\"Definition\":{\"resolved\":\"design\",\"value\":\"design\"},\"Nomenclature\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"},\"Part Number\":{\"resolved\":\"Open CASCADE STEP translator 7.9 6\",\"value\":\"Open CASCADE STEP translator 7.9 6\"}},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H01_POWER_IN_RevF2_L60_55mm_RevH.SLDPRT\",\"name\":\"WIRE_H01_POWER_IN_RevF2_L60_55mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H02_58V_BRANCH_L35_45_75mm_RevH.SLDPRT\",\"name\":\"WIRE_H02_58V_BRANCH_L35_45_75mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H03_DCDC_INPUT_RevF2_L55_130mm_RevH.SLDPRT\",\"name\":\"WIRE_H03_DCDC_INPUT_RevF2_L55_130mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H04_5V_CARRIER_L150_170mm_RevH.SLDPRT\",\"name\":\"WIRE_H04_5V_CARRIER_L150_170mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H05_HEATER_OUT_RevH.SLDPRT\",\"name\":\"WIRE_H05_HEATER_OUT_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H06_TFT_L55_55_55_55_55_55_55mm_RevH.SLDPRT\",\"name\":\"WIRE_H06_TFT_L55_55_55_55_55_55_55mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H07_SENSOR_L60_60_55mm_RevH.SLDPRT\",\"name\":\"WIRE_H07_SENSOR_L60_60_55mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H08_KEYS_L65_65_65_65mm_RevH.SLDPRT\",\"name\":\"WIRE_H08_KEYS_L65_65_65_65mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0},{\"configuration\":\"Default\",\"file\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\JK_BMS_Complete_RevH_Offline_20261129\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H09_RELAY_CTRL_L110_110_110mm_RevH.SLDPRT\",\"name\":\"WIRE_H09_RELAY_CTRL_L110_110_110mm_RevH\",\"properties\":{},\"quantity\":1,\"suppressedInstances\":0}],\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":300,\"topLevelOnly\":false}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 3.1,
+    "estimatedSec": 60,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "bom",
+    "startKind": "warm",
+    "stepLabel": "Walking assembly components"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4259s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "rowCount": 60,
+  "rows": [
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevD_RevH.SLDPRT",
+      "name": "P01_01_Upper_case_RevD_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 44",
+          "value": "Open CASCADE STEP translator 7.9 44"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 44",
+          "value": "Open CASCADE STEP translator 7.9 44"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevD_RevH.SLDPRT",
+      "name": "P02_02_Lower_cover_RevD_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 14",
+          "value": "Open CASCADE STEP translator 7.9 14"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 14",
+          "value": "Open CASCADE STEP translator 7.9 14"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P03_03_Carrier_RevD_JST_XA_RevH.SLDPRT",
+      "name": "P03_03_Carrier_RevD_JST_XA_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P04_04_WeAct_envelope_USB_two_ports_RevH.SLDPRT",
+      "name": "P04_04_WeAct_envelope_USB_two_ports_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P05_05_TFT_ST7789_2inch_ENVELOPE_RevH.SLDPRT",
+      "name": "P05_05_TFT_ST7789_2inch_ENVELOPE_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P06_06_TFT_active_area_RevH.SLDPRT",
+      "name": "P06_06_TFT_active_area_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 41",
+          "value": "Open CASCADE STEP translator 7.9 41"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 41",
+          "value": "Open CASCADE STEP translator 7.9 41"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P07_07_Tact_3bit_35x14_RevH.SLDPRT",
+      "name": "P07_07_Tact_3bit_35x14_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P08_09_Button_cradle_RevD_RevH.SLDPRT",
+      "name": "P08_09_Button_cradle_RevD_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 28",
+          "value": "Open CASCADE STEP translator 7.9 28"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 28",
+          "value": "Open CASCADE STEP translator 7.9 28"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P09_10_Relay_FC65_cooler_RevH.SLDPRT",
+      "name": "P09_10_Relay_FC65_cooler_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P10_11_PG7_1_Detailed_RevH_RevH.SLDPRT",
+      "name": "P10_11_PG7_1_Detailed_RevH_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P11_11_PG7_2_Detailed_RevH_RevH.SLDPRT",
+      "name": "P11_11_PG7_2_Detailed_RevH_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P12_11_PG7_3_Detailed_RevH_RevH.SLDPRT",
+      "name": "P12_11_PG7_3_Detailed_RevH_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P13_12_Cable_1_D5_RevH.SLDPRT",
+      "name": "P13_12_Cable_1_D5_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P14_12_Cable_2_D5_RevH.SLDPRT",
+      "name": "P14_12_Cable_2_D5_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P15_12_Cable_3_D5_RevH.SLDPRT",
+      "name": "P15_12_Cable_3_D5_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 2",
+          "value": "Open CASCADE STEP translator 7.9 2"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P16_13_KLS5-254-2_Holder_FitRevH.SLDPRT",
+      "name": "P16_13_KLS5-254-2_Holder_FitRevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P17_13a_Hollyland_Fuse_5x20_RevH.SLDPRT",
+      "name": "P17_13a_Hollyland_Fuse_5x20_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P18_14_XT60E_M_Detailed_RevH_RevH.SLDPRT",
+      "name": "P18_14_XT60E_M_Detailed_RevH_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P19_14_XT60E_M_male_contacts_RevH.SLDPRT",
+      "name": "P19_14_XT60E_M_male_contacts_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P20_15_XT60_M2p5_24.75_RevH.SLDPRT",
+      "name": "P20_15_XT60_M2p5_24.75_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P21_15_XT60_M2p5_4.25_RevH.SLDPRT",
+      "name": "P21_15_XT60_M2p5_4.25_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P22_16_XT90_pair_Detailed_RevH_RevH.SLDPRT",
+      "name": "P22_16_XT90_pair_Detailed_RevH_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P23_17_Spacer_1_D5_d3p2_L5_RevH.SLDPRT",
+      "name": "P23_17_Spacer_1_D5_d3p2_L5_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 48",
+          "value": "Open CASCADE STEP translator 7.9 48"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 48",
+          "value": "Open CASCADE STEP translator 7.9 48"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P24_17_Spacer_2_D5_d3p2_L5_RevH.SLDPRT",
+      "name": "P24_17_Spacer_2_D5_d3p2_L5_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 29",
+          "value": "Open CASCADE STEP translator 7.9 29"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 29",
+          "value": "Open CASCADE STEP translator 7.9 29"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P25_17_Spacer_3_D5_d3p2_L5_RevH.SLDPRT",
+      "name": "P25_17_Spacer_3_D5_d3p2_L5_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 9",
+          "value": "Open CASCADE STEP translator 7.9 9"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 9",
+          "value": "Open CASCADE STEP translator 7.9 9"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P26_17_Spacer_4_D5_d3p2_L5_RevH.SLDPRT",
+      "name": "P26_17_Spacer_4_D5_d3p2_L5_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 19",
+          "value": "Open CASCADE STEP translator 7.9 19"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 19",
+          "value": "Open CASCADE STEP translator 7.9 19"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P27_18_Screw_1_M3x12_RevH.SLDPRT",
+      "name": "P27_18_Screw_1_M3x12_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 15",
+          "value": "Open CASCADE STEP translator 7.9 15"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 15",
+          "value": "Open CASCADE STEP translator 7.9 15"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P28_18_Screw_2_M3x12_RevH.SLDPRT",
+      "name": "P28_18_Screw_2_M3x12_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 38",
+          "value": "Open CASCADE STEP translator 7.9 38"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 38",
+          "value": "Open CASCADE STEP translator 7.9 38"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P29_18_Screw_3_M3x12_RevH.SLDPRT",
+      "name": "P29_18_Screw_3_M3x12_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 4",
+          "value": "Open CASCADE STEP translator 7.9 4"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P30_18_Screw_4_M3x12_RevH.SLDPRT",
+      "name": "P30_18_Screw_4_M3x12_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 47",
+          "value": "Open CASCADE STEP translator 7.9 47"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 47",
+          "value": "Open CASCADE STEP translator 7.9 47"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P31_19_Nut_1_M3_simplified_RevH.SLDPRT",
+      "name": "P31_19_Nut_1_M3_simplified_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P32_19_Nut_2_M3_simplified_RevH.SLDPRT",
+      "name": "P32_19_Nut_2_M3_simplified_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 24",
+          "value": "Open CASCADE STEP translator 7.9 24"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 24",
+          "value": "Open CASCADE STEP translator 7.9 24"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P33_19_Nut_3_M3_simplified_RevH.SLDPRT",
+      "name": "P33_19_Nut_3_M3_simplified_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 3",
+          "value": "Open CASCADE STEP translator 7.9 3"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P34_19_Nut_4_M3_simplified_RevH.SLDPRT",
+      "name": "P34_19_Nut_4_M3_simplified_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 8",
+          "value": "Open CASCADE STEP translator 7.9 8"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P35_20_Button_screw_M2_1_RevH.SLDPRT",
+      "name": "P35_20_Button_screw_M2_1_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 10",
+          "value": "Open CASCADE STEP translator 7.9 10"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P36_20_Button_screw_M2_2_RevH.SLDPRT",
+      "name": "P36_20_Button_screw_M2_2_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 20",
+          "value": "Open CASCADE STEP translator 7.9 20"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 20",
+          "value": "Open CASCADE STEP translator 7.9 20"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P37_21_J4_Mating_XAP_8_RevH.SLDPRT",
+      "name": "P37_21_J4_Mating_XAP_8_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 40",
+          "value": "Open CASCADE STEP translator 7.9 40"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 40",
+          "value": "Open CASCADE STEP translator 7.9 40"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P38_21_J5_Mating_XAP_3_RevH.SLDPRT",
+      "name": "P38_21_J5_Mating_XAP_3_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 46",
+          "value": "Open CASCADE STEP translator 7.9 46"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 46",
+          "value": "Open CASCADE STEP translator 7.9 46"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P39_21_J6_Mating_XAP_3_RevH.SLDPRT",
+      "name": "P39_21_J6_Mating_XAP_3_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 39",
+          "value": "Open CASCADE STEP translator 7.9 39"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 39",
+          "value": "Open CASCADE STEP translator 7.9 39"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P40_21_J7_Mating_XAP_4_RevH.SLDPRT",
+      "name": "P40_21_J7_Mating_XAP_4_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 33",
+          "value": "Open CASCADE STEP translator 7.9 33"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 33",
+          "value": "Open CASCADE STEP translator 7.9 33"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P41_22_TPS54560_58V_to_5V_RevH.SLDPRT",
+      "name": "P41_22_TPS54560_58V_to_5V_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P42_23_TS1_DS18B20_probe_RevH.SLDPRT",
+      "name": "P42_23_TS1_DS18B20_probe_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 36",
+          "value": "Open CASCADE STEP translator 7.9 36"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 36",
+          "value": "Open CASCADE STEP translator 7.9 36"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P43_24_SK1_KSD9700_NC_external_RevH.SLDPRT",
+      "name": "P43_24_SK1_KSD9700_NC_external_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 13",
+          "value": "Open CASCADE STEP translator 7.9 13"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P44_25_RT1_MF72_5D13_5ohm_5A_RevH.SLDPRT",
+      "name": "P44_25_RT1_MF72_5D13_5ohm_5A_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 27",
+          "value": "Open CASCADE STEP translator 7.9 27"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 27",
+          "value": "Open CASCADE STEP translator 7.9 27"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P45_26_SP58_heatshrink_reference_RevH.SLDPRT",
+      "name": "P45_26_SP58_heatshrink_reference_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 17",
+          "value": "Open CASCADE STEP translator 7.9 17"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P46_27_SPGND_heatshrink_reference_RevH.SLDPRT",
+      "name": "P46_27_SPGND_heatshrink_reference_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 43",
+          "value": "Open CASCADE STEP translator 7.9 43"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 43",
+          "value": "Open CASCADE STEP translator 7.9 43"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P47_28_CS1_100nF_near_probe_RevH.SLDPRT",
+      "name": "P47_28_CS1_100nF_near_probe_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\P48_29_TPS54560_tray_clearance_RevF_RevH.SLDPRT",
+      "name": "P48_29_TPS54560_tray_clearance_RevF_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 11",
+          "value": "Open CASCADE STEP translator 7.9 11"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 11",
+          "value": "Open CASCADE STEP translator 7.9 11"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_EXT01_PROBE_RevH.SLDPRT",
+      "name": "WIRE_EXT01_PROBE_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_EXT02_THERMAL_RevH.SLDPRT",
+      "name": "WIRE_EXT02_THERMAL_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_EXT03_HEATER_RETURN_RevH.SLDPRT",
+      "name": "WIRE_EXT03_HEATER_RETURN_RevH",
+      "properties": {
+        "Definition": {
+          "resolved": "design",
+          "value": "design"
+        },
+        "Nomenclature": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        },
+        "Part Number": {
+          "resolved": "Open CASCADE STEP translator 7.9 6",
+          "value": "Open CASCADE STEP translator 7.9 6"
+        }
+      },
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H01_POWER_IN_RevF2_L60_55mm_RevH.SLDPRT",
+      "name": "WIRE_H01_POWER_IN_RevF2_L60_55mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H02_58V_BRANCH_L35_45_75mm_RevH.SLDPRT",
+      "name": "WIRE_H02_58V_BRANCH_L35_45_75mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H03_DCDC_INPUT_RevF2_L55_130mm_RevH.SLDPRT",
+      "name": "WIRE_H03_DCDC_INPUT_RevF2_L55_130mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H04_5V_CARRIER_L150_170mm_RevH.SLDPRT",
+      "name": "WIRE_H04_5V_CARRIER_L150_170mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H05_HEATER_OUT_RevH.SLDPRT",
+      "name": "WIRE_H05_HEATER_OUT_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H06_TFT_L55_55_55_55_55_55_55mm_RevH.SLDPRT",
+      "name": "WIRE_H06_TFT_L55_55_55_55_55_55_55mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H07_SENSOR_L60_60_55mm_RevH.SLDPRT",
+      "name": "WIRE_H07_SENSOR_L60_60_55mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H08_KEYS_L65_65_65_65mm_RevH.SLDPRT",
+      "name": "WIRE_H08_KEYS_L65_65_65_65mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    },
+    {
+      "configuration": "Default",
+      "file": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevH_Offline_20261129\\05_SOLIDWORKS\\Parts\\WIRE_H09_RELAY_CTRL_L110_110_110mm_RevH.SLDPRT",
+      "name": "WIRE_H09_RELAY_CTRL_L110_110_110mm_RevH",
+      "properties": {},
+      "quantity": 1,
+      "suppressedInstances": 0
+    }
+  ],
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 300,
+  "topLevelOnly": false
+}

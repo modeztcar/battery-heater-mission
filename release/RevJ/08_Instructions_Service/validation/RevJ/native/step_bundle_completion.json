@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "apiPackAndGoDocuments": 130,
+  "apiStepDependencies": 54,
+  "supplementedStepSources": 21,
+  "nativeParts": 75,
+  "stepSourceCopies": 75,
+  "bundleFiles": 151,
+  "added": [
+    {
+      "component": "P03_03_Carrier_RevD_JST_XA",
+      "file": "P03_03_Carrier_RevD_JST_XA_RevI.step",
+      "sha256": "620159e7de09cc1a3162c931d0203a85a3ff4e1899ebcaf44f21ab3b9ec54591"
+    },
+    {
+      "component": "P04_04_WeAct_envelope_USB_two_ports",
+      "file": "P04_04_WeAct_envelope_USB_two_ports_RevI.step",
+      "sha256": "11df28c1ac994ea3722ca2228fc4c307c301584a4ff41763674717ce39615121"
+    },
+    {
+      "component": "P07_07_Tact_3bit_35x14",
+      "file": "P07_07_Tact_3bit_35x14_RevI.step",
+      "sha256": "c5a2659756f18ba234937f3c67171c77f6abc6d4d38a929be80c466104061cf3"
+    },
+    {
+      "component": "P08_09_Button_cradle_RevD",
+      "file": "P08_09_Button_cradle_RevD_RevI.step",
+      "sha256": "25782ce71c0c3921c98271a61e81a866a837fd19fdc9be11cf646115013733ef"
+    },
+    {
+      "component": "P09_10_Relay_FC65_cooler",
+      "file": "P09_10_Relay_FC65_cooler_RevI.step",
+      "sha256": "443eedec7c688cf4154802e41ccfe0a46be90be124a9251d974240dbc136c8a0"
+    },
+    {
+      "component": "P17_13a_Hollyland_Fuse_5x20",
+      "file": "P17_13a_Hollyland_Fuse_5x20_RevI.step",
+      "sha256": "2ff0223f5b7b3c3fff3899a01dd9fcf301df3823c8d378649de953120d49e9fe"
+    },
+    {
+      "component": "P35_20_Button_screw_M2_1",
+      "file": "P35_20_Button_screw_M2_1_RevI.step",
+      "sha256": "f2208eba83d98776199e963811e063e26688cfae4d624a56e68efca7c18e4fca"
+    },
+    {
+      "component": "P36_20_Button_screw_M2_2",
+      "file": "P36_20_Button_screw_M2_2_RevI.step",
+      "sha256": "e06ee1469c8f9ea0f347a172dd83808aa10aa389765fd27bdc67140069617838"
+    },
+    {
+      "component": "P37_21_J4_Mating_XAP_8",
+      "file": "P37_21_J4_Mating_XAP_8_RevI.step",
+      "sha256": "41bb94bd364ba4fdf9e2c6248b7613995700e9b45fbd5fa5c5c04e47749a958d"
+    },
+    {
+      "component": "P38_21_J5_Mating_XAP_3",
+      "file": "P38_21_J5_Mating_XAP_3_RevI.step",
+      "sha256": "e0c655de394fe49b8777e764476ff922cbc19de00dd013f30cb734f4433481fd"
+    },
+    {
+      "component": "P39_21_J6_Mating_XAP_3",
+      "file": "P39_21_J6_Mating_XAP_3_RevI.step",
+      "sha256": "e0195366d219470fbfa08bde23f30bc645a28cd78b13947fab2a0db65eea6afb"
+    },
+    {
+      "component": "P40_21_J7_Mating_XAP_4",
+      "file": "P40_21_J7_Mating_XAP_4_RevI.step",
+      "sha256": "7594a931657f22da5533e9bb51f516301541b89b0d3f92d6cc47d2a73d96d843"
+    },
+    {
+      "component": "P41_22_TPS54560_58V_to_5V",
+      "file": "P41_22_TPS54560_58V_to_5V_RevI.step",
+      "sha256": "3cf8a557679e6e06ba2a8c6f6506583244030ea2b559ca27ff20725daaf49914"
+    },
+    {
+      "component": "P42_23_TS1_DS18B20_probe",
+      "file": "P42_23_TS1_DS18B20_probe_RevI.step",
+      "sha256": "8893cfdb917639c0c14f0088b1ddfda46c3069df9c80e706bf227f6756f46829"
+    },
+    {
+      "component": "P44_25_RT1_MF72_5D13_5ohm_5A",
+      "file": "P44_25_RT1_MF72_5D13_5ohm_5A_RevI.step",
+      "sha256": "9f547a4d0a5f598767207730ab5429504cab2781cc3f8936f761083ff6a35d7b"
+    },
+    {
+      "component": "P45_26_SP58_heatshrink_reference",
+      "file": "P45_26_SP58_heatshrink_reference_RevI.step",
+      "sha256": "6654d09d9bf455cc6d8fa6e1810c40d76fed52ed821fdd87d8ed29ae8b1c1b78"
+    },
+    {
+      "component": "P46_27_SPGND_heatshrink_reference",
+      "file": "P46_27_SPGND_heatshrink_reference_RevI.step",
+      "sha256": "6828c9d96d34783eddab2971b3e3bdabf60a697d94d44b1b01b2c54a929bf19b"
+    },
+    {
+      "component": "P47_28_CS1_100nF_near_probe",
+      "file": "P47_28_CS1_100nF_near_probe_RevI.step",
+      "sha256": "80e24ab4e0065e041a8cfad82429c40e9653a47a8871d5f4738dcf70e08622e5"
+    },
+    {
+      "component": "WIRE_EXT01_PROBE",
+      "file": "WIRE_EXT01_PROBE_RevI.step",
+      "sha256": "3c58a7a55cd0622ec95d48b3e36b8956a7be582edee0792504e4cddff53667ed"
+    },
+    {
+      "component": "WIRE_H01_POWER_IN",
+      "file": "WIRE_H01_POWER_IN_RevI.step",
+      "sha256": "be0984833a848a9c2d8a0d78fc566b41b4090ccff7140036164e3c38a8a6cf45"
+    },
+    {
+      "component": "WIRE_H07_SENSOR",
+      "file": "WIRE_H07_SENSOR_RevI.step",
+      "sha256": "c72b9d2dea4903c6effe3cb8465680b9fbbb263c05531daa336afa7db5dc27bb"
+    }
+  ],
+  "note": "Native files are unchanged from the successful API PackAndGo. Supplementary STEP copies match the conversion inputs byte for byte."
+}

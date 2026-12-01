@@ -1,0 +1,13 @@
+{
+  "sourceArchive": "JK_BMS_Complete_RevG_Offline_20261127.zip",
+  "sourceSha256": "d6ffb9deccaf81baabd4dbebf4a242ff0f64e46ea0cf24c440fb6356993e4ddb",
+  "revision": "RevH",
+  "date": "2026-11-29",
+  "scope": [
+    "detailed PG7",
+    "detailed XT60E-M",
+    "detailed XT90 pair",
+    "remove SK1/XT90 interference",
+    "updated CAD, wiring, HTML, previews, archive"
+  ]
+}

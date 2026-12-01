@@ -1,0 +1,12 @@
+{
+  "durationMs": 2030,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "Get-CimInstance : Invalid class \r\nAt C:\\Users\\Admin\\AppData\\Local\\Temp\\adom-run-1796106908521-b900ec736d224d81bf01b756dbe37305.ps1:1 char:1\r\n+ Get-CimInstance Win32_PerfFormattedData_PerfOS_Memory | Select-Object ...\r\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : MetadataError: (root\\cimv2:Win3...a_PerfOS_Memory:String) [Get-CimInstance], CimExceptio \r\n   n\r\n    + FullyQualifiedErrorId : HRESULT 0x80041010,Microsoft.Management.Infrastructure.CimCmdlets.GetCimInstanceCommand\r\n \r\n",
+  "stdout": "{\r\n    \"Id\":  20716,\r\n    \"Responding\":  true,\r\n    \"CPU\":  639.15625,\r\n    \"PrivateMemorySize64\":  2217938944\r\n}\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 45
+}

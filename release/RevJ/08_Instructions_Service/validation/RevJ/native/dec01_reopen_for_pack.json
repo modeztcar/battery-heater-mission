@@ -1,0 +1,8 @@
+{
+  "_hint": "status:timeout — the desktop didn't respond in time. It may be briefly disconnected or busy; wait a few seconds and retry.",
+  "durationMs": 451056,
+  "error": "Request timed out",
+  "requestId": "b0902f95-6b62-4997-aea8-830b5113f338",
+  "status": "timeout",
+  "timeoutSeconds": 320
+}

@@ -1,0 +1,12 @@
+{
+  "caseGeometryChanged": false,
+  "holder_flange_shift_outward_mm": 1.8,
+  "nut_rotation_deg": 30,
+  "holder_case_common_mm3": 0,
+  "holder_fuse_common_mm3": 0,
+  "holder_PG7_common_mm3": 0,
+  "holder_PG7_clearance_mm": 0.8322371988260002,
+  "holder_case_clearance_mm": 0.0,
+  "solids": 4,
+  "status": "PASS"
+}

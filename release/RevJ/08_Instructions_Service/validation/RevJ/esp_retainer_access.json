@@ -1,0 +1,21 @@
+{
+  "anchors_mm": [
+    [
+      38.5,
+      65.2
+    ],
+    [
+      75,
+      65.2
+    ]
+  ],
+  "pcb_rear_edge_y_mm": 63.5,
+  "driver_radius_mm": 1.5,
+  "straight_driver_to_pcb_clearance_mm": 0.2,
+  "method": "Preassemble carrier, ESP32 and U-retainer on bench; mount together; screws are reached behind the PCB edge",
+  "printed_size_mm": [
+    40.5,
+    15.7,
+    1.5
+  ]
+}

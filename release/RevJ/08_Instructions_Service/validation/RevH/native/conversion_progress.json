@@ -1,0 +1,164 @@
+{
+  "P10_11_PG7_1_Detailed_RevH": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436105047,
+    "relative_error": 1.3691975979695041e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P10_11_PG7_1_Detailed_RevH_RevH.SLDPRT",
+    "sha256": "095c83649efccb26679486ba2843c3a8626facbbf1e58eb47874cd94148135a0"
+  },
+  "P11_11_PG7_2_Detailed_RevH": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436105047,
+    "relative_error": 1.3691975979695041e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P11_11_PG7_2_Detailed_RevH_RevH.SLDPRT",
+    "sha256": "590a47b72781462eceda79c953e13ac4952d23a6f8068e254f430913a2535c56"
+  },
+  "P12_11_PG7_3_Detailed_RevH": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.483643610505,
+    "relative_error": 1.3691975979544484e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/P12_11_PG7_3_Detailed_RevH_RevH.SLDPRT",
+    "sha256": "6ef9188dee26ccd01e39c3e1a5fd0f435f210d653b051894d30f22d856cc3f44"
+  },
+  "P13_12_Cable_1_D5": {
+    "verified": true,
+    "volume_mm3": 396.64300000000003,
+    "expected_volume_mm3": 396.6422236734797,
+    "relative_error": 1.957246288980745e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevH.SLDPRT",
+    "sha256": "304a93ac034a61625e03f96630d3ba1e4809f63c602b80828c23233ab54a2fbe"
+  },
+  "P14_12_Cable_2_D5": {
+    "verified": true,
+    "volume_mm3": 388.84400000000005,
+    "expected_volume_mm3": 388.84336086077343,
+    "relative_error": 1.6436932990346229e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevH.SLDPRT",
+    "sha256": "e6ebc244380ad29951bc44654465d02e58756342003814c171ff087301cf011f"
+  },
+  "P15_12_Cable_3_D5": {
+    "verified": true,
+    "volume_mm3": 422.152,
+    "expected_volume_mm3": 422.15151282612874,
+    "relative_error": 1.1540261172774154e-06,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevH.SLDPRT",
+    "sha256": "f3047bcc9fb1137a438a7447daa2ab415567645cec90c750131f7abc462c5242"
+  },
+  "P16_13_KLS5-254-2_Holder": {
+    "verified": true,
+    "volume_mm3": 3024.913,
+    "expected_volume_mm3": 3024.912828822352,
+    "relative_error": 5.65892829928132e-08,
+    "body_count": 4,
+    "native": "05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "sha256": "fcbb4a9500814c6ecd6af8c4327112647dae279459d628e8153efa99887c47b8"
+  },
+  "P18_14_XT60E_M_Detailed_RevH": {
+    "verified": true,
+    "volume_mm3": 826.047,
+    "expected_volume_mm3": 826.0471577325377,
+    "relative_error": 1.90948587131389e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P18_14_XT60E_M_Detailed_RevH_RevH.SLDPRT",
+    "sha256": "2dd92ee426ea315c611d92768f5b0d270f09e5ee9c60de225769b2760aac125b"
+  },
+  "P19_14_XT60E_M_male_contacts": {
+    "verified": true,
+    "volume_mm3": 237.707,
+    "expected_volume_mm3": 237.7800650916983,
+    "relative_error": 0.0003072801400324868,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/P19_14_XT60E_M_male_contacts_RevH.SLDPRT",
+    "sha256": "51a2f6b3c9b4bf6f1c839dc04b0f89ae9596c516d22217ecf4470a156ee99997"
+  },
+  "P22_16_XT90_pair_Detailed_RevH": {
+    "verified": true,
+    "volume_mm3": 4462.65,
+    "expected_volume_mm3": 4451.634409592254,
+    "relative_error": 0.0024745047311184112,
+    "body_count": 6,
+    "native": "05_SOLIDWORKS/Parts/P22_16_XT90_pair_Detailed_RevH_RevH.SLDPRT",
+    "sha256": "c331ebdca4468c054c9a728f3f87d2755c8fd5b6fd74b830e5016b8323d9c5fa"
+  },
+  "P43_24_SK1_KSD9700_NC_external": {
+    "verified": true,
+    "volume_mm3": 551.824,
+    "expected_volume_mm3": 551.823892818282,
+    "relative_error": 1.942317454953495e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevH.SLDPRT",
+    "sha256": "425ad80b3703cf76f0e4ac1bb96d32dc292ca4821f00ab2fe67c4788ecd57a86"
+  },
+  "LIB_PG7_cable_gland": {
+    "verified": true,
+    "volume_mm3": 3020.525,
+    "expected_volume_mm3": 3020.4836436105047,
+    "relative_error": 1.3691975979695041e-05,
+    "body_count": 5,
+    "native": "05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevH.SLDPRT",
+    "sha256": "8e291ebbe10fee76fb85dffffa983546222433e7df498c2cb05f8d03e3f50f40"
+  },
+  "LIB_XT60E_M": {
+    "verified": true,
+    "volume_mm3": 1063.754,
+    "expected_volume_mm3": 1063.8284355726298,
+    "relative_error": 6.996952717271788e-05,
+    "body_count": 3,
+    "native": "05_SOLIDWORKS/Parts/LIB_XT60E_M_RevH.SLDPRT",
+    "sha256": "9076e99124d54390c3406886c570d912c110f81a56f4cb92e876c23939933782"
+  },
+  "LIB_XT90_pair_REFERENCE": {
+    "verified": true,
+    "volume_mm3": 4462.65,
+    "expected_volume_mm3": 4451.634409592236,
+    "relative_error": 0.002474504731122508,
+    "body_count": 6,
+    "native": "05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevH.SLDPRT",
+    "sha256": "db9104f2ef0acf653a8bf11376a1c818a31ce04300853e29f22855112b79393d"
+  },
+  "WIRE_EXT02_THERMAL": {
+    "verified": true,
+    "volume_mm3": 314.94,
+    "expected_volume_mm3": 314.9396617559421,
+    "relative_error": 1.0739963839879923e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT02_THERMAL_RevH.SLDPRT",
+    "sha256": "4ad500afaa8b3ad7b20265e5e3cdb5e51f10832215248e4873dce73ac8ff1a45"
+  },
+  "WIRE_EXT03_HEATER_RETURN": {
+    "verified": true,
+    "volume_mm3": 271.34,
+    "expected_volume_mm3": 271.339933218179,
+    "relative_error": 2.4611866076713735e-07,
+    "body_count": 1,
+    "native": "05_SOLIDWORKS/Parts/WIRE_EXT03_HEATER_RETURN_RevH.SLDPRT",
+    "sha256": "fb224a06d5ca6edf81d00970d98b5e2d48b21e8cd4b827bc684e165ccf35d1c5"
+  },
+  "WIRE_H05_HEATER_OUT": {
+    "verified": true,
+    "volume_mm3": 130.21699999999998,
+    "expected_volume_mm3": 130.2172687685387,
+    "relative_error": 2.0640007370681693e-06,
+    "body_count": 2,
+    "native": "05_SOLIDWORKS/Parts/WIRE_H05_HEATER_OUT_RevH.SLDPRT",
+    "sha256": "125f2cf302f01dcf5644b52ce0362d4e04875d8ec170398064a5321129ffb161"
+  },
+  "LIB_KLS5-254-2_Holder": {
+    "verified": true,
+    "volume_mm3": 3024.913,
+    "expected_volume_mm3": 3024.912828822353,
+    "relative_error": 5.658928269214511e-08,
+    "body_count": 4,
+    "native": "05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_FitRevH.SLDPRT",
+    "sha256": "39b7cb9c966e095bd81f26dabff5feda0f77a39ef660d8df4dcbaf545b33eee7"
+  }
+}

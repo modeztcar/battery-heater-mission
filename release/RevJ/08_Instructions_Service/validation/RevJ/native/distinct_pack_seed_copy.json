@@ -1,0 +1,12 @@
+{
+  "durationMs": 639,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "EXACT_NATIVE_SEED_COPY_VERIFIED\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 75
+}

@@ -1,0 +1,17 @@
+{
+  "placedParts": 63,
+  "nativeSources": 107,
+  "components": 75,
+  "changedNativeSources": 36,
+  "sealedCavitiesFilledMm3": 12.5595594518,
+  "holeDiameterMm": 12.5,
+  "allMounts": "upper_case",
+  "standaloneDcdcTray": false,
+  "lowerCoverElectronicsMounts": 0,
+  "ntcTranslationMm": [
+    50.7,
+    15,
+    0
+  ],
+  "physicalFit": "not_tested"
+}

@@ -1,0 +1,831 @@
+{
+  "_hint": "Documents are still open. `remaining` names the ones that could NOT be written to disk — those were deliberately not closed, because closing a document whose only copy is in memory is the one thing this verb exists to prevent. Fix what the reason says and run it again.",
+  "_timeoutHint": "ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "closeFailed": [
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P08_09_Button_cradle_RevD_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P13_12_Cable_1_D5_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P14_12_Cable_2_D5_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P15_12_Cable_3_D5_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P35_20_Button_screw_M2_1_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P36_20_Button_screw_M2_2_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    },
+    {
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+      "why": "still open after CloseDoc"
+    }
+  ],
+  "closed": 0,
+  "closedByParent": [],
+  "dialogCensusReadable": true,
+  "documentCountAfter": 76,
+  "documentCountBefore": 76,
+  "done": false,
+  "durationMs": 377650,
+  "error": "",
+  "estimatedFrom": {
+    "documents": 76,
+    "estimated": 0,
+    "largestBytes": 3108030,
+    "measured": 76
+  },
+  "estimatedWriteBytes": 14759990,
+  "headroomBytesBefore": 15815643136,
+  "notifications": [],
+  "output": "{\"_hint\":\"Documents are still open. `remaining` names the ones that could NOT be written to disk — those were deliberately not closed, because closing a document whose only copy is in memory is the one thing this verb exists to prevent. Fix what the reason says and run it again.\",\"_timeoutHint\":\"ab waits up to 600s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"closeFailed\":[{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P06_06_TFT_active_area_RevI_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P07_07_Tact_3bit_35x14_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P08_09_Button_cradle_RevD_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P09_10_Relay_FC65_cooler_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P13_12_Cable_1_D5_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P14_12_Cable_2_D5_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P15_12_Cable_3_D5_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P35_20_Button_screw_M2_1_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P36_20_Button_screw_M2_2_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"},{\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT\",\"why\":\"still open after CloseDoc\"}],\"closed\":0,\"closedByParent\":[],\"dialogCensusReadable\":true,\"documentCountAfter\":76,\"documentCountBefore\":76,\"done\":false,\"estimatedFrom\":{\"documents\":76,\"estimated\":0,\"largestBytes\":3108030,\"measured\":76},\"estimatedWriteBytes\":14759990,\"headroomBytesBefore\":15815643136,\"notifications\":[],\"progress\":{\"confidence\":\"estimate\",\"elapsedSec\":365.4,\"estimatedSec\":120,\"etaSec\":0,\"percent\":100,\"phase\":\"close_all_safely\",\"startKind\":\"warm\",\"stepLabel\":\"Closing P37_21_J4_Mating_XAP_8_RevI.SLDPRT\"},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 1841s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"recovered\":[{\"docKind\":\"part\",\"originalBytes\":365339,\"originalModifiedMs\":1796107337972,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":114819,\"originalModifiedMs\":1796107338194,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":1047271,\"originalModifiedMs\":1796107337607,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":63111,\"originalModifiedMs\":1796107337212,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":111449,\"originalModifiedMs\":1796107337713,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":48516,\"originalModifiedMs\":1796107337807,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P06_06_TFT_active_area_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P06_06_TFT_active_area_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":138374,\"originalModifiedMs\":1796107338078,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P07_07_Tact_3bit_35x14_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P07_07_Tact_3bit_35x14_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":71781,\"originalModifiedMs\":1796107333968,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P08_09_Button_cradle_RevD_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P08_09_Button_cradle_RevD_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":1972754,\"originalModifiedMs\":1796107333161,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P09_10_Relay_FC65_cooler_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P09_10_Relay_FC65_cooler_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":318574,\"originalModifiedMs\":1796107332577,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P10_11_PG7_1_Standard12p5_RevJ.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":317308,\"originalModifiedMs\":1796107333894,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P11_11_PG7_2_Standard12p5_RevJ.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":315309,\"originalModifiedMs\":1796107332466,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P12_11_PG7_3_Standard12p5_RevJ.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":84636,\"originalModifiedMs\":1796107333321,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P13_12_Cable_1_D5_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P13_12_Cable_1_D5_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":92920,\"originalModifiedMs\":1796107333246,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P14_12_Cable_2_D5_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P14_12_Cable_2_D5_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":67540,\"originalModifiedMs\":1796107332355,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P15_12_Cable_3_D5_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P15_12_Cable_3_D5_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":108268,\"originalModifiedMs\":1796107334047,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P16_13_KLS5-254-2_Holder_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":80347,\"originalModifiedMs\":1796107332280,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":139755,\"originalModifiedMs\":1796107333411,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":255224,\"originalModifiedMs\":1796107333506,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":77695,\"originalModifiedMs\":1796107332209,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":77305,\"originalModifiedMs\":1796107332117,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":1435406,\"originalModifiedMs\":1796107333791,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":74222,\"originalModifiedMs\":1796107331961,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P35_20_Button_screw_M2_1_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P35_20_Button_screw_M2_1_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":73936,\"originalModifiedMs\":1796107331044,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P36_20_Button_screw_M2_2_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P36_20_Button_screw_M2_2_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":80670,\"originalModifiedMs\":1796107331800,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P37_21_J4_Mating_XAP_8_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":65040,\"originalModifiedMs\":1796107330617,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P38_21_J5_Mating_XAP_3_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P38_21_J5_Mating_XAP_3_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":62358,\"originalModifiedMs\":1796107331124,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P39_21_J6_Mating_XAP_3_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P39_21_J6_Mating_XAP_3_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":67558,\"originalModifiedMs\":1796107331881,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P40_21_J7_Mating_XAP_4_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P40_21_J7_Mating_XAP_4_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":189266,\"originalModifiedMs\":1796107330972,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P41_22_TPS54560_58V_to_5V_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P41_22_TPS54560_58V_to_5V_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":64261,\"originalModifiedMs\":1796107330852,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P42_23_TS1_DS18B20_probe_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":61908,\"originalModifiedMs\":1796107330778,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":64377,\"originalModifiedMs\":1796107332039,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":68698,\"originalModifiedMs\":1796107329761,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P45_26_SP58_heatshrink_reference_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":68933,\"originalModifiedMs\":1796107329614,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P46_27_SPGND_heatshrink_reference_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":61893,\"originalModifiedMs\":1796107329539,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P47_28_CS1_100nF_near_probe_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":97411,\"originalModifiedMs\":1796107330536,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT01_PROBE_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_EXT01_PROBE_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":79061,\"originalModifiedMs\":1796107329689,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT02_THERMAL_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_EXT02_THERMAL_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":56013,\"originalModifiedMs\":1796107329924,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":99057,\"originalModifiedMs\":1796107330159,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H01_POWER_IN_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H01_POWER_IN_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":124522,\"originalModifiedMs\":1796107330699,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":127338,\"originalModifiedMs\":1796107329463,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":123395,\"originalModifiedMs\":1796107329850,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":102027,\"originalModifiedMs\":1796107329380,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H05_HEATER_OUT_RevJ.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H05_HEATER_OUT_RevJ.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":144278,\"originalModifiedMs\":1796107329305,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":167016,\"originalModifiedMs\":1796107329216,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H07_SENSOR_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H07_SENSOR_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":114780,\"originalModifiedMs\":1796107330081,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":149683,\"originalModifiedMs\":1796107329136,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\WIRE_H09_RELAY_CTRL_RevJ.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"WIRE_H09_RELAY_CTRL_RevJ.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":49820,\"originalModifiedMs\":1796107330002,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":84903,\"originalModifiedMs\":1796107328653,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false},{\"docKind\":\"part\",\"originalBytes\":85050,\"originalModifiedMs\":1796107328730,\"path\":\"C:\\\\Users\\\\Admin\\\\Documents\\\\loko_3.0\\\\bms_tester_heater\\\\RevJ_Native_Work_20261201\\\\05_SOLIDWORKS\\\\Parts\\\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT\",\"preserved\":true,\"recoveryBytes\":null,\"recoveryPath\":null,\"recoverySignatureOk\":null,\"title\":\"P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT\",\"wasDirty\":false,\"wasPathless\":false}],\"recoveryDir\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\recovery\\\\20261201-070312\",\"remaining\":[],\"statusVerb\":\"swx_status\",\"stoppedBy\":null,\"stoppedByDialog\":null,\"success\":true,\"timeoutSeconds\":600,\"userPresence\":{\"basis\":\"no sign of the user: SOLIDWORKS is not in the foreground with recent input, and no document appeared that the bridge did not open\",\"foregroundIsSolidworks\":true,\"foregroundWindow\":{\"className\":\"Afx:0000000140000000:8:0000000000010003:0000000000000000:00000000000306A9\",\"hwnd\":68198,\"pid\":20716,\"title\":\"SOLIDWORKS Premium 2022 SP5.0 - [JK_BMS_RevJ_Wired.SLDASM [Read-only]]\"},\"foreignDocuments\":{\"count\":0,\"listTruncated\":false,\"rule\":\"a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's\",\"titles\":[]},\"idleThresholdSecs\":120,\"measurementUnreadable\":false,\"present\":false,\"processCreatedAt\":1796106076,\"processId\":20716,\"secondsSinceLastInput\":452,\"takenOverByUser\":false,\"takenOverEarlier\":false},\"windowEtiquette\":\"background\"}",
+  "progress": {
+    "confidence": "estimate",
+    "elapsedSec": 365.4,
+    "estimatedSec": 120,
+    "etaSec": 0,
+    "percent": 100,
+    "phase": "close_all_safely",
+    "startKind": "warm",
+    "stepLabel": "Closing P37_21_J4_Mating_XAP_8_RevI.SLDPRT"
+  },
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 1841s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "recovered": [
+    {
+      "docKind": "part",
+      "originalBytes": 365339,
+      "originalModifiedMs": 1796107337972,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P01_01_Upper_case_RevJ_RevJ_FinalFit.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 114819,
+      "originalModifiedMs": 1796107338194,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P02_02_Lower_cover_RevJ_RevJ_Clear.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 1047271,
+      "originalModifiedMs": 1796107337607,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P03_03_Carrier_RevD_JST_XA_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 63111,
+      "originalModifiedMs": 1796107337212,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P04_04_WeAct_envelope_USB_two_ports_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 111449,
+      "originalModifiedMs": 1796107337713,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 48516,
+      "originalModifiedMs": 1796107337807,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 138374,
+      "originalModifiedMs": 1796107338078,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P07_07_Tact_3bit_35x14_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 71781,
+      "originalModifiedMs": 1796107333968,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P08_09_Button_cradle_RevD_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P08_09_Button_cradle_RevD_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 1972754,
+      "originalModifiedMs": 1796107333161,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P09_10_Relay_FC65_cooler_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 318574,
+      "originalModifiedMs": 1796107332577,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 317308,
+      "originalModifiedMs": 1796107333894,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 315309,
+      "originalModifiedMs": 1796107332466,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 84636,
+      "originalModifiedMs": 1796107333321,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P13_12_Cable_1_D5_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P13_12_Cable_1_D5_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 92920,
+      "originalModifiedMs": 1796107333246,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P14_12_Cable_2_D5_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P14_12_Cable_2_D5_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 67540,
+      "originalModifiedMs": 1796107332355,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P15_12_Cable_3_D5_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P15_12_Cable_3_D5_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 108268,
+      "originalModifiedMs": 1796107334047,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 80347,
+      "originalModifiedMs": 1796107332280,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 139755,
+      "originalModifiedMs": 1796107333411,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 255224,
+      "originalModifiedMs": 1796107333506,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 77695,
+      "originalModifiedMs": 1796107332209,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 77305,
+      "originalModifiedMs": 1796107332117,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 1435406,
+      "originalModifiedMs": 1796107333791,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P22_16_XT90_pair_Detailed_RevH_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 74222,
+      "originalModifiedMs": 1796107331961,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P35_20_Button_screw_M2_1_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P35_20_Button_screw_M2_1_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 73936,
+      "originalModifiedMs": 1796107331044,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P36_20_Button_screw_M2_2_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P36_20_Button_screw_M2_2_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 80670,
+      "originalModifiedMs": 1796107331800,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P37_21_J4_Mating_XAP_8_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 65040,
+      "originalModifiedMs": 1796107330617,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P38_21_J5_Mating_XAP_3_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P38_21_J5_Mating_XAP_3_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 62358,
+      "originalModifiedMs": 1796107331124,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P39_21_J6_Mating_XAP_3_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P39_21_J6_Mating_XAP_3_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 67558,
+      "originalModifiedMs": 1796107331881,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P40_21_J7_Mating_XAP_4_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P40_21_J7_Mating_XAP_4_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 189266,
+      "originalModifiedMs": 1796107330972,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P41_22_TPS54560_58V_to_5V_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P41_22_TPS54560_58V_to_5V_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 64261,
+      "originalModifiedMs": 1796107330852,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 61908,
+      "originalModifiedMs": 1796107330778,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 64377,
+      "originalModifiedMs": 1796107332039,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P44_25_RT1_MF72_5D13_5ohm_5A_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 68698,
+      "originalModifiedMs": 1796107329761,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 68933,
+      "originalModifiedMs": 1796107329614,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 61893,
+      "originalModifiedMs": 1796107329539,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 97411,
+      "originalModifiedMs": 1796107330536,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT01_PROBE_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_EXT01_PROBE_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 79061,
+      "originalModifiedMs": 1796107329689,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT02_THERMAL_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_EXT02_THERMAL_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 56013,
+      "originalModifiedMs": 1796107329924,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 99057,
+      "originalModifiedMs": 1796107330159,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H01_POWER_IN_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H01_POWER_IN_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 124522,
+      "originalModifiedMs": 1796107330699,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H02_58V_BRANCH_RevJ_Clear.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 127338,
+      "originalModifiedMs": 1796107329463,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H03_DCDC_INPUT_RevJ_Clear.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 123395,
+      "originalModifiedMs": 1796107329850,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H04_5V_CARRIER_RevJ_FinalFit.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 102027,
+      "originalModifiedMs": 1796107329380,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H05_HEATER_OUT_RevJ.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H05_HEATER_OUT_RevJ.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 144278,
+      "originalModifiedMs": 1796107329305,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 167016,
+      "originalModifiedMs": 1796107329216,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H07_SENSOR_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H07_SENSOR_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 114780,
+      "originalModifiedMs": 1796107330081,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H08_KEYS_RevJ_FinalFit.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 149683,
+      "originalModifiedMs": 1796107329136,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\WIRE_H09_RELAY_CTRL_RevJ.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "WIRE_H09_RELAY_CTRL_RevJ.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 49820,
+      "originalModifiedMs": 1796107330002,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 84903,
+      "originalModifiedMs": 1796107328653,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    },
+    {
+      "docKind": "part",
+      "originalBytes": 85050,
+      "originalModifiedMs": 1796107328730,
+      "path": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\RevJ_Native_Work_20261201\\05_SOLIDWORKS\\Parts\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+      "preserved": true,
+      "recoveryBytes": null,
+      "recoveryPath": null,
+      "recoverySignatureOk": null,
+      "title": "P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+      "wasDirty": false,
+      "wasPathless": false
+    }
+  ],
+  "recoveryDir": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\recovery\\20261201-070312",
+  "remaining": [],
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "stoppedBy": null,
+  "stoppedByDialog": null,
+  "success": true,
+  "timeoutSeconds": 600,
+  "userPresence": {
+    "basis": "no sign of the user: SOLIDWORKS is not in the foreground with recent input, and no document appeared that the bridge did not open",
+    "foregroundIsSolidworks": true,
+    "foregroundWindow": {
+      "className": "Afx:0000000140000000:8:0000000000010003:0000000000000000:00000000000306A9",
+      "hwnd": 68198,
+      "pid": 20716,
+      "title": "SOLIDWORKS Premium 2022 SP5.0 - [JK_BMS_RevJ_Wired.SLDASM [Read-only]]"
+    },
+    "foreignDocuments": {
+      "count": 0,
+      "listTruncated": false,
+      "rule": "a document is the bridge's only if a bridge verb opened or created it; every other open document is the user's",
+      "titles": []
+    },
+    "idleThresholdSecs": 120,
+    "measurementUnreadable": false,
+    "present": false,
+    "processCreatedAt": 1796106076,
+    "processId": 20716,
+    "secondsSinceLastInput": 452,
+    "takenOverByUser": false,
+    "takenOverEarlier": false
+  },
+  "windowEtiquette": "background"
+}

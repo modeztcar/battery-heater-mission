@@ -1,0 +1,10 @@
+{
+  "standard": "DIN912 / ISO4762",
+  "thread": "M2x0.4",
+  "length_under_head_mm": 5,
+  "head_diameter_mm": 3.8,
+  "head_height_mm": 2,
+  "hex_key_mm": 1.5,
+  "quantity": 8,
+  "reason": "Fasten edge clamps and reach ESP32-retainer screws behind the carrier PCB"
+}

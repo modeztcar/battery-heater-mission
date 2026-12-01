@@ -1,0 +1,42 @@
+{
+  "_hint": "Saved in place. errors/warnings are SOLIDWORKS' own save codes — 0 means clean. This is the step that makes a swx_props_set permanent, which is why saving a document the bridge did not create needs confirm:true and a reason. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.4 %), 3.4 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.2 GB (30 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bridgeCreatedDocument": true,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem1-1796106742000.SLDASM",
+    "title": "Assem1-1796106742000.SLDASM",
+    "type": "assembly"
+  },
+  "document": "Assem1-1796106742000.SLDASM",
+  "durationMs": 7710,
+  "error": "",
+  "errors": 0,
+  "memoryPressure": {
+    "commitAvailableMb": 3527,
+    "commitUsedPercent": 85.4,
+    "largestHolders": "msedgewebview2.exe 2.2 GB (30 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2284
+  },
+  "output": "{\"_hint\":\"Saved in place. errors/warnings are SOLIDWORKS' own save codes — 0 means clean. This is the step that makes a swx_props_set permanent, which is why saving a document the bridge did not create needs confirm:true and a reason. MEMORY CRITICAL: 20.1 GB of 23.6 GB committed (85.4 %), 3.4 GB available. SOLIDWORKS holds 2.2 GB (its session budget is 6.0 GB). Largest holders: msedgewebview2.exe 2.2 GB (30 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes). Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bridgeCreatedDocument\":true,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem1-1796106742000.SLDASM\",\"title\":\"Assem1-1796106742000.SLDASM\",\"type\":\"assembly\"},\"document\":\"Assem1-1796106742000.SLDASM\",\"errors\":0,\"memoryPressure\":{\"commitAvailableMb\":3527,\"commitUsedPercent\":85.4,\"largestHolders\":\"msedgewebview2.exe 2.2 GB (30 processes), SLDWORKS.exe 2.2 GB, chrome.exe 1.1 GB (29 processes), Spotify.exe 0.9 GB (7 processes), Mattermost.exe 0.4 GB (10 processes)\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2284},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 224s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"saved\":true,\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":120,\"warnings\":0}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 224s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "saved": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 120,
+  "warnings": 0
+}

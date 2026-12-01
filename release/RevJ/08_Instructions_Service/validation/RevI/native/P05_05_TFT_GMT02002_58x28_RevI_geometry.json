@@ -1,0 +1,384 @@
+{
+  "_hint": "GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.0 GB of 24.6 GB committed (97.7 %), 0.6 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (17 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": [
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          23.015,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          21.415,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        22.215,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[6]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 4869.704,
+      "bbox": {
+        "maxMm": [
+          68.93,
+          41.125,
+          24.1
+        ],
+        "minMm": [
+          6.93,
+          3.875,
+          22.9
+        ]
+      },
+      "centerOfMassMm": [
+        37.973,
+        22.5,
+        23.5
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 17,
+      "isSolid": true,
+      "massKg": 0.0027436157545716513,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[1]",
+      "sizeMm": {
+        "x": 62.0,
+        "y": 37.25,
+        "z": 1.2
+      },
+      "visible": true,
+      "volumeMm3": 2743.616
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 4185.4,
+      "bbox": {
+        "maxMm": [
+          63.93,
+          40.75,
+          26.3
+        ],
+        "minMm": [
+          11.93,
+          4.25,
+          24.1
+        ]
+      },
+      "centerOfMassMm": [
+        37.93,
+        22.5,
+        25.2
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 6,
+      "isSolid": true,
+      "massKg": 0.0041756000000000015,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[2]",
+      "sizeMm": {
+        "x": 52.0,
+        "y": 36.5,
+        "z": 2.2
+      },
+      "visible": true,
+      "volumeMm3": 4175.6
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          30.635,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          29.035,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        29.835,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[9]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          17.935,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          16.335,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        17.135,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[4]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          25.555,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          23.955,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        24.755,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[7]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          20.475,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          18.875,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        19.675,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[5]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          28.095,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          26.495,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        27.295,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[8]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    },
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 3.204,
+      "bbox": {
+        "maxMm": [
+          10.53,
+          15.395,
+          22.9
+        ],
+        "minMm": [
+          8.93,
+          13.795,
+          22.875
+        ]
+      },
+      "centerOfMassMm": [
+        9.73,
+        14.595,
+        22.888
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 4,
+      "isSolid": true,
+      "massKg": 3.7699111843078585e-08,
+      "name": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[3]",
+      "sizeMm": {
+        "x": 1.6,
+        "y": 1.6,
+        "z": 0.025
+      },
+      "visible": true,
+      "volumeMm3": 0.038
+    }
+  ],
+  "bodyCount": 9,
+  "doc": {
+    "config": "Default",
+    "dirty": true,
+    "path": "",
+    "title": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step.SLDPRT",
+    "type": "part"
+  },
+  "documentName": "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step.SLDPRT",
+  "durationMs": 1261,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 575,
+    "commitUsedPercent": 97.7,
+    "largestHolders": "SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (17 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 3232
+  },
+  "output": "{\"_hint\":\"GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 24.0 GB of 24.6 GB committed (97.7 %), 0.6 GB available. SOLIDWORKS holds 3.2 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (17 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":[{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,23.015,22.9],\"minMm\":[8.93,21.415,22.875]},\"centerOfMassMm\":[9.73,22.215,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[6]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":4869.704,\"bbox\":{\"maxMm\":[68.93,41.125,24.1],\"minMm\":[6.93,3.875,22.9]},\"centerOfMassMm\":[37.973,22.5,23.5],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":17,\"isSolid\":true,\"massKg\":0.0027436157545716513,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[1]\",\"sizeMm\":{\"x\":62.0,\"y\":37.25,\"z\":1.2},\"visible\":true,\"volumeMm3\":2743.616},{\"appearanceRgb\":[202,209,238],\"areaMm2\":4185.4,\"bbox\":{\"maxMm\":[63.93,40.75,26.3],\"minMm\":[11.93,4.25,24.1]},\"centerOfMassMm\":[37.93,22.5,25.2],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":6,\"isSolid\":true,\"massKg\":0.0041756000000000015,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[2]\",\"sizeMm\":{\"x\":52.0,\"y\":36.5,\"z\":2.2},\"visible\":true,\"volumeMm3\":4175.6},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,30.635,22.9],\"minMm\":[8.93,29.035,22.875]},\"centerOfMassMm\":[9.73,29.835,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[9]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,17.935,22.9],\"minMm\":[8.93,16.335,22.875]},\"centerOfMassMm\":[9.73,17.135,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[4]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,25.555,22.9],\"minMm\":[8.93,23.955,22.875]},\"centerOfMassMm\":[9.73,24.755,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[7]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,20.475,22.9],\"minMm\":[8.93,18.875,22.875]},\"centerOfMassMm\":[9.73,19.675,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[5]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,28.095,22.9],\"minMm\":[8.93,26.495,22.875]},\"centerOfMassMm\":[9.73,27.295,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[8]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038},{\"appearanceRgb\":[202,209,238],\"areaMm2\":3.204,\"bbox\":{\"maxMm\":[10.53,15.395,22.9],\"minMm\":[8.93,13.795,22.875]},\"centerOfMassMm\":[9.73,14.595,22.888],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":4,\"isSolid\":true,\"massKg\":3.7699111843078585e-8,\"name\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step<1>[3]\",\"sizeMm\":{\"x\":1.6,\"y\":1.6,\"z\":0.025},\"visible\":true,\"volumeMm3\":0.038}],\"bodyCount\":9,\"doc\":{\"config\":\"Default\",\"dirty\":true,\"path\":\"\",\"title\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step.SLDPRT\",\"type\":\"part\"},\"documentName\":\"P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.step.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":575,\"commitUsedPercent\":97.7,\"largestHolders\":\"SLDWORKS.exe 3.2 GB, msedgewebview2.exe 2.8 GB (43 processes), Spotify.exe 1.1 GB (7 processes), chrome.exe 1.0 GB (17 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":3232},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4679s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":\"mm\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 8 LOAD_ADDIN line(s) and no startup activity for 4679s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": "mm"
+}

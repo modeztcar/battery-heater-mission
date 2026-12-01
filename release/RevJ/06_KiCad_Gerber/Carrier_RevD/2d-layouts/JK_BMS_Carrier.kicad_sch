@@ -1,0 +1,573 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5) (paper "A3") (title_block (title "JK BMS / WeAct ESP32-C5-A carrier") (date "2026-10-24") (rev "C") (company "JLCPCB / 2 layers / 1.6 mm FR4 / 1 oz")) (lib_symbols (symbol "Carrier:WeAct_H1" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 24.13 0) (effects (font (size 1.27 1.27))))(property "Value" "WeAct_H1" (at 0 -24.13 0) (effects (font (size 1.27 1.27))))(symbol "WeAct_H1_0_1" (rectangle (start -15.24 21.59) (end 15.24 -21.59) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "WeAct_H1_1_1" (pin power_out line (at -20.32 19.05 0) (length 5.08) (name "3V3" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 16.51 0) (length 5.08) (name "EN" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 13.97 0) (length 5.08) (name "GPIO2" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 11.43 0) (length 5.08) (name "GPIO3" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin input line (at -20.32 8.89 0) (length 5.08) (name "GPIO0" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin bidirectional line (at -20.32 6.350000000000001 0) (length 5.08) (name "GPIO1" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 3.8100000000000005 0) (length 5.08) (name "GPIO6" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 1.2699999999999996 0) (length 5.08) (name "GPIO7" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 -1.2699999999999996 0) (length 5.08) (name "GPIO8" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin input line (at -20.32 -3.8099999999999987 0) (length 5.08) (name "GPIO9" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 -6.349999999999998 0) (length 5.08) (name "GPIO10" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -8.89 0) (length 5.08) (name "GPIO26" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -11.43 0) (length 5.08) (name "GPIO25" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))(pin power_in line (at -20.32 -13.970000000000002 0) (length 5.08) (name "5V" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -16.51 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -19.05 0) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:WeAct_H3" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 24.13 0) (effects (font (size 1.27 1.27))))(property "Value" "WeAct_H3" (at 0 -24.13 0) (effects (font (size 1.27 1.27))))(symbol "WeAct_H3_0_1" (rectangle (start -15.24 21.59) (end 15.24 -21.59) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "WeAct_H3_1_1" (pin passive line (at -20.32 19.05 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 16.51 0) (length 5.08) (name "TX0" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 13.97 0) (length 5.08) (name "RX0" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 11.43 0) (length 5.08) (name "GPIO24" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin input line (at -20.32 8.89 0) (length 5.08) (name "GPIO23" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 6.350000000000001 0) (length 5.08) (name "NC_GPIO15" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 3.8100000000000005 0) (length 5.08) (name "GPIO27" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 1.2699999999999996 0) (length 5.08) (name "GPIO4" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))(pin output line (at -20.32 -1.2699999999999996 0) (length 5.08) (name "GPIO5" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -3.8099999999999987 0) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -6.349999999999998 0) (length 5.08) (name "GPIO28" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -8.89 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -11.43 0) (length 5.08) (name "GPIO14_USB_DP" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -13.970000000000002 0) (length 5.08) (name "GPIO13_USB_DM" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -16.51 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -19.05 0) (length 5.08) (name "NC" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:Power_In" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 6.35 0) (effects (font (size 1.27 1.27))))(property "Value" "Power_In" (at 0 -6.35 0) (effects (font (size 1.27 1.27))))(symbol "Power_In_0_1" (rectangle (start -15.24 3.81) (end 15.24 -3.81) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "Power_In_1_1" (pin power_out line (at -20.32 1.27 0) (length 5.08) (name "+5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin power_out line (at -20.32 -1.27 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:TFT" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 13.969999999999999 0) (effects (font (size 1.27 1.27))))(property "Value" "TFT" (at 0 -13.969999999999999 0) (effects (font (size 1.27 1.27))))(symbol "TFT_0_1" (rectangle (start -15.24 11.43) (end 15.24 -11.43) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "TFT_1_1" (pin passive line (at -20.32 8.89 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 6.3500000000000005 0) (length 5.08) (name "VCC_3V3" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 3.8100000000000005 0) (length 5.08) (name "SCL_SCK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 1.2700000000000005 0) (length 5.08) (name "SDA_MOSI" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -1.2699999999999996 0) (length 5.08) (name "RST" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -3.8099999999999987 0) (length 5.08) (name "DC" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -6.35 0) (length 5.08) (name "CS" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -8.89 0) (length 5.08) (name "NC8" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:Sensor" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))(property "Value" "Sensor" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))(symbol "Sensor_0_1" (rectangle (start -15.24 5.08) (end 15.24 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "Sensor_1_1" (pin passive line (at -20.32 2.54 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 0.0 0) (length 5.08) (name "DQ" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "VDD_3V3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:Relay" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 7.62 0) (effects (font (size 1.27 1.27))))(property "Value" "Relay" (at 0 -7.62 0) (effects (font (size 1.27 1.27))))(symbol "Relay_0_1" (rectangle (start -15.24 5.08) (end 15.24 -5.08) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "Relay_1_1" (pin passive line (at -20.32 2.54 0) (length 5.08) (name "DC+_5V" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 0.0 0) (length 5.08) (name "DC-_GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -2.54 0) (length 5.08) (name "IN_3V3" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:Buttons" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "J" (at 0 8.89 0) (effects (font (size 1.27 1.27))))(property "Value" "Buttons" (at 0 -8.89 0) (effects (font (size 1.27 1.27))))(symbol "Buttons_0_1" (rectangle (start -15.24 6.35) (end 15.24 -6.35) (stroke (width 0.254) (type default)) (fill (type background))))(symbol "Buttons_1_1" (pin passive line (at -20.32 3.81 0) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 1.27 0) (length 5.08) (name "UP_GPIO0" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -1.27 0) (length 5.08) (name "DOWN_GPIO9" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin passive line (at -20.32 -3.81 0) (length 5.08) (name "OK_GPIO23" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))))(symbol "Carrier:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Carrier:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Carrier:Schottky"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Schottky"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Schottky diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "diode Schottky"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Schottky_0_1"
+			(polyline
+				(pts
+					(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Schottky_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Carrier:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Carrier:MountingHole" (pin_names (offset 0.508)) (in_bom yes) (on_board yes) (property "Reference" "H" (at 0 6.35 0) (effects (font (size 1.27 1.27))))(property "Value" "MountingHole" (at 0 -6.35 0) (effects (font (size 1.27 1.27))))(symbol "MountingHole_0_1" (circle (center 0 0) (radius 2.54) (stroke (width 0.254) (type default)) (fill (type none))))))(symbol (lib_id "Carrier:WeAct_H1") (at 64.77 85.09 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 3b77beae-1e94-5dad-8335-664d198ef225)(property "Reference" "J1" (at 64.77 58.42 0) (effects (font (size 1.27 1.27))))(property "Value" "WeAct H1 / LEFT" (at 64.77 60.96 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:PinSocket_1x16_P2.54mm_Vertical" (at 64.77 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 64.77 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Top view, antenna up. Physical header numbers from manufacturer schematic." (at 64.77 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid f324843e-fcb8-4bd9-b7d7-d18e823d8705))(pin "2" (uuid 052c0520-ee5d-4f58-b4a7-8c953f427da2))(pin "3" (uuid 5b9094c0-5954-4c54-87dd-3d1c91b85126))(pin "4" (uuid 4ef84492-e73d-4dda-b2d5-5f668d2b2898))(pin "5" (uuid b1076d52-a901-45c0-96e8-9934dcc58245))(pin "6" (uuid a4ac7733-994b-40c2-843f-27443981809b))(pin "7" (uuid 3001dca5-087e-4739-9406-cd32c7a2eb38))(pin "8" (uuid a232c6a7-e0c7-4f65-8f7d-aa9f5aba5530))(pin "9" (uuid e250f775-56fe-496a-9b52-6d2a2428ac93))(pin "10" (uuid b167718f-b657-4fc7-9d64-20ebe2fd1a17))(pin "11" (uuid fefaf21b-3a40-4577-9bbe-4bd6ec5b3de3))(pin "12" (uuid 178bcf19-9da0-4003-b11a-c7703df9b946))(pin "13" (uuid 9a4cfd71-32ea-4213-940c-4126f5b10aac))(pin "14" (uuid 3f6240e6-ce15-4c6b-9fc9-d64ad4dce747))(pin "15" (uuid 11a2aaa9-b184-4081-86ca-4c092d7b5bca))(pin "16" (uuid cbbf741f-2f56-4522-8fb0-295c0b2cec1e))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J1") (unit 1)))))(wire (pts (xy 44.449999999999996 66.04) (xy 41.91 66.04)) (stroke (width 0) (type default)) (uuid dbcbf56d-0535-4538-b92a-3d62c9ad2883))(label "+3V3" (at 41.91 66.04 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 74292f9d-c112-4fcb-87ac-cbbb599dd1ca))(no_connect (at 44.449999999999996 68.58) (uuid 572cc4c1-baa1-47ec-b91b-26d2b95588e6))(no_connect (at 44.449999999999996 71.12) (uuid d6ec9e01-edf9-4ecc-b5e4-3f29928a5c67))(no_connect (at 44.449999999999996 73.66) (uuid 5714e5be-bf9c-4486-a719-b5e61f0af674))(wire (pts (xy 44.449999999999996 76.2) (xy 41.91 76.2)) (stroke (width 0) (type default)) (uuid 02d7fcf7-9095-4634-a07d-cbad872ff32c))(label "BTN_UP" (at 41.91 76.2 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f6d8062f-a3f3-4792-9d12-86106153b054))(wire (pts (xy 44.449999999999996 78.74000000000001) (xy 41.91 78.74)) (stroke (width 0) (type default)) (uuid 9384e124-545b-4326-b9da-af2b0b22ba3f))(label "ONEWIRE" (at 41.91 78.74 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 6275c738-cea2-4e07-a368-9d500239e6be))(wire (pts (xy 44.449999999999996 81.28) (xy 41.91 81.28)) (stroke (width 0) (type default)) (uuid 580aa296-72d4-4b10-8f1f-942f7d0188c7))(label "SCK_MCU" (at 41.91 81.28 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 6d02ddbb-1c30-4aae-89ea-6c59a616d9ab))(no_connect (at 44.449999999999996 83.82000000000001) (uuid 24dee174-0959-4617-8594-087893d02d8b))(wire (pts (xy 44.449999999999996 86.36) (xy 41.91 86.36)) (stroke (width 0) (type default)) (uuid 99dbe2fc-3603-46c9-85d0-3ec8df297cca))(label "MOSI_MCU" (at 41.91 86.36 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a1872cf6-3353-456c-bdcf-bb3157a577e8))(wire (pts (xy 44.449999999999996 88.9) (xy 41.91 88.9)) (stroke (width 0) (type default)) (uuid dde1c33f-ac11-48d1-b5b4-e79ee2806cc4))(label "BTN_DOWN" (at 41.91 88.9 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a4d2ee1e-1fb3-44db-80fd-1c9454395c5e))(wire (pts (xy 44.449999999999996 91.44) (xy 41.91 91.44)) (stroke (width 0) (type default)) (uuid eefde336-8758-449c-acec-8e70e46c407c))(label "TFT_CS" (at 41.91 91.44 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c1b9150a-3a06-4159-85b4-c6fc243c5168))(no_connect (at 44.449999999999996 93.98) (uuid dafc6917-31d3-434f-a908-5b1dacdec9ad))(no_connect (at 44.449999999999996 96.52000000000001) (uuid 6b3a9825-0a4e-45da-b72c-455cb1833b1b))(wire (pts (xy 44.449999999999996 99.06) (xy 41.91 99.06)) (stroke (width 0) (type default)) (uuid f2a7b0ae-fdc0-42e8-a4c3-e655748f783d))(label "+5V_WEACT" (at 41.91 99.06 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 4b160925-8dc1-4721-8629-f6d793e839cd))(wire (pts (xy 44.449999999999996 101.60000000000001) (xy 41.91 101.6)) (stroke (width 0) (type default)) (uuid b3200cf0-66f2-410e-9317-8a3927624caa))(label "GND" (at 41.91 101.6 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c607563b-4500-43a0-8d71-c295f86bff7a))(no_connect (at 44.449999999999996 104.14) (uuid d630811e-0ae3-44b5-a624-5ebd6731fc28))(symbol (lib_id "Carrier:WeAct_H3") (at 139.7 85.09 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid c674138d-bf8b-5a81-8261-3b6d684ddf2e)(property "Reference" "J2" (at 139.7 58.42 0) (effects (font (size 1.27 1.27))))(property "Value" "WeAct H3 / RIGHT" (at 139.7 60.96 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:PinSocket_1x16_P2.54mm_Vertical" (at 139.7 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 139.7 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "GPIO13/14 USB and GPIO11/12 UART are not routed on carrier." (at 139.7 85.09 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 832803cc-b5c1-49a5-8d94-4ce477d6a812))(pin "2" (uuid c82d390a-1760-4c7f-ad66-49c81599b120))(pin "3" (uuid 96ecb26e-2f4c-408b-b460-4ed77f002c75))(pin "4" (uuid 784f2512-fedc-4f24-8ca7-12782873637f))(pin "5" (uuid b5ada206-51d1-4dfd-92ca-7096bb9387ef))(pin "6" (uuid ef3bbf4c-7037-410c-9da9-a85cc2d08c36))(pin "7" (uuid f4dbfd26-b94e-45bb-866f-3c1dae03e02d))(pin "8" (uuid a6950970-e3e3-4277-89e2-3c83c78aeac6))(pin "9" (uuid 4f6ef2de-9895-4f9e-a7bd-793ffd8bee95))(pin "10" (uuid 9f647d95-66a2-4930-b301-402f18a89957))(pin "11" (uuid 6de00a05-0066-439f-aceb-7e8dfebea2ac))(pin "12" (uuid 97452e9e-8928-46e9-afd4-39212ed6bef2))(pin "13" (uuid 0ed41bbb-4fb0-4c0b-ad19-b0975421f3e2))(pin "14" (uuid c15a26b7-f3c8-48a3-bf29-2031098436d2))(pin "15" (uuid fae5bb48-10ab-46f2-9b94-3f372b19e41e))(pin "16" (uuid 30226121-e0a6-4de5-adbc-babf42b3218b))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J2") (unit 1)))))(wire (pts (xy 119.38 66.04) (xy 116.84 66.04)) (stroke (width 0) (type default)) (uuid 5cbc7580-377f-4faa-9f8b-98f7a3b2b9e9))(label "GND" (at 116.84 66.04 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1fc6d067-972d-458d-8ac0-4ada4f85d2a0))(no_connect (at 119.38 68.58) (uuid 6d9d64e3-b67c-47a0-83bb-6cecb8cbd023))(no_connect (at 119.38 71.12) (uuid 78936f60-4a68-401b-ab17-cbfd716be81b))(wire (pts (xy 119.38 73.66) (xy 116.84 73.66)) (stroke (width 0) (type default)) (uuid c6a5e195-36fb-4105-99a2-0114e6c4553b))(label "RELAY_IN" (at 116.84 73.66 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid bd1745c4-a0bb-415c-a4f4-cd2e32efb507))(wire (pts (xy 119.38 76.2) (xy 116.84 76.2)) (stroke (width 0) (type default)) (uuid 2a619a10-f8e9-441d-8d5f-08a69267b1d3))(label "BTN_OK" (at 116.84 76.2 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c1650562-cf93-471c-8d04-9787a652af68))(no_connect (at 119.38 78.74000000000001) (uuid d743c18d-26e8-4162-b49f-e410935b0592))(no_connect (at 119.38 81.28) (uuid bf64fc61-fe80-41c8-b83d-f7dc57bb9f5e))(wire (pts (xy 119.38 83.82000000000001) (xy 116.84 83.82)) (stroke (width 0) (type default)) (uuid b939c2fe-01d0-480b-a5a7-6e57f2deef14))(label "TFT_DC" (at 116.84 83.82 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2dfd65f4-a11e-414f-926b-fa4cdd4f0e2b))(wire (pts (xy 119.38 86.36) (xy 116.84 86.36)) (stroke (width 0) (type default)) (uuid 38727989-ddd4-4a6c-845d-ed9a80d33134))(label "TFT_RST" (at 116.84 86.36 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 57646ff8-0881-4988-a3b2-2d7db22e7286))(no_connect (at 119.38 88.9) (uuid 9e6bb67c-cda2-4d29-a82b-c556b10563d9))(no_connect (at 119.38 91.44) (uuid ff739603-b1e6-460d-a492-1ac1bed0ce93))(wire (pts (xy 119.38 93.98) (xy 116.84 93.98)) (stroke (width 0) (type default)) (uuid 12e405ba-ea45-49b6-b395-3a8184076ef7))(label "GND" (at 116.84 93.98 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid d34e9b8e-c4e8-4021-babc-cd895665ffbd))(no_connect (at 119.38 96.52000000000001) (uuid 2fe8ec63-0a93-4fe4-a6e6-9383876bbb45))(no_connect (at 119.38 99.06) (uuid cf5c61ee-1ccc-4ae7-99f1-4eddee2400c2))(wire (pts (xy 119.38 101.60000000000001) (xy 116.84 101.6)) (stroke (width 0) (type default)) (uuid 686fc192-faf3-4f96-b4f2-fe75757cbb7b))(label "GND" (at 116.84 101.6 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b0110059-4dba-4aca-9b47-3e48593524fd))(no_connect (at 119.38 104.14) (uuid 8212a395-3a4b-4cc9-bff4-b4bbd528733f))(symbol (lib_id "Carrier:Power_In") (at 340.36 54.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 0fd7fb28-0b4b-5bec-866f-a58a4eb34669)(property "Reference" "J3" (at 340.36 45.72 0) (effects (font (size 1.27 1.27))))(property "Value" "5V FROM EXTERNAL DC/DC" (at 340.36 48.26 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal" (at 340.36 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 340.36 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Regulated 5 V only. Battery 58 V and TPS54560 remain external." (at 340.36 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 743eaea6-8bc9-4d26-81c0-2ff399718f7d))(pin "2" (uuid 06dfc686-32b1-47d5-a7e7-a958ce2db348))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J3") (unit 1)))))(wire (pts (xy 320.04 53.339999999999996) (xy 317.5 53.34)) (stroke (width 0) (type default)) (uuid ddba4d12-c2e1-46b3-98b6-68ee20433bdb))(label "+5V_IN" (at 317.5 53.34 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 92a075d1-6d87-4f96-8e1c-1cc1940e4cf1))(wire (pts (xy 320.04 55.88) (xy 317.5 55.88)) (stroke (width 0) (type default)) (uuid 497bed99-c05f-4e55-995d-120d28a5964b))(label "GND" (at 317.5 55.88 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2f7b64d5-d6f8-4cc0-93a7-de89f74c4fd9))(symbol (lib_id "Carrier:TFT") (at 240.03 64.77 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid b4101439-6d9c-5ddf-8609-caa73768367f)(property "Reference" "J4" (at 240.03 48.26 0) (effects (font (size 1.27 1.27))))(property "Value" "GMT020-02-7P" (at 240.03 50.8 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical" (at 240.03 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 240.03 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "8-pin JST XA side; pin 8 reserved, not connected. Display mechanical mounting not included." (at 240.03 64.77 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 45438d41-f199-4d9d-a8de-857d86b290db))(pin "2" (uuid 581c4804-d840-446a-b7c2-4c1cddd91371))(pin "3" (uuid 808dd23b-d6b2-4e85-9dc5-89106f75bd4a))(pin "4" (uuid c1f2a8eb-b622-41d6-af60-8ae6741b5c03))(pin "5" (uuid a09a5e0c-8add-4a0f-b4f0-c542c3500733))(pin "6" (uuid c333a857-ea42-47a2-8610-b190ab060707))(pin "7" (uuid 0bbbb453-8230-4f39-85f2-ef8cbfd1f6ee))(pin "8" (uuid 8439fe32-0bc5-46ce-834e-7894a6dac724))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J4") (unit 1)))))(wire (pts (xy 219.71 55.879999999999995) (xy 217.17 55.88)) (stroke (width 0) (type default)) (uuid d7fff931-2fb1-4118-a073-933ae5bbde18))(label "GND" (at 217.17 55.88 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 85169bc2-714a-419c-bb3f-fc8571295e0c))(wire (pts (xy 219.71 58.419999999999995) (xy 217.17 58.42)) (stroke (width 0) (type default)) (uuid 96236ccf-dad6-459c-abac-ba58b1e1097e))(label "+3V3" (at 217.17 58.42 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1677becb-5922-4666-89b2-e6d1853e9f2b))(wire (pts (xy 219.71 60.959999999999994) (xy 217.17 60.96)) (stroke (width 0) (type default)) (uuid b4829378-44a0-4851-9f68-c64f73fdb18b))(label "TFT_SCK" (at 217.17 60.96 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 7d69ae42-0307-4430-a544-701d78cd5374))(wire (pts (xy 219.71 63.49999999999999) (xy 217.17 63.5)) (stroke (width 0) (type default)) (uuid e5ce95c6-d971-4e74-979d-b5f3c9ffee3b))(label "TFT_MOSI" (at 217.17 63.5 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a05efa19-4026-4b0b-b953-67a0c3a0f6a1))(wire (pts (xy 219.71 66.03999999999999) (xy 217.17 66.04)) (stroke (width 0) (type default)) (uuid 40c88724-fdf7-4a52-9315-f6882767c054))(label "TFT_RST" (at 217.17 66.04 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 5f0dccd8-b3b3-40bb-b79a-0d4f6f4e4ee0))(wire (pts (xy 219.71 68.58) (xy 217.17 68.58)) (stroke (width 0) (type default)) (uuid 48226df0-6d07-4859-8427-444cbf5c7da4))(label "TFT_DC" (at 217.17 68.58 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid fff97b38-8f43-4aa9-b942-d6f05c8c406f))(wire (pts (xy 219.71 71.11999999999999) (xy 217.17 71.12)) (stroke (width 0) (type default)) (uuid 67ebd5c7-51e5-4897-abf2-a204e7ca5dc8))(label "TFT_CS" (at 217.17 71.12 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e39cf010-1479-4b7a-a77f-3055bfc03151))(no_connect (at 219.71 73.66) (uuid b40f334e-eb00-4c7c-8740-5b3f38e7fd61))(symbol (lib_id "Carrier:Sensor") (at 240.03 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid bc0fe9f5-d147-57ea-a202-540055727223)(property "Reference" "J5" (at 240.03 114.3 0) (effects (font (size 1.27 1.27))))(property "Value" "DS18B20 EXTERNAL" (at 240.03 116.83999999999999 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical" (at 240.03 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 240.03 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Three-wire sensor. Add 100 nF at remote sensor VDD/GND." (at 240.03 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 06cd3b02-0c92-4efc-b0e3-635d17a935ec))(pin "2" (uuid 6fbdf447-346a-4442-b71e-3f62b87fa191))(pin "3" (uuid 9d43822a-15c3-4b46-83ea-037b9a30eed8))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J5") (unit 1)))))(wire (pts (xy 219.71 121.91999999999999) (xy 217.17 121.92)) (stroke (width 0) (type default)) (uuid 8d36c265-db9d-4bc1-ae6c-d271b92babe4))(label "GND" (at 217.17 121.92 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 98fd8be4-3a3a-4da0-858c-24296d9bf3ed))(wire (pts (xy 219.71 124.46) (xy 217.17 124.46)) (stroke (width 0) (type default)) (uuid 39c8cfe8-1221-473b-873d-7ccab4f67f0f))(label "ONEWIRE" (at 217.17 124.46 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid a555331f-1bd5-466d-b2e5-29df25693359))(wire (pts (xy 219.71 127.0) (xy 217.17 127.0)) (stroke (width 0) (type default)) (uuid 544d1d9e-25d9-4623-abf5-f24a2eca495c))(label "+3V3" (at 217.17 127.0 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1c3a2204-2d9b-4241-910a-0e293fb3d418))(symbol (lib_id "Carrier:Relay") (at 350.52 134.62 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid a4a186cd-5cca-515e-9a97-ce84ef096f70)(property "Reference" "J6" (at 350.52 124.46 0) (effects (font (size 1.27 1.27))))(property "Value" "RELAY / SET TRIGGER H" (at 350.52 126.99999999999999 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical" (at 350.52 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 350.52 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "5 V relay module, set high-level trigger. IN connects directly to GPIO24 (3.3 V), as tested by user. No heater current on carrier." (at 350.52 134.62 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 566da835-3686-4107-acd6-47313e9dcc4d))(pin "2" (uuid a21e63f5-274a-4c68-b793-0a5ca0ccafba))(pin "3" (uuid b50b6edf-3daf-48c8-818a-350dbb06e5f2))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J6") (unit 1)))))(wire (pts (xy 330.2 132.08) (xy 327.66 132.08)) (stroke (width 0) (type default)) (uuid bdcb3f11-893b-40b2-ad49-6ae93002168b))(label "+5V_IN" (at 327.66 132.08 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1fbe3d52-7250-4cda-9f5c-4cfc03ac665e))(wire (pts (xy 330.2 134.62) (xy 327.66 134.62)) (stroke (width 0) (type default)) (uuid f4e317eb-41d0-47fc-85b6-101afb405870))(label "GND" (at 327.66 134.62 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 45aa2709-b004-4e7c-9da9-697cd90018fc))(wire (pts (xy 330.2 137.16) (xy 327.66 137.16)) (stroke (width 0) (type default)) (uuid de044134-b9b8-4139-8fe9-99c3f3069f5e))(label "RELAY_IN" (at 327.66 137.16 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 352a5ff1-8ec4-4442-ac4d-1aadcba9e254))(symbol (lib_id "Carrier:Buttons") (at 100.33 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid cc40a56e-30ef-5630-bc4e-ba7856adfdbe)(property "Reference" "J7" (at 100.33 203.2 0) (effects (font (size 1.27 1.27))))(property "Value" "PANEL BUTTONS" (at 100.33 205.74 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical" (at 100.33 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 100.33 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "External button PCB. Active-low switches to GND; firmware internal pull-ups." (at 100.33 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 39ff3a0a-4f59-4d89-8310-983d221c8743))(pin "2" (uuid de0692b0-b4c3-4124-b285-63a65df39e41))(pin "3" (uuid e0b03876-b73b-41f0-b3a6-8c5c146902ba))(pin "4" (uuid 77ab59f4-f9b7-4c61-b224-f22f51d0cfb5))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "J7") (unit 1)))))(wire (pts (xy 80.00999999999999 210.82) (xy 77.47 210.82)) (stroke (width 0) (type default)) (uuid e5d476e1-e8d6-43ec-88b1-d1e0e2f85581))(label "GND" (at 77.47 210.82 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 1dcc856d-5689-4bf5-84d8-aad4bc76446f))(wire (pts (xy 80.00999999999999 213.35999999999999) (xy 77.47 213.36)) (stroke (width 0) (type default)) (uuid 6287b99c-3483-40be-973b-7609f46b3089))(label "BTN_UP" (at 77.47 213.36 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid b8870cdc-1c49-4432-95e7-eeac60a67447))(wire (pts (xy 80.00999999999999 215.9) (xy 77.47 215.9)) (stroke (width 0) (type default)) (uuid 2491e8e3-45ab-4cff-9b29-3979288c7140))(label "BTN_DOWN" (at 77.47 215.9 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 08f021ec-f0d4-42fd-a13b-e14138558862))(wire (pts (xy 80.00999999999999 218.44) (xy 77.47 218.44)) (stroke (width 0) (type default)) (uuid 817b5ab4-6ca5-4eec-9163-d552300f1f58))(label "BTN_OK" (at 77.47 218.44 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid e84dafb9-06a6-40f7-9548-207264fa0f10))(symbol (lib_id "Carrier:R") (at 185.42 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid d997502a-a69a-5b0f-a5a0-a4639b747f45)(property "Reference" "R1" (at 193.42 120.46 0) (effects (font (size 1.27 1.27))))(property "Value" "4.7k" (at 195.42 124.46 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:R_0805_2012Metric" (at 185.42 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 185.42 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 185.42 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid b44d5eb9-7440-409b-885c-ec795b6f73b9))(pin "2" (uuid d317e64e-39fa-4d96-b9fe-a2b3a3f7d793))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "R1") (unit 1)))))(wire (pts (xy 185.42 120.64999999999999) (xy 185.42 118.11)) (stroke (width 0) (type default)) (uuid e23c659e-3bdf-4346-b8d2-31cc0c081904))(label "+3V3" (at 185.42 118.11 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 689220dc-db9b-497c-9c91-134e1e9c8411))(wire (pts (xy 185.42 128.26999999999998) (xy 185.42 130.81)) (stroke (width 0) (type default)) (uuid 53b30b99-1e02-4231-9dd5-302a1247eea7))(label "ONEWIRE" (at 185.42 130.81 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 918a3dcb-7ba6-4a5d-8704-3cc59283cebf))(symbol (lib_id "Carrier:R") (at 299.72 124.46 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 79b0a7bd-67c2-5ba8-9c52-0c6106b20127)(property "Reference" "R2" (at 307.72 120.46 0) (effects (font (size 1.27 1.27))))(property "Value" "10k" (at 309.72 124.46 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:R_0805_2012Metric" (at 299.72 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 299.72 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 299.72 124.46 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 9f39bb0b-ddb5-46f8-811f-3ea1c96906fc))(pin "2" (uuid 923b64ed-a5d5-4f87-a353-a4bd53765e73))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "R2") (unit 1)))))(wire (pts (xy 299.72 120.64999999999999) (xy 299.72 118.11)) (stroke (width 0) (type default)) (uuid 88837852-ecf9-4b74-8680-9011c15c130e))(label "RELAY_IN" (at 299.72 118.11 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 65fd6af5-0dd9-48be-8693-da18ccbc5eec))(wire (pts (xy 299.72 128.26999999999998) (xy 299.72 130.81)) (stroke (width 0) (type default)) (uuid d3a3ff7a-57df-4220-9aa5-5403baf4c16d))(label "GND" (at 299.72 130.81 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 2da2a221-172f-455e-bd6d-b9e6abf83d6f))(symbol (lib_id "Carrier:R") (at 185.42 59.69 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 09ae727f-5896-59de-bb80-723e02d23c9e)(property "Reference" "R4" (at 193.42 55.69 0) (effects (font (size 1.27 1.27))))(property "Value" "33R" (at 195.42 59.69 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:R_0805_2012Metric" (at 185.42 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 185.42 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 185.42 59.69 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid ceda4fcb-b12e-4e87-bd6e-5b8f0f3826aa))(pin "2" (uuid 39ef81e0-9602-4629-8f2e-3ec4af617a44))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "R4") (unit 1)))))(wire (pts (xy 185.42 55.879999999999995) (xy 185.42 53.34)) (stroke (width 0) (type default)) (uuid d17ee48f-0b0d-4a73-8335-473cfda96012))(label "SCK_MCU" (at 185.42 53.34 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid cb19b966-d215-454f-a7a5-560cffa376b5))(wire (pts (xy 185.42 63.5) (xy 185.42 66.04)) (stroke (width 0) (type default)) (uuid 988c9534-b7bf-4c3e-b4f4-e8fee737c412))(label "TFT_SCK" (at 185.42 66.04 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid cce892d8-49f5-4de6-a173-0604b613643f))(symbol (lib_id "Carrier:R") (at 185.42 90.17 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 4a8a45d7-ff9d-5ca0-a950-3f83731fdbad)(property "Reference" "R5" (at 193.42 86.17 0) (effects (font (size 1.27 1.27))))(property "Value" "33R" (at 195.42 90.17 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:R_0805_2012Metric" (at 185.42 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 185.42 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 185.42 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 1984eed8-81d0-476c-b206-36a1763feea7))(pin "2" (uuid 5d9f31a9-acfe-4a38-a6d8-2f538b9691d8))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "R5") (unit 1)))))(wire (pts (xy 185.42 86.36) (xy 185.42 83.82)) (stroke (width 0) (type default)) (uuid 562f73ce-c451-4d72-a856-5cd11c9b49c0))(label "MOSI_MCU" (at 185.42 83.82 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 3dafc00c-6d3b-49e3-b07d-22fc35d854ee))(wire (pts (xy 185.42 93.98) (xy 185.42 96.52)) (stroke (width 0) (type default)) (uuid f3fd09c3-40a2-461c-a33a-b42196fe6779))(label "TFT_MOSI" (at 185.42 96.52 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f2155cc0-c944-4074-9b2f-1244ce542e94))(symbol (lib_id "Carrier:C") (at 379.73 95.25 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 26100236-97c2-5a50-b14e-ab0ce07c01a5)(property "Reference" "C1" (at 387.73 91.25 0) (effects (font (size 1.27 1.27))))(property "Value" "10uF 16V X7R" (at 389.73 95.25 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:C_0805_2012Metric" (at 379.73 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 379.73 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 379.73 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid fe88bbaf-3eca-4d14-bab8-6ba68333f8f0))(pin "2" (uuid ce6a68f3-1a42-46b5-ae04-4f9c21e44c04))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "C1") (unit 1)))))(wire (pts (xy 379.73 91.44) (xy 379.73 88.9)) (stroke (width 0) (type default)) (uuid 6a9e8ce1-f086-4780-a94d-a0900cbec5b1))(label "+5V_WEACT" (at 379.73 88.9 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8daa0fc1-120a-4ccc-8c8c-69e9d902429c))(wire (pts (xy 379.73 99.06) (xy 379.73 101.6)) (stroke (width 0) (type default)) (uuid a59f5bdd-dca9-4f4a-af00-b0c0595fb198))(label "GND" (at 379.73 101.6 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 87332fe5-fac9-4e97-baf1-92ca02b8a02e))(symbol (lib_id "Carrier:C") (at 240.03 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 344460d8-923e-517f-aa0c-f4c2b087bb65)(property "Reference" "C2" (at 248.03 161.1 0) (effects (font (size 1.27 1.27))))(property "Value" "100nF 16V X7R" (at 250.03 165.1 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:C_0805_2012Metric" (at 240.03 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 240.03 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 240.03 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid ee57562a-b71f-497b-b64b-0983ec485669))(pin "2" (uuid 2d3a611c-fa53-42df-acf6-c6afcd888d52))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "C2") (unit 1)))))(wire (pts (xy 240.03 161.29) (xy 240.03 158.75)) (stroke (width 0) (type default)) (uuid 5916b1d2-1bba-4e6d-a4ee-24ae5fe86ac6))(label "+3V3" (at 240.03 158.75 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 626eaf47-d354-41ff-8cc8-5f5a66e263a9))(wire (pts (xy 240.03 168.91) (xy 240.03 171.45)) (stroke (width 0) (type default)) (uuid 9eb7c489-1e3a-4d86-a6c9-05c64c2dac28))(label "GND" (at 240.03 171.45 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 73cd1d55-bf0b-495b-90a1-62a9f9263d77))(symbol (lib_id "Carrier:C") (at 379.73 165.1 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 1f38a854-050e-5aaf-8089-99a98aa5d313)(property "Reference" "C3" (at 387.73 161.1 0) (effects (font (size 1.27 1.27))))(property "Value" "10uF 10V X7R" (at 389.73 165.1 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:C_0805_2012Metric" (at 379.73 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 379.73 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 379.73 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 43c2d8f4-4fa8-4dab-8638-60bdf7fc24c1))(pin "2" (uuid 5eb2c5cf-fa4d-4b4d-9022-0d9e3d28a93b))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "C3") (unit 1)))))(wire (pts (xy 379.73 161.29) (xy 379.73 158.75)) (stroke (width 0) (type default)) (uuid b93a4bed-2055-4cb8-b0ad-07aafc74bfb3))(label "+3V3" (at 379.73 158.75 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid aab99bb3-399c-489f-9d82-e75e10a5d23f))(wire (pts (xy 379.73 168.91) (xy 379.73 171.45)) (stroke (width 0) (type default)) (uuid c4d0dfe1-839f-44ae-9164-6f42ed81fb1f))(label "GND" (at 379.73 171.45 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid c7955e5b-67d7-4f0b-a23b-633720dbc8dc))(symbol (lib_id "Carrier:Schottky") (at 340.36 90.17 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid 4dacdf4c-6141-5505-9b29-2f39e07ff60d)(property "Reference" "D1" (at 340.36 85.09 0) (effects (font (size 1.27 1.27))))(property "Value" "SS14 / SMA" (at 340.36 95.25 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:D_SMA" (at 340.36 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 340.36 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "Blocks reverse feed into external DC/DC when USB is connected. Voltage drop must be checked at peak load." (at 340.36 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid e07fdfd8-e98b-4ed8-bce7-0e8e64f7da33))(pin "2" (uuid 50004239-8e86-4dd9-a89f-491245939698))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "D1") (unit 1)))))(wire (pts (xy 336.55 90.17) (xy 334.01 90.17)) (stroke (width 0) (type default)) (uuid 282d6267-70d4-48ca-bcf3-706edc9399c3))(label "+5V_WEACT" (at 334.01 90.17 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 641d3de5-6fca-405e-8d95-a348c090e454))(wire (pts (xy 344.17 90.17) (xy 346.71 90.17)) (stroke (width 0) (type default)) (uuid edce9161-a82c-4977-8f0a-b938d809e6a1))(label "+5V_IN" (at 346.71 90.17 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 23a24ba3-ce38-49b5-9cb4-13a64480b672))(symbol (lib_id "Carrier:PWR_FLAG") (at 379.73 54.61 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid 62cef52f-2e97-5fa2-b01b-93ed7b0268c6)(property "Reference" "#FLG01" (at 387.73 50.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Value" "PWR_FLAG" (at 389.73 54.61 0) (effects (font (size 1.27 1.27))))(property "Footprint" "" (at 379.73 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 379.73 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "External 5 V after D1 supplies WeAct header." (at 379.73 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))(pin "1" (uuid 9fa3e868-f18a-4ea0-8a99-8c31a0d48aa2))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "#FLG01") (unit 1)))))(wire (pts (xy 379.73 54.61) (xy 379.73 57.15)) (stroke (width 0) (type default)) (uuid 0b64ad06-017c-4541-a5c3-05ef91be5f9a))(label "+5V_WEACT" (at 379.73 57.15 0) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 90fee041-99ab-4794-9a2d-8cc2a3d61a45))(symbol (lib_id "Carrier:MountingHole") (at 287.02 214.63 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 470e5a90-522d-5a8b-8703-81bf7165e717)(property "Reference" "H1" (at 287.02 205.73999999999998 0) (effects (font (size 1.27 1.27))))(property "Value" "M3" (at 287.02 208.28 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:MountingHole_3.2mm_M3" (at 287.02 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 287.02 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 287.02 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "H1") (unit 1)))))(symbol (lib_id "Carrier:MountingHole") (at 308.61 214.63 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid 2d306a4b-8aca-5d2a-8099-54df4c307bec)(property "Reference" "H2" (at 308.61 205.73999999999998 0) (effects (font (size 1.27 1.27))))(property "Value" "M3" (at 308.61 208.28 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:MountingHole_3.2mm_M3" (at 308.61 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 308.61 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 308.61 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "H2") (unit 1)))))(symbol (lib_id "Carrier:MountingHole") (at 331.47 214.63 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid cf6d83d8-a80a-50cf-975a-8614aac197e4)(property "Reference" "H3" (at 331.47 205.73999999999998 0) (effects (font (size 1.27 1.27))))(property "Value" "M3" (at 331.47 208.28 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:MountingHole_3.2mm_M3" (at 331.47 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 331.47 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 331.47 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "H3") (unit 1)))))(symbol (lib_id "Carrier:MountingHole") (at 353.06 214.63 0) (unit 1) (in_bom no) (on_board yes) (dnp no) (uuid aca1f352-4784-5ee8-9e3b-a285a0a690c1)(property "Reference" "H4" (at 353.06 205.73999999999998 0) (effects (font (size 1.27 1.27))))(property "Value" "M3" (at 353.06 208.28 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Carrier:MountingHole_3.2mm_M3" (at 353.06 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Datasheet" "" (at 353.06 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(property "Description" "" (at 353.06 214.63 0) (effects (font (size 1.27 1.27)) (hide yes)))(instances (project "JK_BMS_Carrier" (path "/ef826409-1cc2-53d5-b6a0-4a6f54ffa6a5" (reference "H4") (unit 1)))))(text "5 V CARRIER ONLY. External 58 V battery, thermistor, TPS54560 and heater relay are not on this PCB." (at 20 20 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid b392c430-f8ce-4598-9d6d-346060fb98d5))(text "WeAct H1/H3 numbered top-to-bottom, component side, antenna at top. Two 1x16 female sockets; spacing 22.86 mm." (at 20 26 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid efb28b0a-0804-4a03-b845-df98d7ed33b4))(text "J1/J2 include module GPIO directions for ERC. Pins marked NC are intentionally not connected on this carrier." (at 20 140 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 5ca1cb84-dede-424b-8187-90be99ad4dcd))(text "Native USB: GPIO13/14. UART bridge: GPIO11/12. Built-in WS2812: GPIO27. Do not wire external loads to these pins." (at 20 146 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid eaa09ac2-46a2-4484-b00e-bfdc1e4c31d0))(text "D1 isolates the external 5 V output from USB backfeed. Check WeAct rail at peak Wi-Fi/display load." (at 20 156 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid f578e8b3-9ab6-4bc3-a5ec-0c77d6b01fcb))(text "Relay connector uses raw external 5 V; USB alone does not power the external relay module." (at 20 162 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 12fb80f0-6526-4766-8d9e-737d60a1aec7))(text "Relay IN: direct GPIO24, 3.3 V. Module trigger tested by user; keep RELAY_ACTIVE_HIGH=true." (at 20 170 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 7ce0e242-2250-4724-bcbc-260ee5adc863))(text "R2: 10k pull-down on relay IN for reset. Module must not drive 5 V into GPIO24. Shared ground." (at 20 176 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9fbc7fcf-e4d6-403c-abfd-6785145a51eb))(text "Display connector pin order matches GMT020-02-7P. Keep cable short (prefer <= 100 mm)." (at 20 240 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 65857951-bbbd-49a2-a9fc-0ee711e448b2))(text "DS18B20: no parasitic power. Fit additional 100 nF at remote sensor; probe wire colours are not standardized." (at 20 246 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid c968fb6e-d2d9-44be-8d79-e7de8d214f82))(text "Physical validation required: no unintended relay activation at boot/reset/USB/external-power transitions." (at 20 252 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid 9554b5f0-0306-44c5-bbf8-b2274cdf61b3))(text "Heater contact voltage/current rating and independent thermal fuse belong to the external power circuit." (at 20 258 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid e414f724-5488-4ec3-a73c-7942c82e572a)))

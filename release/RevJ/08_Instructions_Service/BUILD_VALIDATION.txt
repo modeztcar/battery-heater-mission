@@ -1,0 +1,1 @@
+Актуальні результати RevJ — validation/RevJ/release_summary.json та ../00_Viewer/validation/package_acceptance.json. Історичні каталоги попередніх ревізій не є перевірками RevJ.

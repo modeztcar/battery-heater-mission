@@ -1,0 +1,12 @@
+{
+  "durationMs": 15674,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "NATIVE_STAGING_SHA256_VERIFIED 217\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 195
+}

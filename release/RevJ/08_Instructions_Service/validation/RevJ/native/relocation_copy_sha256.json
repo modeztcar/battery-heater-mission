@@ -1,0 +1,12 @@
+{
+  "durationMs": 9576,
+  "exitCode": 0,
+  "ok": true,
+  "schemaVersion": 1,
+  "status": "ok",
+  "stderr": "",
+  "stdout": "RELOCATION_151_SHA256_VERIFIED\r\n",
+  "success": true,
+  "timedOut": false,
+  "timeoutSeconds": 195
+}

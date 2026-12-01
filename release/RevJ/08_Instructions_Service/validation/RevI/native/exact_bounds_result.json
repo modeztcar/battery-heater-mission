@@ -1,0 +1,254 @@
+﻿[
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       17.530043,
+                       7.2,
+                       26.3,
+                       58.330042999999996,
+                       37.8,
+                       26.4
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P11_11_PG7_2_D12_reference_RevI_RevI.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       149.86008628271,
+                       37.25,
+                       5.8003047461560007,
+                       179.86008628271,
+                       53.75,
+                       23.120812821844
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P10_11_PG7_1_D12_reference_RevI_RevI.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       149.86008628271,
+                       20.75,
+                       5.8003047461560007,
+                       179.86008628271,
+                       37.250000000000007,
+                       23.120812821844
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+        "Bodies":  9,
+        "Bounds":  [
+                       6.930043,
+                       3.875,
+                       22.875,
+                       68.930043,
+                       41.125,
+                       26.3
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P12_11_PG7_3_D12_reference_RevI_RevI.SLDPRT",
+        "Bodies":  5,
+        "Bounds":  [
+                       -24,
+                       42.749999999999993,
+                       6.839745962156,
+                       6,
+                       59.25,
+                       24.160254037844
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       149.86008628271,
+                       58.462967424,
+                       2.0000000000000004,
+                       158.36008628271,
+                       62.962967424,
+                       6.5
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       144.76008628,
+                       54.712967424000006,
+                       0.91,
+                       156.36008628000002,
+                       66.712967424,
+                       28.09
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       139.76008628,
+                       58.612967424000004,
+                       8.8,
+                       155.66008628,
+                       62.812967424,
+                       20.200000000000003
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       149.86008628271,
+                       58.462967424,
+                       22.500000000000004,
+                       158.36008628271,
+                       62.962967424,
+                       27
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P48_29_TPS54560_tray_Lplus0p5_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       77.45,
+                       3.7,
+                       3.5,
+                       120.55000000000001,
+                       26.3,
+                       6.3
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       155.99954553127,
+                       59.834041735136061,
+                       9.9500000000000011,
+                       246,
+                       100.95,
+                       11.85
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\WIRE_EXT02_THERMAL_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       155.99406853178064,
+                       59.836301202153052,
+                       12.9,
+                       246,
+                       96.949999999999989,
+                       19.04999333759622
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.930043,
+                       34.499999999999993,
+                       21.3,
+                       10.930043000000001,
+                       38.5,
+                       27.900000000000002
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       11.930043,
+                       4.5,
+                       28.45,
+                       63.930043000000005,
+                       40.5,
+                       30.450000000000003
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\WIRE_H06_TFT_RevI_PinRow2p8.SLDPRT",
+        "Bodies":  7,
+        "Bounds":  [
+                       9.2448859935123053,
+                       14.148488790310614,
+                       17.793758320917533,
+                       27.303973647867455,
+                       30.193941900478187,
+                       23.392200361257473
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.930043,
+                       6.5000000000000009,
+                       21.3,
+                       10.930043000000001,
+                       10.5,
+                       27.900000000000002
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\WIRE_H05_HEATER_OUT_RevI.SLDPRT",
+        "Bodies":  2,
+        "Bounds":  [
+                       124.50254680881596,
+                       45.328308096748906,
+                       6.706863085307015,
+                       140.60476240335166,
+                       65.75610512892959,
+                       19.006824659235637
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       64.930043,
+                       6.5000000000000009,
+                       21.3,
+                       68.930043,
+                       10.5,
+                       27.900000000000002
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       64.930043,
+                       34.499999999999993,
+                       21.3,
+                       68.930043,
+                       38.5,
+                       27.900000000000002
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P02_02_Lower_cover_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       6.3233750069E-05,
+                       -0.2495019142,
+                       -2.5,
+                       155.86002304896,
+                       70.2495019142,
+                       4
+                   ]
+    },
+    {
+        "File":  "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevI_Offline_20261130\\05_SOLIDWORKS\\Parts\\P01_01_Upper_case_RevI_RevI.SLDPRT",
+        "Bodies":  1,
+        "Bounds":  [
+                       0,
+                       7.1054273576009987E-15,
+                       -3.5527136788009995E-15,
+                       155.86008628271,
+                       70,
+                       30.5
+                   ]
+    }
+]

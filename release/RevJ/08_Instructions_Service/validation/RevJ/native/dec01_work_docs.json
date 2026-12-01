@@ -1,0 +1,41 @@
+{
+  "_hint": "Pass any doc's `path` to the analysis verbs to target it without activating it — no window changes, nothing steals focus. `count` is authoritative (GetDocumentCount); if it is ever much larger than the list, run swx_close_import_temps.",
+  "_timeoutHint": "ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "active": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem1-1796106742000.SLDASM",
+    "title": "Assem1-1796106742000.SLDASM",
+    "type": "assembly"
+  },
+  "count": 1,
+  "docs": [
+    {
+      "config": "Default",
+      "dirty": false,
+      "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\Assem1-1796106742000.SLDASM",
+      "title": "Assem1-1796106742000.SLDASM",
+      "type": "assembly"
+    }
+  ],
+  "durationMs": 567,
+  "error": "",
+  "output": "{\"_hint\":\"Pass any doc's `path` to the analysis verbs to target it without activating it — no window changes, nothing steals focus. `count` is authoritative (GetDocumentCount); if it is ever much larger than the list, run swx_close_import_temps.\",\"_timeoutHint\":\"ab waits up to 120s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"active\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem1-1796106742000.SLDASM\",\"title\":\"Assem1-1796106742000.SLDASM\",\"type\":\"assembly\"},\"count\":1,\"docs\":[{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\Assem1-1796106742000.SLDASM\",\"title\":\"Assem1-1796106742000.SLDASM\",\"type\":\"assembly\"}],\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session's startup lines changed 53s ago (8 LOAD_ADDIN line(s)) and the log holds no 3DEXPERIENCE marker yet: a start in progress — held until the marker arrives or no startup line changes for 60s\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":120,\"truncated\":false}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session's startup lines changed 53s ago (8 LOAD_ADDIN line(s)) and the log holds no 3DEXPERIENCE marker yet: a start in progress — held until the marker arrives or no startup line changes for 60s"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 120,
+  "truncated": false
+}

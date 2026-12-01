@@ -1,0 +1,24 @@
+{
+  "revision": "RevJ",
+  "generatedDate": "2026-12-01",
+  "rows": 56,
+  "images": 56,
+  "sections": {
+    "Виготовлення": 7,
+    "Покупні компоненти": 37,
+    "Компоненти плати": 12
+  },
+  "files": [
+    {
+      "name": "JK_BMS_Закупівля_Україна_RevJ.xlsx",
+      "sha256": "b370bac9a8aa4ee5f22309e02b25904d28b3eaa946ce04647d140feb0d1a714e",
+      "bytes": 1614950
+    },
+    {
+      "name": "JK_BMS_Закупівля_Україна_RevJ.pdf",
+      "sha256": "b2c35453a8229c6adc781707124f050181961dca3fdd7152578c8191891410f5",
+      "bytes": 2284679
+    }
+  ],
+  "stock_note": "New listing checks 30.11.2026, inherited checks 27.11.2026. Confirm stock and MOQ before ordering."
+}

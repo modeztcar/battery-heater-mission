@@ -1,0 +1,80 @@
+{
+  "_hint": "GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 25.2 GB of 26.8 GB committed (93.8 %), 1.7 GB available. SOLIDWORKS holds 2.9 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.",
+  "_timeoutHint": "ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.",
+  "bodies": [
+    {
+      "appearanceRgb": [
+        202,
+        209,
+        238
+      ],
+      "areaMm2": 773.349,
+      "bbox": {
+        "maxMm": [
+          77.0,
+          67.2,
+          15.2
+        ],
+        "minMm": [
+          36.5,
+          51.5,
+          13.7
+        ]
+      },
+      "centerOfMassMm": [
+        56.865,
+        56.989,
+        14.355
+      ],
+      "densityKgM3": 1000.0,
+      "densitySource": "bodyMassProperty",
+      "faceCount": 20,
+      "isSolid": true,
+      "massKg": 0.0003364460186674691,
+      "name": "J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.step<1>",
+      "sizeMm": {
+        "x": 40.5,
+        "y": 15.7,
+        "z": 1.5
+      },
+      "visible": true,
+      "volumeMm3": 336.446
+    }
+  ],
+  "bodyCount": 1,
+  "doc": {
+    "config": "Default",
+    "dirty": false,
+    "path": "C:\\Users\\Admin\\AppData\\Local\\adom-solidworks-bridge\\exports\\scratch\\J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT",
+    "title": "J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT",
+    "type": "part"
+  },
+  "documentName": "J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT",
+  "durationMs": 312,
+  "error": "",
+  "memoryPressure": {
+    "commitAvailableMb": 1697,
+    "commitUsedPercent": 93.8,
+    "largestHolders": "SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB",
+    "pressure": "critical",
+    "solidworksPrivateMb": 2995
+  },
+  "output": "{\"_hint\":\"GEOMETRY READ-BACK in MILLIMETRES — what actually got built, per solid body: bounding box, size, volume, area, mass, face count. This is the verb that tells you a modeling script did what you meant. Parts only; for an assembly use swx_bom (what is in it) or swx_mass_properties (what it weighs). MEMORY CRITICAL: 25.2 GB of 26.8 GB committed (93.8 %), 1.7 GB available. SOLIDWORKS holds 2.9 GB (its session budget is 6.0 GB). Largest holders: SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB. Verbs that create or load geometry are refused until it recovers (low_commit_memory). A SOLIDWORKS session the bridge started, with no documents open, returns its memory with swx_stop {userAuthorized:true} then swx_start. NEVER close the user's applications; tell the user. See swx_status.memory and the solidworks-memory skill.\",\"_timeoutHint\":\"ab waits up to 180s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `swx_status` until it reports done.\",\"bodies\":[{\"appearanceRgb\":[202,209,238],\"areaMm2\":773.349,\"bbox\":{\"maxMm\":[77.0,67.2,15.2],\"minMm\":[36.5,51.5,13.7]},\"centerOfMassMm\":[56.865,56.989,14.355],\"densityKgM3\":1000.0,\"densitySource\":\"bodyMassProperty\",\"faceCount\":20,\"isSolid\":true,\"massKg\":0.0003364460186674691,\"name\":\"J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit.step<1>\",\"sizeMm\":{\"x\":40.5,\"y\":15.7,\"z\":1.5},\"visible\":true,\"volumeMm3\":336.446}],\"bodyCount\":1,\"doc\":{\"config\":\"Default\",\"dirty\":false,\"path\":\"C:\\\\Users\\\\Admin\\\\AppData\\\\Local\\\\adom-solidworks-bridge\\\\exports\\\\scratch\\\\J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT\",\"title\":\"J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT\",\"type\":\"part\"},\"documentName\":\"J_32_ESP32_removable_retainer_RevJ_RevJ_FinalFit-1796050395076.SLDPRT\",\"memoryPressure\":{\"commitAvailableMb\":1697,\"commitUsedPercent\":93.8,\"largestHolders\":\"SLDWORKS.exe 2.9 GB, msedgewebview2.exe 2.8 GB (43 processes), chrome.exe 1.8 GB (29 processes), Spotify.exe 1.2 GB (7 processes), bambu-studio.exe 0.8 GB\",\"pressure\":\"critical\",\"solidworksPrivateMb\":2995},\"readiness\":{\"basedOn\":[\"alreadyReadyThisSession\"],\"evaluatedAt\":\"gate\",\"readsAllowed\":true,\"ready\":true,\"running\":true,\"state\":\"ready\",\"why\":\"this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6803s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed\"},\"statusVerb\":\"swx_status\",\"success\":true,\"timeoutSeconds\":180,\"units\":\"mm\"}",
+  "readiness": {
+    "basedOn": [
+      "alreadyReadyThisSession"
+    ],
+    "evaluatedAt": "gate",
+    "readsAllowed": true,
+    "ready": true,
+    "running": true,
+    "state": "ready",
+    "why": "this session never loaded the platform add-in (swk3dcompassaddin.dll), so no marker is coming; 1 LOAD_ADDIN line(s) and no startup activity for 6803s (>= 60s): the add-in load phase is over — ready only if COM also says the start completed"
+  },
+  "schemaVersion": 1,
+  "status": "ok",
+  "statusVerb": "swx_status",
+  "success": true,
+  "timeoutSeconds": 180,
+  "units": "mm"
+}

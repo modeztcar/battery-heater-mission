@@ -1,0 +1,26 @@
+[
+  {
+    "part": "11_PG7_1_Standard12p5_RevJ",
+    "validBefore": false,
+    "validAfter": true,
+    "minTopologyToleranceMm": 1e-05,
+    "geometryVolumeDeltaMm3": 0.0,
+    "nativeGeometryUnchanged": true
+  },
+  {
+    "part": "11_PG7_2_Standard12p5_RevJ",
+    "validBefore": false,
+    "validAfter": true,
+    "minTopologyToleranceMm": 1e-05,
+    "geometryVolumeDeltaMm3": 0.0,
+    "nativeGeometryUnchanged": true
+  },
+  {
+    "part": "11_PG7_3_Standard12p5_RevJ",
+    "validBefore": false,
+    "validAfter": true,
+    "minTopologyToleranceMm": 1e-05,
+    "geometryVolumeDeltaMm3": 0.0,
+    "nativeGeometryUnchanged": true
+  }
+]

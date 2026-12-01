@@ -1,0 +1,134 @@
+[
+  {
+    "part": "10_Relay_FC65_cooler",
+    "intersection_mm3": 46.408824730522426
+  },
+  {
+    "part": "07_Tact_3bit_35x14",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "13a_Hollyland_Fuse_5x20",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "14_XT60E_M_male_contacts_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "12_Cable_1_D5",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "15_XT60_M2p5x6_4.25_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "04_WeAct_envelope_USB_two_ports",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "26_SP58_heatshrink_reference",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "28_CS1_100nF_near_probe",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "12_Cable_3_D5",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "03_Carrier_RevD_JST_XA",
+    "intersection_mm3": 26.44173369852706
+  },
+  {
+    "part": "24_SK1_KSD9700_NC_external",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "15_XT60_M2p5x6_24.75_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "11_PG7_2_D12_reference_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "25_RT1_MF72_5D13_5ohm_5A",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "09_Button_cradle_RevD",
+    "intersection_mm3": 14.682685279830228
+  },
+  {
+    "part": "16_XT90_pair_Detailed_RevH",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "05_TFT_GMT02002_58x28_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "11_PG7_3_D12_reference_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "21_J7_Mating_XAP_4",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "14_XT60E_M_Inside_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "13_KLS5-254-2_Holder",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "23_TS1_DS18B20_probe",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "12_Cable_2_D5",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "21_J6_Mating_XAP_3",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "21_J4_Mating_XAP_8",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "06_TFT_active_area_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "22_TPS54560_58V_to_5V",
+    "intersection_mm3": 0.6182123290913298
+  },
+  {
+    "part": "27_SPGND_heatshrink_reference",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "11_PG7_1_D12_reference_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "21_J5_Mating_XAP_3",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "30_Protective_glass_52x36x2_RevI",
+    "intersection_mm3": 0.0
+  },
+  {
+    "part": "32_ESP32_removable_retainer_RevJ",
+    "intersection_mm3": 0.0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "internal_wires": 28,
+  "cut_totals_mm_by_AWG": {
+    "20": 660,
+    "24": 370,
+    "26": 1085
+  },
+  "note": "RevJ, estimates with service loops; fit before cutting"
+}

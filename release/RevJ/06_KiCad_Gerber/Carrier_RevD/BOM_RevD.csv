@@ -1,0 +1,13 @@
+﻿Reference,Name,Quantity,MPN,Model
+"J1,J2","Гніздо 1×16, P2.54",2,1×16 female P2.54,mechanical/components/PinSocket_1x16_P2.54mm_Vertical/PinSocket_1x16_P2.54mm_Vertical.step
+J3,"Клемник 2 pin, P5.08",1,"MKDS-1,5-2-5.08",mechanical/components/TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal/TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal.step
+J4,"JST XA 8 pin, вертикальний P2.50",1,B08B-XASK-1,mechanical/components/JST_XA_B08B-XASK-1/JST_XA_B08B-XASK-1.step
+"J5,J6","JST XA 3 pin, вертикальний P2.50",2,B03B-XASK-1,mechanical/components/JST_XA_B03B-XASK-1/JST_XA_B03B-XASK-1.step
+J7,"JST XA 4 pin, вертикальний P2.50",1,B04B-XASK-1,mechanical/components/JST_XA_B04B-XASK-1/JST_XA_B04B-XASK-1.step
+R1,"Резистор4.7 кОм, 0805",1,4.7k 0805,mechanical/components/R_0805_2012Metric/R_0805_2012Metric.step
+R2,"Резистор10 кОм, 0805",1,10k 0805,mechanical/components/R_0805_2012Metric/R_0805_2012Metric.step
+"R4,R5","Резистор33 Ом, 0805",2,33R 0805,mechanical/components/R_0805_2012Metric/R_0805_2012Metric.step
+C1,"Конденсатор10 мкФ/16 V X7R, 0805",1,10uF 16V X7R 0805,mechanical/components/C_0805_2012Metric/C_0805_2012Metric.step
+C2,"Конденсатор100 нФ/16 V X7R, 0805",1,100nF 16V X7R 0805,mechanical/components/C_0805_2012Metric/C_0805_2012Metric.step
+C3,"Конденсатор10 мкФ/10 V X7R, 0805",1,10uF 10V X7R 0805,mechanical/components/C_0805_2012Metric/C_0805_2012Metric.step
+D1,"Діод Шотткі SS14, SMA",1,SS14,mechanical/components/D_SMA/D_SMA.step

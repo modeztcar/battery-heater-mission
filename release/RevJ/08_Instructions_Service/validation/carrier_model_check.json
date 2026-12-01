@@ -1,0 +1,852 @@
+{
+  "_hint": "Read-only file diagnostics: resolution, existence, format and geometry per model reference. renderVerified is always false here; the viewer frame from nextCheck is the render proof. Warnings carry a code and a hint; ok:true means every reference resolved to a real STEP/VRML with geometry.",
+  "_timeoutHint": "ab waits up to 130s for this verb before the request times out. If it's a long operation (cloud open / download / export), DON'T treat a timeout as failure — the work usually keeps running on the bridge. Poll `kicad_status` until it reports done.",
+  "_viewerHint": null,
+  "bindingsComplete": true,
+  "board": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/JK_BMS_Carrier_RevD.kicad_pcb",
+  "bridgeVersion": "1.1.9",
+  "checked": 19,
+  "counts": {
+    "footprints": 19,
+    "missingModel": 0,
+    "noModelExpected": 4,
+    "unresolvedModel": 0,
+    "warnings": 0,
+    "withModel": 15
+  },
+  "durationMs": 201,
+  "elapsedMs": 122,
+  "error": "",
+  "evidenceSource": "saved-board-file",
+  "footprintsWithModelByViewerClass": {
+    "smd": 8,
+    "throughHole": 7
+  },
+  "footprintsWithWarnings": [],
+  "mechanism": "file",
+  "modelBindings": [
+    {
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "itemId": "2aa24e6c-00a0-4bd6-be4d-f793e2b7bc33",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 330613,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 428,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J2"
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "itemId": "2f9d59f2-f272-41c5-ae60-5367dc2e6cc1",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 40592,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 28,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "R5"
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "itemId": "552d1926-a21f-44d2-8ba6-3b2249f868ae",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 40592,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 28,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "R4"
+    },
+    {
+      "footprint": "Carrier:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical",
+      "itemId": "5993f983-9a2a-4658-88c9-e4eee2324e52",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 70068,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 36,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J7"
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "itemId": "5e6f5cb0-3ddf-4670-824d-0a75dc17ace5",
+      "layer": "F.Cu",
+      "models": [],
+      "noModelExpected": true,
+      "reference": "H3"
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "itemId": "61bcff55-fa88-4344-a320-46bc2e777565",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 43618,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 30,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "C3"
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "itemId": "6fe9632b-c566-4d0b-adcb-b098cfad2e9f",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 40592,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 28,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "R2"
+    },
+    {
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "itemId": "738d6421-6d17-4ba2-8e3e-9e0735adacb0",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 63995,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 31,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J5"
+    },
+    {
+      "footprint": "Carrier:D_SMA",
+      "itemId": "76bd92e7-ebab-4569-95df-41a76bfdf8df",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 70794,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 43,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/D_SMA.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/D_SMA.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "D1"
+    },
+    {
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "itemId": "78b56930-dd9c-48b5-aac4-dd6d8049f4c0",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 330613,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 428,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J1"
+    },
+    {
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "itemId": "7f46a15e-2bd2-4e03-9dc5-444098dc7e55",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 63995,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 31,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J6"
+    },
+    {
+      "footprint": "Carrier:JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical",
+      "itemId": "8b96b5e7-c405-464f-8598-c7960a4e81df",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 94286,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 56,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J4"
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "itemId": "8bb11448-b5f4-4e08-bdc0-691e477d6d11",
+      "layer": "F.Cu",
+      "models": [],
+      "noModelExpected": true,
+      "reference": "H1"
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "itemId": "922f407a-d026-433a-b0c4-d44967c37e3b",
+      "layer": "F.Cu",
+      "models": [],
+      "noModelExpected": true,
+      "reference": "H2"
+    },
+    {
+      "footprint": "Carrier:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "itemId": "96262094-da2a-4eba-8e46-39577ac8ae12",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 70419,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 91,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "J3"
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "itemId": "b7b7e753-025c-49ec-93c3-ab49e26b14fd",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 40592,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 28,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/R_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "R1"
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "itemId": "d4af67b6-bed6-419c-8a3d-b4049983b6d9",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 43618,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 30,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "C2"
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "itemId": "e1b70165-16dc-4a9e-bec6-533936c59c06",
+      "layer": "F.Cu",
+      "models": [
+        {
+          "bytes": 43618,
+          "exists": true,
+          "format": "step",
+          "geometryHints": 30,
+          "hidden": false,
+          "offset": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "reference": "${KIPRJMOD}/../3d-models/C_0805_2012Metric.step",
+          "resolved": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step",
+          "rotate": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "terminated": true,
+          "warnings": []
+        }
+      ],
+      "noModelExpected": false,
+      "reference": "C1"
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "itemId": "fb858fca-6890-4ded-b712-53f038ae2215",
+      "layer": "F.Cu",
+      "models": [],
+      "noModelExpected": true,
+      "reference": "H4"
+    }
+  ],
+  "nextCheck": "kicad_show_3d_board and read the frame: bodies on every populated footprint are the proof.",
+  "ok": true,
+  "parts": [
+    {
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step"
+        }
+      ],
+      "name": "J2",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step"
+        }
+      ],
+      "name": "R5",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step"
+        }
+      ],
+      "name": "R4",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B04B-XASK-1_1x04_P2.50mm_Vertical.step"
+        }
+      ],
+      "name": "J7",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "issues": [],
+      "models": [],
+      "name": "H3",
+      "noModelExpected": true
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step"
+        }
+      ],
+      "name": "C3",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step"
+        }
+      ],
+      "name": "R2",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step"
+        }
+      ],
+      "name": "J5",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:D_SMA",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/D_SMA.step"
+        }
+      ],
+      "name": "D1",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:PinSocket_1x16_P2.54mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/PinSocket_1x16_P2.54mm_Vertical.step"
+        }
+      ],
+      "name": "J1",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B03B-XASK-1_1x03_P2.50mm_Vertical.step"
+        }
+      ],
+      "name": "J6",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/JST_XA_B08B-XASK-1_1x08_P2.50mm_Vertical.step"
+        }
+      ],
+      "name": "J4",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "issues": [],
+      "models": [],
+      "name": "H1",
+      "noModelExpected": true
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "issues": [],
+      "models": [],
+      "name": "H2",
+      "noModelExpected": true
+    },
+    {
+      "footprint": "Carrier:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal.step"
+        }
+      ],
+      "name": "J3",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:R_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/R_0805_2012Metric.step"
+        }
+      ],
+      "name": "R1",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step"
+        }
+      ],
+      "name": "C2",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:C_0805_2012Metric",
+      "issues": [],
+      "models": [
+        {
+          "found": true,
+          "hasGeometry": true,
+          "location": "file",
+          "path": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts/../3d-models/C_0805_2012Metric.step"
+        }
+      ],
+      "name": "C1",
+      "noModelExpected": false
+    },
+    {
+      "footprint": "Carrier:MountingHole_3.2mm_M3",
+      "issues": [],
+      "models": [],
+      "name": "H4",
+      "noModelExpected": true
+    }
+  ],
+  "projectDir": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts",
+  "renderVerified": false,
+  "schemaVersion": 1,
+  "searchDirs": [
+    "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_DS18B20_RevD_20261127/electronics/Carrier_RevD/2d-layouts",
+    "C:/Program Files/KiCad/10.0/share/kicad/3dmodels",
+    "C:/Users/Admin/Documents/KiCad/10.0/3rdparty"
+  ],
+  "status": "ok",
+  "statusVerb": "kicad_status",
+  "success": true,
+  "timeoutSeconds": 130,
+  "unsavedEditorStateIncluded": false,
+  "viewer": {
+    "flags": {
+      "dnp": false,
+      "notInPosFile": true,
+      "smd": true,
+      "throughHole": true,
+      "virtual": true
+    },
+    "known": true,
+    "settingsFile": "C:/Users/Admin/AppData/Roaming/kicad/10.0/3d_viewer.json"
+  }
+}

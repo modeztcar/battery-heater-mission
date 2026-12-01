@@ -1,0 +1,138 @@
+[
+  {
+    "id": "H08_KEYS-01",
+    "harness": "H08_KEYS",
+    "net": "GND",
+    "from": "J7.1",
+    "to": "SW1 / GND",
+    "color": "black",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 13.1,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        30.0,
+        53.5,
+        18.3
+      ],
+      [
+        35.38993880654761,
+        50.789506863306954,
+        20.834024243690656
+      ],
+      [
+        40.937,
+        48.0,
+        22.9
+      ]
+    ],
+    "route_geometry": "analytic arc, sag .25 mm"
+  },
+  {
+    "id": "H08_KEYS-02",
+    "harness": "H08_KEYS",
+    "net": "BTN_UP",
+    "from": "J7.2",
+    "to": "SW1 / BTN_UP",
+    "color": "green",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 12.3,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        27.5,
+        53.5,
+        18.3
+      ],
+      [
+        32.38638924997122,
+        50.79544723006524,
+        20.83171614965105
+      ],
+      [
+        37.437,
+        48.0,
+        22.9
+      ]
+    ],
+    "route_geometry": "analytic arc, sag .25 mm"
+  },
+  {
+    "id": "H08_KEYS-03",
+    "harness": "H08_KEYS",
+    "net": "BTN_DOWN",
+    "from": "J7.3",
+    "to": "SW1 / BTN_DOWN",
+    "color": "blue",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 11.5,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        25.0,
+        53.5,
+        18.3
+      ],
+      [
+        29.38302141480185,
+        50.80260514922119,
+        20.82896748622444
+      ],
+      [
+        33.937,
+        48.0,
+        22.9
+      ]
+    ],
+    "route_geometry": "analytic arc, sag .25 mm"
+  },
+  {
+    "id": "H08_KEYS-04",
+    "harness": "H08_KEYS",
+    "net": "BTN_OK",
+    "from": "J7.4",
+    "to": "SW1 / BTN_OK",
+    "color": "white",
+    "AWG": "26",
+    "outer_diameter_mm": 1.05,
+    "route_mm": 10.7,
+    "service_allowance_mm": 25,
+    "termination_allowance_total_mm": 10,
+    "cut_length_mm": 50,
+    "inside_case": true,
+    "cut_note": "Відрізати за орієнтиром після примірки",
+    "points_mm": [
+      [
+        22.5,
+        53.5,
+        18.3
+      ],
+      [
+        26.380127967112838,
+        50.811238022033436,
+        20.82569955352376
+      ],
+      [
+        30.436999999999998,
+        48.0,
+        22.9
+      ]
+    ],
+    "route_geometry": "analytic arc, sag .25 mm"
+  }
+]

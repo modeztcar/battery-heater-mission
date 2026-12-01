@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "a": "12_Cable_1_D5",
+      "b": "16_XT90_pair_Detailed_RevH",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "12_Cable_2_D5",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_2_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "19_Nut_4_M3_simplified",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "12_Cable_3_D5",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "03_Carrier_RevD_JST_XA",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_3_Detailed_RevH",
+      "b": "18_Screw_4_M3x12",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "14_XT60E_M_male_contacts",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "15_XT60_M2p5_4.25",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "02_Lower_cover_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "15_XT60_M2p5_24.75",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "14_XT60E_M_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_KLS5-254-2_Holder",
+      "b": "13a_Hollyland_Fuse_5x20",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "13_KLS5-254-2_Holder",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "12_Cable_2_D5",
+      "b": "16_XT90_pair_Detailed_RevH",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "12_Cable_1_D5",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "11_PG7_2_Detailed_RevH",
+      "intersection_mm3": 0,
+      "pass": true
+    },
+    {
+      "a": "11_PG7_1_Detailed_RevH",
+      "b": "01_Upper_case_RevD",
+      "intersection_mm3": 0,
+      "pass": true
+    }
+  ],
+  "newPartShapesValid": 10,
+  "negativeControlOldOverlapMm3": 198.85948962334814,
+  "XT90_SK1_intersection_mm3": 0.0,
+  "XT90_SK1_clearance_mm": 27.716220678383706,
+  "notes": [
+    "PG7 washer contact at wall and between adjacent washers is intentional nominal touching.",
+    "No physical fit test performed."
+  ]
+}
