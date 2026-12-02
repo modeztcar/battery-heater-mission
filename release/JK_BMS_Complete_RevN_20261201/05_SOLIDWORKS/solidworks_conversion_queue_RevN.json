@@ -1474,5 +1474,167 @@
   ],
   "expected_solids": 1,
   "existing_native_RevJ": false
+ },
+ {
+  "name": "N_21_J3_Mating_XHP_2_RevN",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_21_J3_Mating_XHP_2_RevN.step",
+  "native": "05_SOLIDWORKS/Parts/N_21_J3_Mating_XHP_2_RevN.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 228.3148379730012,
+  "expected_bounds_mm": [
+   54.255000000002,
+   16.095,
+   -0.9,
+   61.755000000002,
+   23.395,
+   4.8
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_21_J4_Mating_XHP_8_RevN",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_21_J4_Mating_XHP_8_RevN.step",
+  "native": "05_SOLIDWORKS/Parts/N_21_J4_Mating_XHP_8_RevN.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 717.6600679731221,
+  "expected_bounds_mm": [
+   6.1049999999999995,
+   13.244999999996,
+   -0.9,
+   28.405,
+   20.744999999996004,
+   4.8
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_21_J5_Mating_XHP_3_RevN",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_21_J5_Mating_XHP_3_RevN.step",
+  "native": "05_SOLIDWORKS/Parts/N_21_J5_Mating_XHP_3_RevN.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 308.9542513063041,
+  "expected_bounds_mm": [
+   6.605,
+   51.265,
+   -0.9,
+   16.405,
+   58.765,
+   4.8
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_21_J6_Mating_XHP_3_RevN",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_21_J6_Mating_XHP_3_RevN.step",
+  "native": "05_SOLIDWORKS/Parts/N_21_J6_Mating_XHP_3_RevN.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 308.954251306383,
+  "expected_bounds_mm": [
+   54.255000000004,
+   42.095,
+   -0.9,
+   61.755000000004,
+   51.895,
+   4.8
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "N_21_J7_Mating_XHP_4_RevN",
+  "source": "05_SOLIDWORKS/STEP_Sources/N_21_J7_Mating_XHP_4_RevN.step",
+  "native": "05_SOLIDWORKS/Parts/N_21_J7_Mating_XHP_4_RevN.SLDPRT",
+  "category": "placed_part",
+  "assembly": true,
+  "expected_volume_mm3": 390.6954146396384,
+  "expected_bounds_mm": [
+   18.105,
+   51.265,
+   -0.9,
+   30.405,
+   58.765,
+   4.8
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XHP-02",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-02.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XHP-02.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 228.31483797300115,
+  "expected_bounds_mm": [
+   -3.65,
+   -3.5527136788e-16,
+   -2.85,
+   3.65,
+   7.5,
+   2.85
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XHP-03",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-03.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XHP-03.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 308.95425130630423,
+  "expected_bounds_mm": [
+   -4.900000000000001,
+   0.0,
+   -2.85,
+   4.9,
+   7.5,
+   2.85
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XHP-04",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-04.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XHP-04.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 390.6954146396382,
+  "expected_bounds_mm": [
+   -6.150000000000001,
+   0.0,
+   -2.85,
+   6.150000000000001,
+   7.5,
+   2.85
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
+ },
+ {
+  "name": "LIB_JST_XHP-08",
+  "source": "05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-08.step",
+  "native": "05_SOLIDWORKS/Parts/LIB_JST_XHP-08.SLDPRT",
+  "category": "library_part",
+  "assembly": false,
+  "expected_volume_mm3": 717.6600679731222,
+  "expected_bounds_mm": [
+   -11.150000000000002,
+   -5.901586239565245e-15,
+   -2.85,
+   11.150000000000002,
+   7.5,
+   2.85
+  ],
+  "expected_solids": 1,
+  "existing_native_RevJ": false
  }
 ]

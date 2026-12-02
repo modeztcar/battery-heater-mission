@@ -6,7 +6,7 @@ Dim swApp As Object
 Sub main()
     Set swApp = Application.SldWorks
     Dim base As String: base = swApp.GetCurrentMacroPathFolder() & "\"
-    Dim q(87) As String
+    Dim q(96) As String
     q(0) = "P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8|1"
     q(1) = "P06_06_TFT_active_area_RevI_RevI|1"
     q(2) = "P07_07_Tact_3bit_35x14_RevI|1"
@@ -95,6 +95,15 @@ Sub main()
     q(85) = "LIB_JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal|0"
     q(86) = "LIB_JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal|0"
     q(87) = "LIB_JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal|0"
+    q(88) = "N_21_J3_Mating_XHP_2_RevO|1"
+    q(89) = "N_21_J4_Mating_XHP_8_RevO|1"
+    q(90) = "N_21_J5_Mating_XHP_3_RevO|1"
+    q(91) = "N_21_J6_Mating_XHP_3_RevO|1"
+    q(92) = "N_21_J7_Mating_XHP_4_RevO|1"
+    q(93) = "LIB_JST_XHP-02|0"
+    q(94) = "LIB_JST_XHP-03|0"
+    q(95) = "LIB_JST_XHP-04|0"
+    q(96) = "LIB_JST_XHP-08|0"
     Dim i As Integer, parts() As String, nm As String, errs As Long, warns As Long
     Dim doc As Object, imp As Object
     For i = 0 To UBound(q)

@@ -106,6 +106,25 @@ SOLIDWORKS-native (позначено). JST XH і герметик у закуп
   Прев'ю: `tools/revo_previews.py` → design/RevO/images. Закупівля + P45 (M3×6, mibox), P38a 6 шт.;
   ≈ 5 794 грн за відомими цінами. У переглядачі виправлено «AWGundefined» у списку дротів.
 
+## Роз'єми JST XH і вилки XHP у RevN та RevO, 2026-12-02
+
+- Закупівля P13–P20 мала 3D-моделі, назви й картинки серії XA (у P13 навіть клемник Phoenix MKDS, у P17a XAP-08).
+  Виправлено в `build_revn_release.fix_xh_rows`: P13–P16 → STEP S#B-XH-A плати RevF; P17–P19 → моделі XHP;
+  P20 (SXH-001T) без моделі. Описи вилок (куди, як вставляється, розміри) і картинки — рендери моделей XHP.
+  Ціни й суми без змін (RevN ≈ 5 777,10, RevO ≈ 5 794,10 грн).
+- `tools/revn_xhp_plugs.py [RevN|RevO]`: спрощені XHP-2/3/4/8 за каталогом JST XH (B = 2,5·(n−1)+4,8; 5,7 × 7,5 мм),
+  пази вирізано за моделлю S#B-XH-A. Вилка входить з відкритого боку роз'єму (протилежного виводам, 9,2 мм від них),
+  заходить на 4,7 мм і виступає на 2,8 мм (14,3 мм у зборі). Перетинів зі збіркою немає. Додано до STEP-збірки,
+  переглядача, `Component_Library` (XA прибрано), SOLIDWORKS STEP_Sources і каталогу.
+- `tools/build_carrier_print_mock.py [RevN|RevO]`: друкований макет плати RevF з об'ємами роз'ємів і вилок
+  (`05_Print_STL/Carrier_RevF_Print_Mock`), друк без підтримок.
+- `tools/render_part_images.py`, `tools/fix_revn_xh_procurement.py`: картинки закупівлі (VTK) і оновлення готового
+  пакета без повної перезбірки (закупівля, START_HERE, SHA256SUMS). На Linux PDF іде зі шрифтом DejaVu.
+- SOLIDWORKS (тільки на Windows-ПК власника, не в репозиторії): `JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/
+  Assembly_RevO_XHP_20261202/JK_BMS_RevO_XHP.SLDASM` = підзбірки A (48) + B (20), 68 деталей; SLDPRT у `Parts_RevO_20261202`.
+  STEP реле й джгутів для імпорту перепаковано в один продукт (інакше SOLIDWORKS питає шаблон збірки).
+- Не зроблено: Fix/mates у збірці SOLIDWORKS, interference check у SOLIDWORKS, фізична примірка вилок.
+
 ## Наступний крок
 
 Друк пробної смужки RevO, потім корпус і кришка; замовлення плати RevF; обтиснути джгути XH;

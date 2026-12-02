@@ -106,6 +106,62 @@ WIRE = {  # (awg, colour) -> (row id, price, per, url)
     ("14", "black"): ("W12", 40, "https://arduino.ua/prod922-kabel-14awg-v-silikonovoi-izolyacii-50-sm-chernii"),
     ("14", "red"): ("W13", 40, "https://arduino.ua/prod3403-kabel-14awg-v-silikonovoi-izolyacii-50-sm-krasnii"),
 }
+# JST XH rows inherited from RevM carried XA (B0#B-XASK / XAP / SXA) models and vendor titles, P13 even a Phoenix
+# terminal block. Board connectors -> the XH STEPs the carrier RevF uses; plug housings -> simplified XHP STEPs
+# from tools/revn_xhp_plugs.py (JST catalogue dimensions); the crimp contact has no STEP.
+_XH_STEP = "06_KiCad_Gerber/Carrier_RevF/3d-models/JST_XH_S{n}B-XH-A_1x0{n}_P2.50mm_Horizontal.step"
+_XHP_STEP = "04_3D_Assembly_STEP/Component_Library/JST_XHP-0{n}/JST_XHP-0{n}.step"
+XH_FIX = {  # id: (model, vendor_title)
+    "P13": (_XH_STEP.format(n=2), "S2B-XH-A-1 (JST)"),
+    "P14": (_XH_STEP.format(n=8), "S8B-XH-A-1 (JST)"),
+    "P15": (_XH_STEP.format(n=3), "S3B-XH-A-1 (JST)"),
+    "P16": (_XH_STEP.format(n=4), "NX2500-04SMR (Joint Tech), аналог S4B-XH-A"),
+    "P17": (_XHP_STEP.format(n=8), "XHP-8 (JST)"),
+    "P17a": (_XHP_STEP.format(n=2), "XHP-2 (JST)"),
+    "P18": (_XHP_STEP.format(n=3), "XHP-3 (JST)"),
+    "P19": (_XHP_STEP.format(n=4), "XHP-4 (JST)"),
+    "P20": ("", "SXH-001T-P0.6 (JST)"),
+}
+XH_NO_MODEL = "3D-моделі цієї деталі в пакеті немає."
+XHP_SIMPLE = "3D-модель спрощена за розмірами каталогу JST."
+# plug housings: id -> (circuits, where it goes); pictures = renders of the XHP models (tools/render_part_images.py)
+XHP_ROWS = {"P17a": (2, "J3 — 5 В від DC/DC (джгут H04)"),
+            "P17": (8, "J4 — TFT (джгут H06; 7 контактів, гніздо 8 вільне)"),
+            "P18": (3, "J5 — DS18B20 (джгут H07) і J6 — реле (джгут H09)"),
+            "P19": (4, "J7 — кнопки (джгут H08)")}
+
+
+def _pins(n):
+    return f"{n} контакти" if n in (2, 3, 4) else f"{n} контактів"
+
+
+def fix_xh_rows(rows):
+    for r in rows:
+        fix = XH_FIX.get(r["id"])
+        if not fix:
+            continue
+        r["model"], r["vendor_title"] = fix
+        moq = f" Мінімальна партія {r['moq']} шт." if (r.get("moq") or 0) > 1 else ""
+        if r["id"] in ("P13", "P14", "P15", "P16"):
+            r["image_source_url"] = "KiCad 3D library (JST_XH S#B-XH-A Horizontal)"
+        elif r["id"] in XHP_ROWS:
+            n, where = XHP_ROWS[r["id"]]
+            w = f"{2.5 * (n - 1) + 4.8:.1f}".replace(".", ",")
+            r["item"] = f"Корпус вилки JST XH XHP-{n}, {_pins(n)} — до {where.split(' — ')[0] if ' і ' not in where else 'J5, J6'}"
+            r["note"] = (f"Вилка до {where}. Вставляється в боковий роз’єм S{n}B-XH-A на нижньому боці плати з відкритого боку "
+                         f"(протилежного виводам): заходить на 4,7 мм, виступає з роз’єму на 2,8 мм. Корпус {w} × 5,7 × 7,5 мм, "
+                         f"PA66 натуральний (білий). Контакти — SXH-001T-P0.6 (P20). Вилки XA від RevJ не підходять.{moq} "
+                         f"Картинка — рендер спрощеної 3D-моделі за каталогом JST XH.")
+            r["image"] = f"09_Procurement_UA/images/item_{r['id']}_xhp_{n:02d}.jpg"
+            r["image_kind"] = "3D-рендер (спрощена модель за каталогом JST)"
+            r["image_source_url"] = ""
+        else:   # P20, crimp contact
+            r["note"] = ("Обтискні контакти для всіх вилок XHP: 2 (J3) + 7 (J4, гніздо 8 вільне) + 3 (J5) + 3 (J6) + 4 (J7) = 19, "
+                         f"замовити 25. Провід AWG 28–22 (0,08–0,33 мм²), ізоляція Ø0,9–1,9 мм; обтискач під JST XH.{moq} {XH_NO_MODEL}")
+            r["image_source_url"] = ""
+    return rows
+
+
 COLOR_UA = {"black": "чорний", "red": "червоний", "yellow": "жовтий", "green": "зелений", "blue": "синій", "white": "білий", "orange": "помаранчевий"}
 
 
@@ -303,6 +359,7 @@ def procurement_rows(wires):
             r.update(price=None, price_per="", moq=0, availability=r.get("status", ""), vat="", line_total=None, checked=DATE)
         if r["id"] in ("P26", "P28") or float(r.get("buy") or 0) == 0:
             r["line_total"] = 0.0 if r.get("price") is not None or r["id"] in ("P10", "P26", "P28", "M07") else r["line_total"]
+    fix_xh_rows(out)
     order = {s: i for i, s in enumerate(SECTIONS)}
     out.sort(key=lambda r: (order[r["section"]], r["id"]))
     return out
