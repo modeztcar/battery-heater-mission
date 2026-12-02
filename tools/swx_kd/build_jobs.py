@@ -227,7 +227,7 @@ def overlap(r1, r2):
 DEBUG = os.environ.get("KD_DEBUG")
 
 
-def layout(b, secA, secB, bom_rows=0, notes=(), sheets=("A3", "A2", "A1"), scales=SCALES):
+def layout(b, secA, secB, bom_rows=0, notes=(), sheets=("A3", "A2", "A1"), scales=SCALES, under=False):
     W, D, H = b[3] - b[0], b[4] - b[1], b[5] - b[2]
     for sh in sheets:
         paper, fmtname, SW, SH, TB = SHEETS[sh]
@@ -248,6 +248,8 @@ def layout(b, secA, secB, bom_rows=0, notes=(), sheets=("A3", "A2", "A1"), scale
             # B-B in row 1 if room, else in the right column
             colx = x0 + max(w + G + d, w) + G
             stack = []
+            if under:
+                stack.append(("U", w, d + LBL, 1))
             if secB:
                 bx = x0 + w + G + d + G + d / 2
                 if bx + d / 2 <= xr:
@@ -338,9 +340,9 @@ def wrap(notes, n=100):
 
 
 def drawing(lines, model_path, b, secA, secB, out_drw, out_pdf, no, notes, bom_rows=0, paren=False,
-            sheets=("A3", "A2", "A1"), scales=SCALES, balloons=False):
+            sheets=("A3", "A2", "A1"), scales=SCALES, balloons=False, featdims=False, under=False):
     notes = wrap(notes)
-    L = layout(b, secA, secB, bom_rows, notes, sheets, scales)
+    L = layout(b, secA, secB, bom_rows, notes, sheets, scales, under)
     bb = " ".join(fmt(v) for v in b)
     p = L["pos"]
     sn, sd = L["s"]
@@ -356,8 +358,17 @@ def drawing(lines, model_path, b, secA, secB, out_drw, out_pdf, no, notes, bom_r
     if secB:
         free = "" if p["B"][1] == p["F"][1] else "\tfree"
         lines.append(f"try\tmsection\tB\tF\t{secB[0]}\t{fmt(secB[1])}\t{bb}\tB\t{fmt(p['B'][0])}\t{fmt(p['B'][1])}{free}")
+    if under:
+        u = p["U"]
+        lines += [f"view\tU\t*Back\t{fmt(u[0])}\t{fmt(u[1])}",
+                  f"note\t{fmt(u[0] - 12)}\t{fmt(u[1] - u[3] / 2 - 3)}\t3.5\tВигляд знизу"]
     pr = "\tparen" if paren else ""
     lines += [f"try\toverall\tF\thv{pr}", f"try\toverall\tP\tv{pr}", f"try\toverall\tS\th{pr}"]
+    if featdims:
+        pmode = "circles" if "Lower_cover" in model_path else "all"   # the cover lip gives dozens of edges
+        lines += [f"try\tautoordsel\tP\t{pmode}", "try\tdeldia\tP", "try\tfeatdims\tP\t-\tabove\t0\tdia"]
+        if under:
+            lines += ["try\tautoordsel\tU\tcircles", "try\tdeldia\tU", "try\tfeatdims\tU\t-\tabove\t0\tdia"]
     if bom_rows:
         r = L["rects"]["BOM"]
         lines.append(f"bomt\tF\t{fmt(r[2])}\t{fmt(r[1])}\t{BOMT}\tПоз.|Позначення|Найменування|К-сть")
@@ -431,14 +442,15 @@ for st, (no, title, mat, orient) in PRINTED.items():
              "4. " + PRINT_NOTES[st][0]] + ["    " + x for x in PRINT_NOTES[st][1:]]
     sa, sb = SEC_PRINTED[st]
     L = drawing(lines, f"{MOD}\\{st}.SLDPRT", m["b"], sa, sb, f"{K}\\01_Друковані_деталі\\{no}.SLDDRW",
-                f"{K}\\PDF\\{no} {title}.pdf", no, notes)
+                f"{K}\\PDF\\{no} {title}.pdf", no, notes, featdims=True, under=st in ("N_01_Upper_case_RevO", "N_02_Lower_cover_RevO"),
+                scales=[(5, 1), (2, 1), (1, 1)])
     LOG.append((no, title, L["sheet"], L["s"], "01_Друковані_деталі"))
 m = META[GS]
 notes = ["Технічні вимоги", "1. Матеріал: TPU 95A. Друк плоско на стіл, без підтримок.",
          "2. Прокладка між склом JKBH-010-001 і корпусом; ставиться лише за потреби вирівняти скло.",
          "3. Розміри, не вказані на кресленні, — за 3D-моделлю (ISO 16792); граничні відхилення ISO 2768-m."]
 L = drawing(lines, f"{MOD}\\{GS}.SLDPRT", m["b"], ("y", 0), None, f"{K}\\01_Друковані_деталі\\JKBH-100-005.SLDDRW",
-            f"{K}\\PDF\\JKBH-100-005 Рамка захисного скла 1 мм.pdf", "JKBH-100-005", notes)
+            f"{K}\\PDF\\JKBH-100-005 Рамка захисного скла 1 мм.pdf", "JKBH-100-005", notes, featdims=True)
 LOG.append(("JKBH-100-005", "Рамка скла 1 мм (опційна)", L["sheet"], L["s"], "01_Друковані_деталі"))
 job("03_printed", lines)
 

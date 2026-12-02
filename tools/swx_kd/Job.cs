@@ -52,6 +52,14 @@ public static class Job
         var after = (double[])an.GetPosition();
         L("  dimtext " + Fmt(before) + " -> " + Fmt(after));
     }
+    static double[] Xf(double[] p, MathTransform ct, View v)
+    {
+        if (mu == null) mu = (MathUtility)sw.GetMathUtility();
+        var mp = (MathPoint)mu.CreatePoint(p);
+        if (ct != null) mp = (MathPoint)mp.MultiplyTransform(ct);
+        mp = (MathPoint)mp.MultiplyTransform(v.ModelToViewTransform);
+        return (double[])mp.ArrayData;
+    }
     static double Dist(double[] a, double[] b) { return Math.Sqrt((a[0] - b[0]) * (a[0] - b[0]) + (a[1] - b[1]) * (a[1] - b[1])); }
     static string Fmt(double[] p) { return string.Join(",", p.Select(x => (x * 1000).ToString("0.0", System.Globalization.CultureInfo.InvariantCulture))); }
 
@@ -392,6 +400,7 @@ public static class Job
                 drwDoc.Extension.SetUserPreferenceInteger((int)swUserPreferenceIntegerValue_e.swUnitSystem, 0, (int)swUnitSystem_e.swUnitSystem_MMGS);
                 drwDoc.Extension.SetUserPreferenceToggle((int)swUserPreferenceToggle_e.swDetailingDualDimensions, 0, false);
                 drwDoc.Extension.SetUserPreferenceString((int)swUserPreferenceStringValue_e.swDrawingAreaHatchPattern, 0, "ANSI31");
+                drwDoc.Extension.SetUserPreferenceInteger((int)swUserPreferenceIntegerValue_e.swDetailingRadialDimLeaderStyle, 0, (int)swDisplayDimensionLeaderText_e.swSolidLeaderHorizontalText);
                 foreach (var pre in new[] { "Section", "Detail" })
                 {
                     var t = (swUserPreferenceToggle_e)Enum.Parse(typeof(swUserPreferenceToggle_e), "swDetailing" + pre + "ViewLabels_PerStandard");
@@ -690,6 +699,178 @@ public static class Job
                     v.Position = new double[] { pos[0] + dx, pos[1] + dy };
                 }
                 L("keepin " + a[1] + " outline " + Fmt(o) + " shift " + (dx * 1000).ToString("0.0") + "," + (dy * 1000).ToString("0.0"));
+                break;
+            }
+
+            case "featdims":   // featdims <var> <h|v|hv> <side: below|above|left|right> [maxCount] [dia]
+            {
+                var v = views[a[1]];
+                int maxN = a.Length > 4 ? int.Parse(a[4]) : 30;
+                bool dia = a.Length > 5 && a[5] == "dia";
+                var o = (double[])v.GetOutline();
+                drw.ActivateView(v.GetName2());
+                // collect edges with sheet-space geometry
+                var lines = new List<Tuple<Entity, double[], double[]>>();   // entity, p1, p2
+                var circles = new List<Tuple<Entity, double[], double>>();   // entity, centre, radius (sheet)
+                var comps = v.GetVisibleComponents() as object[];
+                if (comps == null || comps.Length == 0) comps = new object[] { null };
+                foreach (var co in comps)
+                {
+                    var comp = co as Component2;
+                    var ents = v.GetVisibleEntities2(comp, (int)swViewEntityType_e.swViewEntityType_Edge) as object[];
+                    if (ents == null) continue;
+                    MathTransform ct = comp != null ? comp.Transform2 : null;
+                    foreach (var en in ents)
+                    {
+                        var ed = en as Edge; if (ed == null) continue;
+                        var cv = (Curve)ed.GetCurve();
+                        var cp = ed.GetCurveParams3() as CurveParamData;
+                        if (cp == null) continue;
+                        var sp = Xf((double[])cp.StartPoint, ct, v); var ep = Xf((double[])cp.EndPoint, ct, v);
+                        if (cv.IsCircle())
+                        {
+                            var cc = (double[])cv.CircleParams;   // centre xyz, axis xyz, radius
+                            var c = Xf(new[] { cc[0], cc[1], cc[2] }, ct, v);
+                            // only circles seen face-on: start and end at the same distance from the centre in the sheet
+                            double r1 = Dist(sp, c);
+                            if (Math.Abs(r1 - cc[6] * v.ScaleDecimal) < 1e-5 && Dist(sp, ep) < 1e-6) circles.Add(Tuple.Create((Entity)en, c, cc[6]));
+                        }
+                        else if (cv.IsLine() && Dist(sp, ep) > 0.0015) lines.Add(Tuple.Create((Entity)en, sp, ep));
+                    }
+                }
+                var ext = Extremes(v);
+                double sc = v.ScaleDecimal;
+                foreach (var axis in a[2])
+                {
+                    if (axis != 'h' && axis != 'v') continue;
+                    bool h = axis == 'h';   // horizontal ordinates measure x
+                    int k = h ? 0 : 1;
+                    // candidate targets: circle centres and axis-perpendicular lines
+                    var targ = new List<Tuple<Entity, double>>();
+                    foreach (var c in circles) targ.Add(Tuple.Create(c.Item1, c.Item2[k]));
+                    foreach (var l in lines)
+                    {
+                        double d0 = Math.Abs(l.Item2[k] - l.Item3[k]), d1 = Math.Abs(l.Item2[1 - k] - l.Item3[1 - k]);
+                        if (d0 < 2e-5 && d1 > 0.002) targ.Add(Tuple.Create(l.Item1, l.Item2[k]));
+                    }
+                    var baseV = h ? ext[0] : ext[2];
+                    double b0 = baseV.Item2[k];
+                    var pick = new List<Tuple<Entity, double>>();
+                    foreach (var t in targ.OrderBy(t => t.Item2))
+                    {
+                        if (Math.Abs(t.Item2 - b0) / sc * 1000 < 0.3) continue;
+                        if (pick.Any(p => Math.Abs(p.Item2 - t.Item2) / sc * 1000 < 0.4)) continue;
+                        pick.Add(t);
+                    }
+                    if (pick.Count > maxN) { L("featdims " + a[1] + " " + axis + ": " + pick.Count + " positions, keeping " + maxN); pick = pick.Where((t, i) => i % (int)Math.Ceiling(pick.Count / (double)maxN) == 0).ToList(); }
+                    if (pick.Count == 0) continue;
+                    drwDoc.ClearSelection2(true);
+                    v.SelectEntity(baseV.Item1, false);
+                    foreach (var t in pick) v.SelectEntity(t.Item1, true);
+                    string side = a[3];
+                    double px = h ? (o[0] + o[2]) / 2 : (side == "left" ? o[0] - 0.012 : o[2] + 0.012);
+                    double py = h ? (side == "above" ? o[3] + 0.012 : o[1] - 0.012) : (o[1] + o[3]) / 2;
+                    int ok = drw.AddOrdinateDimension2(h ? (int)swAddOrdinateDims_e.swHorizontalOrdinate : (int)swAddOrdinateDims_e.swVerticalOrdinate, px, py, 0);
+                    L("featdims " + a[1] + " " + axis + " " + pick.Count + " ordinates -> " + ok);
+                    drwDoc.ClearSelection2(true);
+                }
+                if (dia)
+                {
+                    var groups = circles.GroupBy(c => Math.Round(c.Item3 * 2000, 1)).OrderBy(g => g.Min(c => c.Item2[0])).ToList();
+                    double span = (o[2] - o[0]) / Math.Max(1, groups.Count);
+                    int gi = 0;
+                    foreach (var g in groups)
+                    {
+                        var c = g.OrderBy(x => x.Item2[0]).First();
+                        int n = g.Select(x => Math.Round(x.Item2[0] * 1e4) + "," + Math.Round(x.Item2[1] * 1e4)).Distinct().Count();
+                        drwDoc.ClearSelection2(true);
+                        v.SelectEntity(c.Item1, false);
+                        double rr = c.Item3 * sc;
+                        var dd = (DisplayDimension)drwDoc.AddDiameterDimension2(o[0] + (gi + 0.3) * span, o[3] + 0.006 + (gi % 2) * 0.006, 0);
+                        if (dd != null && n > 1) dd.SetText((int)swDimensionTextParts_e.swDimensionTextPrefix, n + "× ");
+                        L("  dia " + g.Key + " mm x" + n + " -> " + (dd != null));
+                        gi++;
+                    }
+                }
+                drwDoc.ClearSelection2(true);
+                break;
+            }
+
+            case "autoord":   // autoord <var>: SOLIDWORKS auto-dimension of a view, ordinate scheme, below and right
+            {
+                var v = views[a[1]];
+                drwDoc.ClearSelection2(true);
+                drwDoc.Extension.SelectByID2(v.GetName2(), "DRAWINGVIEW", 0, 0, 0, false, 0, null, 0);
+                int r = drw.AutoDimension((int)swAutodimEntities_e.swAutodimEntitiesAll, (int)swAutodimScheme_e.swAutodimSchemeOrdinate,
+                    (int)swAutodimHorizontalPlacement_e.swAutodimHorizontalPlacementBelow, (int)swAutodimScheme_e.swAutodimSchemeOrdinate,
+                    (int)swAutodimVerticalPlacement_e.swAutodimVerticalPlacementRight);
+                L("autoord " + a[1] + " -> " + r);
+                drwDoc.ClearSelection2(true);
+                break;
+            }
+
+            case "autoordsel":   // autoordsel <var> <circles|all>: ordinate auto-dimension of preselected edges only (closed circles; plus axis lines with "all")
+            {
+                var v = views[a[1]];
+                bool withLines = a[2] == "all";
+                drwDoc.ClearSelection2(true);
+                drw.ActivateView(v.GetName2());
+                var comps = v.GetVisibleComponents() as object[];
+                if (comps == null || comps.Length == 0) comps = new object[] { null };
+                var seen = new HashSet<string>();
+                int n = 0;
+                foreach (var co in comps)
+                {
+                    var comp = co as Component2;
+                    var ents = v.GetVisibleEntities2(comp, (int)swViewEntityType_e.swViewEntityType_Edge) as object[];
+                    if (ents == null) continue;
+                    MathTransform ct = comp != null ? comp.Transform2 : null;
+                    foreach (var en in ents)
+                    {
+                        var ed = en as Edge; if (ed == null) continue;
+                        var cv = (Curve)ed.GetCurve();
+                        var cp = ed.GetCurveParams3() as CurveParamData;
+                        if (cp == null) continue;
+                        var sp = Xf((double[])cp.StartPoint, ct, v); var ep = Xf((double[])cp.EndPoint, ct, v);
+                        string key = null;
+                        if (cv.IsCircle())
+                        {
+                            var cc = (double[])cv.CircleParams;
+                            var c = Xf(new[] { cc[0], cc[1], cc[2] }, ct, v);
+                            if (Dist(sp, ep) > 1e-6 || Math.Abs(Dist(sp, c) - cc[6] * v.ScaleDecimal) > 1e-5) continue;   // full circles seen face-on only
+                            key = "c" + Math.Round(c[0] * 2e4) + "," + Math.Round(c[1] * 2e4) + "," + Math.Round(cc[6] * 2e4);
+                        }
+                        else if (withLines && cv.IsLine() && Dist(sp, ep) > 0.003 && (Math.Abs(sp[0] - ep[0]) < 2e-5 || Math.Abs(sp[1] - ep[1]) < 2e-5))
+                            key = "l" + Math.Round(sp[0] * 2e3) + "," + Math.Round(sp[1] * 2e3) + "," + Math.Round(ep[0] * 2e3) + "," + Math.Round(ep[1] * 2e3);
+                        if (key == null || !seen.Add(key)) continue;
+                        v.SelectEntity((Entity)en, true);
+                        n++;
+                    }
+                }
+                int r = drw.AutoDimension((int)swAutodimEntities_e.swAutodimEntitiesBasedOnPreselect, (int)swAutodimScheme_e.swAutodimSchemeOrdinate,
+                    (int)swAutodimHorizontalPlacement_e.swAutodimHorizontalPlacementBelow, (int)swAutodimScheme_e.swAutodimSchemeOrdinate,
+                    (int)swAutodimVerticalPlacement_e.swAutodimVerticalPlacementRight);
+                L("autoordsel " + a[1] + " " + a[2] + ": " + n + " edges -> " + r);
+                drwDoc.ClearSelection2(true);
+                break;
+            }
+
+            case "deldia":   // deldia <var>: delete the diameter and radius dimensions of a view
+            {
+                var v = views[a[1]];
+                drwDoc.ClearSelection2(true);
+                int n = 0;
+                var dd = (DisplayDimension)v.GetFirstDisplayDimension5();
+                while (dd != null)
+                {
+                    var t = dd.Type2;
+                    if (t == (int)swDimensionType_e.swDiameterDimension || t == (int)swDimensionType_e.swRadialDimension)
+                    { ((Annotation)dd.GetAnnotation()).Select3(true, null); n++; }
+                    dd = (DisplayDimension)dd.GetNext5();
+                }
+                if (n > 0) drwDoc.Extension.DeleteSelection2((int)swDeleteSelectionOptions_e.swDelete_Absorbed);
+                drwDoc.ClearSelection2(true);
+                L("deldia " + a[1] + " " + n);
                 break;
             }
             case "try":   // try <command...> : same command, error logged but not fatal
