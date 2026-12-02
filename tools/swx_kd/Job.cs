@@ -675,6 +675,23 @@ public static class Job
                 L("exitapp sent");
                 break;
             }
+
+            case "keepin":   // keepin <var> <xmin> <ymin> <xmax> <ymax>: shift a view so its outline lies inside the box (mm)
+            {
+                var v = views[a[1]];
+                var o = (double[])v.GetOutline();
+                double dx = 0, dy = 0;
+                if (o[0] < M(a[2])) dx = M(a[2]) - o[0]; else if (o[2] > M(a[4])) dx = M(a[4]) - o[2];
+                if (o[1] < M(a[3])) dy = M(a[3]) - o[1]; else if (o[3] > M(a[5])) dy = M(a[5]) - o[3];
+                if (dx != 0 || dy != 0)
+                {
+                    v.RemoveAlignment();
+                    var pos = (double[])v.Position;
+                    v.Position = new double[] { pos[0] + dx, pos[1] + dy };
+                }
+                L("keepin " + a[1] + " outline " + Fmt(o) + " shift " + (dx * 1000).ToString("0.0") + "," + (dy * 1000).ToString("0.0"));
+                break;
+            }
             case "try":   // try <command...> : same command, error logged but not fatal
                 Exec(a.Skip(1).ToArray());
                 break;

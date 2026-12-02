@@ -505,6 +505,7 @@ lines = ["mem", f"open\t{K}\\04_Загальна_збірка\\{GA['file']}.SLDA
          f"msection\tB\tF\tx\t40\t{bb}\tB\t{fmt(Sx + D + G)}\t{fmt(Fy)}",
          f"msection\tC\tF\tx\t100\t{bb}\tC\t{fmt(Sx + 2 * D + 2 * G)}\t{fmt(Fy)}",
          f"msection\tD\tF\tz\t10\t{bb}\tD\t{fmt(Fx)}\t{fmt(Py - D / 2 - 3 * G - 2 * H - 2 * LBL - D / 2)}\tfree\tflip",
+         "keepin\tD\t30\t75\t600\t560",
          f"view\tI\tISO_Z\t{fmt(841 - 16 - 110)}\t{fmt(Py - 120)}\t1\t2",
          "display\tI\tshadededges",
          "try\toverall\tF\thv\tparen", "try\toverall\tS\th\tparen"]
