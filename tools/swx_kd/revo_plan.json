@@ -1,0 +1,543 @@
+{
+ "imports": [
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\01_Upper_case_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_01_Upper_case_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\02_Lower_cover_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_02_Lower_cover_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\10_Relay_FC65_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_10_Relay_FC65_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\38_Relay_M3x6_1_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_38_Relay_M3x6_1_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\21_J3_Mating_XHP_2_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J3_Mating_XHP_2_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\21_J4_Mating_XHP_8_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J4_Mating_XHP_8_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\21_J5_Mating_XHP_3_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J5_Mating_XHP_3_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\21_J6_Mating_XHP_3_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J6_Mating_XHP_3_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\04_3D_Assembly_STEP\\parts_STEP\\21_J7_Mating_XHP_4_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J7_Mating_XHP_4_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H01_POWER_IN_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H01_POWER_IN_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H02_58V_BRANCH_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H02_58V_BRANCH_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H03_DCDC_INPUT_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H03_DCDC_INPUT_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H04_5V_CARRIER_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H04_5V_CARRIER_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H05_HEATER_OUT_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H05_HEATER_OUT_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H06_TFT_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H06_TFT_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H07_SENSOR_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H07_SENSOR_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H08_KEYS_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H08_KEYS_RevO.SLDPRT"
+  },
+  {
+   "step": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\_single_product_STEP\\WIRE_H09_RELAY_CTRL_RevO.step",
+   "sldprt": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H09_RELAY_CTRL_RevO.SLDPRT"
+  }
+ ],
+ "components": [
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P05_05_TFT_GMT02002_58x28_RevI_RevI_PinRow2p8.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P06_06_TFT_active_area_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P07_07_Tact_3bit_35x14.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P07_07_Tact_3bit_35x14.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P08_09_Button_cradle_RevD.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P08_09_Button_cradle_RevD.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P10_11_PG7_1_Standard12p5_RevJ.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P11_11_PG7_2_Standard12p5_RevJ.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P12_11_PG7_3_Standard12p5_RevJ.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P13_12_Cable_1_D5_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P13_12_Cable_1_D5_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P14_12_Cable_2_D5_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P14_12_Cable_2_D5_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P15_12_Cable_3_D5_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P15_12_Cable_3_D5_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P16_13_KLS5-254-2_Holder_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P17_13a_Hollyland_Fuse_5x20_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P18_14_XT60E_M_Inside_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P19_14_XT60E_M_male_contacts_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P20_15_XT60_M2p5x6_24.75_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P21_15_XT60_M2p5x6_4.25_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P22_16_XT90_pair_Detailed_RevH.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P22_16_XT90_pair_Detailed_RevH.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P35_20_Button_screw_M2_1.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P35_20_Button_screw_M2_1.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P36_20_Button_screw_M2_2.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P36_20_Button_screw_M2_2.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P44_25_RT1_MF72_5D13_5ohm_5A.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts_Synced_20261201/P44_25_RT1_MF72_5D13_5ohm_5A.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_EXT01_PROBE_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/WIRE_EXT01_PROBE_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_EXT02_THERMAL_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/WIRE_EXT02_THERMAL_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P51_31_TFT_M2x5_2_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P52_31_TFT_M2x5_3_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/P53_31_TFT_M2x5_4_RevI_RevI.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/J_33_Upper_retainer_M2x5_4_RevJ_RevJ_FinalFit.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_03_Carrier_RevF.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_03_Carrier_RevF.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_03a_Carrier_RevF_sockets_J1_J2.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_03a_Carrier_RevF_sockets_J1_J2.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_03b_Carrier_RevF_XH_J3_J7.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_03b_Carrier_RevF_XH_J3_J7.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_04_WeAct_envelope_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_04_WeAct_envelope_RevM.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_22_TPS54560_RevK.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_22_TPS54560_RevK.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_32_ESP32_retainer_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_32_ESP32_retainer_RevM.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 0.0,
+   "yMm": 0.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_1_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 148.8601,
+   "yMm": 0.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_2_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 0.0,
+   "yMm": 63.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_3_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 139.3601,
+   "yMm": 63.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_4_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 74.5,
+   "yMm": 0.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_5_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "copyFrom": "C:/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevN_20261201/05_SOLIDWORKS/Parts/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "xMm": 74.5,
+   "yMm": 63.0,
+   "zMm": 0.0,
+   "label": "37_Lower_cover_M2p5x8_6_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_01_Upper_case_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_02_Lower_cover_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_10_Relay_FC65_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_38_Relay_M3x6_1_RevO.SLDPRT",
+   "xMm": 0.0,
+   "yMm": 0.0,
+   "zMm": 0.0,
+   "label": "38_Relay_M3x6_1_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_38_Relay_M3x6_1_RevO.SLDPRT",
+   "xMm": 0.0,
+   "yMm": 28.0,
+   "zMm": 0.0,
+   "label": "38_Relay_M3x6_2_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_38_Relay_M3x6_1_RevO.SLDPRT",
+   "xMm": 44.0,
+   "yMm": 0.0,
+   "zMm": 0.0,
+   "label": "38_Relay_M3x6_3_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_38_Relay_M3x6_1_RevO.SLDPRT",
+   "xMm": 44.0,
+   "yMm": 28.0,
+   "zMm": 0.0,
+   "label": "38_Relay_M3x6_4_RevO"
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J3_Mating_XHP_2_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J4_Mating_XHP_8_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J5_Mating_XHP_3_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J6_Mating_XHP_3_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\N_21_J7_Mating_XHP_4_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H01_POWER_IN_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H02_58V_BRANCH_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H03_DCDC_INPUT_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H04_5V_CARRIER_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H05_HEATER_OUT_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H06_TFT_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H07_SENSOR_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H08_KEYS_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  },
+  {
+   "filePath": "C:\\Users\\Admin\\Documents\\loko_3.0\\bms_tester_heater\\JK_BMS_Complete_RevO_20261201\\05_SOLIDWORKS\\Parts_RevO_20261202\\WIRE_H09_RELAY_CTRL_RevO.SLDPRT",
+   "xMm": 0,
+   "yMm": 0,
+   "zMm": 0
+  }
+ ]
+}
