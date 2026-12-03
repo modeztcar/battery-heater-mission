@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Perfboard (55 x 70 mm, 20 x 27 isolated pads on ONE side, 2.54 mm) layout of the JK BMS carrier RevF.
+"""TEMPORARY perfboard version of the JK BMS carrier RevF.
 
-Writes: Perfboard_55x70_RevF.pdf (top side, bottom side, wire list), wires_55x70.csv, and checks that the wiring
-reproduces every net of design/Carrier_RevF exactly (no missing and no extra connections).
-Hole names: row letter A..T (top to bottom, 20 rows) + column number 1..27 (left to right, seen from the TOP side).
+Board: 55 x 70 mm, 20 x 27 isolated pads on ONE side, 2.54 mm pitch.
+  Pad side  : ESP32 module in raised 1x16 sockets J1/J2, all wires (soldered to the pads).
+  Bare side : JST XH side-entry J3..J7 at the RevF positions, D1 1N5819, R1 4.7k, R2 10k (through-hole).
+Simplified against RevF: no 33-ohm series resistors (SCK and MOSI go straight to the TFT), no capacitors.
+
+Writes Perfboard_55x70_RevF.pdf (pad side, bare side, wire list) and wires_55x70.csv, and checks the wiring
+against the RevF netlist (with the simplifications above): every net joined, no shorts, no hole used twice.
+Hole names: row letter A..T (top to bottom) + column 1..27 (left to right, seen from the PAD side).
 """
-import csv, re, math, sys
+import csv, re, sys
 from pathlib import Path
 from reportlab.lib.pagesizes import A3, landscape
 from reportlab.pdfgen import canvas
@@ -28,42 +33,33 @@ def hole(name):
     return MX + c * P, MY + r * P
 
 
-# ------------------------------------------------------------------ placement (top view coordinates)
-# connectors on the BOTTOM side, as on RevF; pins snapped to the nearest hole (offset from RevF < 1.2 mm)
-CONN = {  # ref: (pins in order 1..n, body rectangle [x0,y0,x1,y1] in holes' frame mm, opening side, label)
-    "J1": ([f"{ROWS[i]}3" for i in range(16)], None, None, "гніздо 1×16 (верх) — ESP32 лівий ряд"),
-    "J2": ([f"{ROWS[i]}12" for i in range(16)], None, None, "гніздо 1×16 (верх) — ESP32 правий ряд"),
-    "J3": (["D10", "C10"], (65.14, 55.04, 77.65, 63.44), "←", "S2B-XH-A (низ): 1=+5V 2=GND"),
-    "J4": ([f"F{c}" for c in range(19, 27)], (94.75, 55.87, 118.15, 68.38), "↑", "S8B-XH-A (низ): TFT"),
-    "J5": (["O26", "O25", "O24"], (107.53, 85.61, 118.43, 98.13), "↓", "S3B-XH-A (низ): DS18B20"),
-    "J6": (["P10", "O10", "N10"], (65.14, 83.02, 77.65, 93.92), "←", "S3B-XH-A (низ): реле"),
-    "J7": (["O21", "O20", "O19", "O18"], (92.33, 85.61, 105.73, 98.13), "↓", "S4B-XH-A (низ): кнопки"),
+# ------------------------------------------------------------------ placement
+CONN = {  # ref: (pins 1..n, body rectangle in RevF board coordinates, opening side, label)
+    "J1": ([f"{ROWS[i]}3" for i in range(16)], None, None, "гніздо 1×16 — ESP32, лівий ряд"),
+    "J2": ([f"{ROWS[i]}12" for i in range(16)], None, None, "гніздо 1×16 — ESP32, правий ряд"),
+    "J3": (["D10", "C10"], (65.14, 55.04, 77.65, 63.44), "←", "S2B-XH-A: 1=+5V 2=GND"),
+    "J4": ([f"F{c}" for c in range(19, 27)], (94.75, 55.87, 118.15, 68.38), "↑", "S8B-XH-A: TFT"),
+    "J5": (["O26", "O25", "O24"], (107.53, 85.61, 118.43, 98.13), "↓", "S3B-XH-A: DS18B20"),
+    "J6": (["P10", "O10", "N10"], (65.14, 83.02, 77.65, 93.92), "←", "S3B-XH-A: реле"),
+    "J7": (["O21", "O20", "O19", "O18"], (92.33, 85.61, 105.73, 98.13), "↓", "S4B-XH-A: кнопки"),
 }
-# SMD parts on the BOTTOM side, each soldered across two pads: (pad1, pad2, value)
-SMD = {
-    "C3": ("B4", "B5", "10 мкФ 10 В X7R 0805"),
-    "R1": ("F5", "F4", "4,7 кОм 0805 (вивід 1 = +3V3 на F5)"),
-    "R4": ("G4", "G5", "33 Ом 0805"),
-    "R5": ("I4", "I5", "33 Ом 0805"),
-    "C1": ("M4", "M5", "10 мкФ 16 В X7R 0805"),
-    "D1": ("I7", "I9", "SS14 (SMA): катод I7, анод I9; I8 вільний"),
-    "R2": ("D13", "D14", "10 кОм 0805"),
-    "C2": ("L24", "L25", "100 нФ X7R 0805"),
+# through-hole parts on the bare side, leads 4 holes apart (10.16 mm): ref -> (lead 1, lead 2, description)
+THT = {
+    "D1": ("H5", "H9", "1N5819 (DO-41): катод (смужка) H5 → +5V модуля, анод H9 ← +5V"),
+    "R2": ("K9", "K5", "10 кОм 0,25 Вт: K9 вхід реле, K5 GND"),
+    "R1": ("K21", "K25", "4,7 кОм 0,25 Вт: K21 +3V3, K25 лінія DS18B20"),
 }
-# pad nets of each part (from the RevF netlist): ref.pin -> hole
 PIN_HOLE = {}
-for ref, (pins, *_ ) in CONN.items():
+for ref, (pins, *_) in CONN.items():
     for i, h in enumerate(pins):
         PIN_HOLE[f"{ref}.{i + 1}"] = h
-for ref, (a, b, _) in SMD.items():
+for ref, (a, b, _) in THT.items():
     PIN_HOLE[f"{ref}.1"], PIN_HOLE[f"{ref}.2"] = a, b
-# SS14: pad 1 = cathode (+5V_WEACT), pad 2 = anode (+5V_IN) — as in RevF
-
-# solder bridges on the bottom side between adjacent pads, and wires on the top side
-BRIDGES = [("F3", "F4"), ("G3", "G4"), ("I3", "I4"), ("D12", "D13")]
+# RevF pin numbers: D1.1 = cathode (+5V_WEACT), D1.2 = anode (+5V_IN); R1.1 = +3V3, R1.2 = ONEWIRE;
+# R2.1 = RELAY_IN, R2.2 = GND
 
 
-# ------------------------------------------------------------------ netlist of RevF
+# ------------------------------------------------------------------ netlist of RevF, simplified
 def revf_nets():
     s = PCB.read_text()
 
@@ -90,58 +86,37 @@ def revf_nets():
 
 
 NETS = revf_nets()
-COL = {"GND": "#202020", "+3V3": "#d62728", "+5V_IN": "#ff7f0e", "+5V_WEACT": "#e377c2", "ONEWIRE": "#2ca02c",
-       "RELAY_IN": "#8c564b", "BTN_UP": "#1f77b4", "BTN_DOWN": "#17becf", "BTN_OK": "#9467bd",
-       "TFT_CS": "#bcbd22", "TFT_DC": "#7f7f7f", "TFT_RST": "#aec7e8", "TFT_MOSI": "#98df8a", "TFT_SCK": "#ffbb78",
-       "MOSI_MCU": "#98df8a", "SCK_MCU": "#ffbb78"}
+REMOVED = ("C1.", "C2.", "C3.", "R4.", "R5.")
+NETS = {n: [p for p in v if not p.startswith(REMOVED)] for n, v in NETS.items()}
+NETS["TFT_SCK"] += NETS.pop("SCK_MCU")      # R4 (33 ohm) replaced by a wire
+NETS["TFT_MOSI"] += NETS.pop("MOSI_MCU")    # R5 (33 ohm) replaced by a wire
+NETS = {n: v for n, v in NETS.items() if len(v) > 1}
+
+COL = {"GND": "#111111", "+3V3": "#e02020", "+5V_IN": "#ff8c00", "+5V_WEACT": "#d63fa0", "ONEWIRE": "#1e9e3a",
+       "RELAY_IN": "#8b4513", "BTN_UP": "#1f5fd0", "BTN_DOWN": "#00a6c8", "BTN_OK": "#7b3fc4",
+       "TFT_CS": "#9a9a00", "TFT_DC": "#5a5a5a", "TFT_RST": "#4f8fd8", "TFT_MOSI": "#55b04a", "TFT_SCK": "#e0a000"}
+NET_UA = {"GND": "загальний", "+3V3": "3,3 В", "+5V_IN": "5 В від DC/DC (до діода)", "+5V_WEACT": "5 В модуля (після діода)",
+          "ONEWIRE": "лінія DS18B20", "RELAY_IN": "керування реле", "BTN_UP": "кнопка ВГОРУ", "BTN_DOWN": "кнопка ВНИЗ",
+          "BTN_OK": "кнопка OK", "TFT_CS": "TFT CS", "TFT_DC": "TFT DC", "TFT_RST": "TFT RST", "TFT_MOSI": "TFT MOSI",
+          "TFT_SCK": "TFT SCK"}
 
 
-def dist(a, b):
+def manhattan(a, b):
     (x1, y1), (x2, y2) = hole(a), hole(b)
-    return math.hypot(x1 - x2, y1 - y2)
+    return abs(x1 - x2) + abs(y1 - y2)
 
 
-# the top pads of the J1/J2 columns are under the socket bodies: a wire reaches such a pin through a neighbouring
-# "tap" hole (column 2 for J1, column 13 for J2) joined to the pin by a solder bridge on the bottom side
-TAP_COL = {"J1": 2, "J2": 13}
-bridged = {h for br in BRIDGES for h in br}
-for net, pins in NETS.items():
-    for p in pins:
-        ref = p.split(".")[0]
-        if ref in TAP_COL and len(pins) > 1:
-            h = PIN_HOLE[p]
-            if h in bridged:
-                continue
-            tap = f"{h[0]}{TAP_COL[ref]}"
-            assert tap not in PIN_HOLE.values() and tap not in bridged, tap
-            BRIDGES.append((h, tap)); bridged |= {h, tap}
-# wires: per net, connect the holes of its pins in a short chain (nearest neighbour), bridges already joined
-bridge_of = {}
-for a, b in BRIDGES:
-    bridge_of[a], bridge_of[b] = b, a
+# wires: per net, a short chain (nearest neighbour) through the holes of its pins
 WIRES = []
-for net, pins in NETS.items():
-    # a J1/J2 pin is reached only through its bridged partner (tap or SMD pad)
-    holes = sorted({bridge_of.get(PIN_HOLE[p], PIN_HOLE[p]) if p.split(".")[0] in TAP_COL else PIN_HOLE[p] for p in pins})
-    # groups already joined by bridges count as one node
-    groups = []
-    for h in holes:
-        g = next((g for g in groups if h in g or bridge_of.get(h) in g), None)
-        if g is None:
-            groups.append({h})
-        else:
-            g.add(h)
-    if len(groups) < 2:
-        continue
-    left = [sorted(g) for g in groups]
+for net in sorted(NETS, key=lambda n: list(COL).index(n)):
+    left = sorted({PIN_HOLE[p] for p in NETS[net]})
     chain = [left.pop(0)]
     while left:
-        best = min(((i, a, b) for i, g in enumerate(left) for a in chain[-1] for b in g), key=lambda t: dist(t[1], t[2]))
-        i, a, b = best
+        a, b = min(((a, b) for a in chain for b in left), key=lambda t: manhattan(*t))
         WIRES.append((net, a, b))
-        chain.append(left.pop(i))
+        chain.append(b); left.remove(b)
 
-# ------------------------------------------------------------------ check against the RevF netlist
+# ------------------------------------------------------------------ check
 parent = {}
 
 
@@ -151,238 +126,269 @@ def find(x):
     return x
 
 
-def union(a, b):
-    parent[find(a)] = find(b)
-
-
-for a, b in BRIDGES:
-    union(a, b)
 for _, a, b in WIRES:
-    union(a, b)
-errors = []
+    parent[find(a)] = find(b)
+errors, owner, used = [], {}, {}
 for net, pins in NETS.items():
-    roots = {find(PIN_HOLE[p]) for p in pins}
-    if len(roots) != 1:
-        errors.append(f"{net} is split: {pins}")
-owner = {}
-for net, pins in NETS.items():
+    if len({find(PIN_HOLE[p]) for p in pins}) != 1:
+        errors.append(f"{net} is split")
     for p in pins:
         r = find(PIN_HOLE[p])
         if owner.setdefault(r, net) != net:
             errors.append(f"short between {owner[r]} and {net}")
-used = {}
 for p, h in PIN_HOLE.items():
-    if h in used and used[h] != p:
+    if used.setdefault(h, p) != p:
         errors.append(f"hole {h} used by {used[h]} and {p}")
-    used[h] = p
-for net, pins in NETS.items():
-    for p in pins:
-        if p not in PIN_HOLE:
-            errors.append(f"{p} ({net}) has no hole")
+for ref, (a, b, _) in THT.items():      # a body must not lie over another lead
+    r = a[0]; c0, c1 = sorted((int(a[1:]), int(b[1:])))
+    for c in range(c0 + 1, c1):
+        if f"{r}{c}" in used:
+            errors.append(f"{ref} body covers {r}{c}")
 if errors:
-    print("\n".join(errors))
-    sys.exit("netlist check FAILED")
-print(f"netlist check OK: {len(NETS)} nets, {len(WIRES)} wires, {len(BRIDGES)} solder bridges")
+    print("\n".join(errors)); sys.exit("check FAILED")
+print(f"check OK: {len(NETS)} nets, {len(WIRES)} wires, no shorts")
 
 # ------------------------------------------------------------------ drawing
-S = 3.4 * 72 / 25.4      # 3.4 : 1
+S = 3.4 * 72 / 25.4
 
 
-def board(c, ox, oy, mirror, title, copper=True):
+def board(c, ox, oy, mirror, title, copper):
     def X(x): return ox + ((BW - x) if mirror else x) * S
     def Y(y): return oy - y * S
-    c.setFillColor(HexColor("#2f6f3e") if copper else HexColor("#d9c79a")); c.setStrokeColor(black)
-    c.rect(X(0) if not mirror else X(BW), Y(BH), BW * S, BH * S, fill=1)
-    c.setFillColor(black); c.setFont("UAB", 13)
-    c.drawString(ox, oy + 16, title)
-    c.setFont("UA", 6.5)
+    c.setFillColor(HexColor("#2f6f3e") if copper else HexColor("#d9c79a")); c.setStrokeColor(black); c.setLineWidth(1)
+    c.rect(X(BW) if mirror else X(0), Y(BH), BW * S, BH * S, fill=1)
+    c.setFillColor(black); c.setFont("UAB", 13); c.drawString(ox, oy + 16, title)
+    c.setFont("UAB", 7)
     for i in range(NC):
         x, _ = hole(f"A{i + 1}")
-        c.drawCentredString(X(x), Y(0) + 4, str(i + 1)); c.drawCentredString(X(x), Y(BH) - 9, str(i + 1))
+        c.drawCentredString(X(x), Y(0) + 4, str(i + 1)); c.drawCentredString(X(x), Y(BH) - 10, str(i + 1))
     for j in range(NR):
         _, y = hole(f"{ROWS[j]}1")
-        c.drawCentredString(X(-1.6) if not mirror else X(-1.6), Y(y) - 2, ROWS[j])
-        c.drawCentredString(X(BW + 1.6), Y(y) - 2, ROWS[j])
+        for xx in (-1.8, BW + 1.8):
+            c.drawCentredString(X(xx), Y(y) - 2.5, ROWS[j])
     for j in range(NR):
         for i in range(NC):
             x, y = hole(f"{ROWS[j]}{i + 1}")
             if copper:
-                c.setFillColor(HexColor("#c8a24a")); c.circle(X(x), Y(y), 0.9 * S, fill=1, stroke=0)
-            c.setFillColor(HexColor("#1b1b1b")); c.circle(X(x), Y(y), 0.45 * S, fill=1, stroke=0)
+                c.setFillColor(HexColor("#b8964a")); c.circle(X(x), Y(y), 0.85 * S, fill=1, stroke=0)
+            c.setFillColor(HexColor("#1b1b1b")); c.circle(X(x), Y(y), 0.4 * S, fill=1, stroke=0)
     return X, Y
 
 
-def label(c, X, Y, x, y, text, size=7, color=white):
-    c.setFillColor(color); c.setFont("UAB", size); c.drawCentredString(X(x), Y(y) - size / 3, text)
+def text(c, x, y, t, size=8, bold=False, color=black, centre=False):
+    c.setFillColor(color); c.setFont("UAB" if bold else "UA", size)
+    (c.drawCentredString if centre else c.drawString)(x, y, t)
 
 
-def draw_smd_and_bridges(c, X, Y):
-    for a, b in BRIDGES:
+def body_rect(ref):
+    b = CONN[ref][1]
+    return b[0] - 50, b[1] - 49.5, b[2] - 50, b[3] - 49.5
+
+
+LANES = (-0.42, 0.0, 0.42)      # three lanes inside each channel between two rows / columns of holes
+_htrack, _vtrack, ROUTES = {}, {}, {}
+
+
+def _free(tracks, key, lo, hi):
+    return all(hi < a - 0.6 or lo > b + 0.6 for a, b in tracks.get(key, []))
+
+
+def route_all():
+    """orthogonal routes: a -> along a's column to a row channel -> along it -> down a column channel next to b -> b.
+    Each horizontal and vertical run gets its own channel lane so that no two wires lie on top of each other."""
+    order = sorted(range(len(WIRES)), key=lambda i: -manhattan(WIRES[i][1], WIRES[i][2]))
+    for i in order:
+        net, a, b = WIRES[i]
         (x1, y1), (x2, y2) = hole(a), hole(b)
-        c.setStrokeColor(HexColor("#d0d0d0")); c.setLineWidth(5)
-        c.line(X(x1), Y(y1), X(x2), Y(y2))
-    for ref, (a, b, val) in SMD.items():
-        (x1, y1), (x2, y2) = hole(a), hole(b)
-        ext = 0.8 if ref[0] != "D" else 0.6
-        c.setFillColor(HexColor("#3a3a3a")); c.setStrokeColor(white); c.setLineWidth(0.6)
-        c.rect(X(min(x1, x2) - ext), Y(y1) - 0.75 * S, (abs(x2 - x1) + 2 * ext) * S, 1.5 * S, fill=1)
-        label(c, X, Y, (x1 + x2) / 2, y1 - 1.7, ref, 7.5, HexColor("#ffffff"))
-        if ref == "D1":   # cathode band at pad 1
-            c.setFillColor(white); c.rect(X(x1) - 0.3 * S, Y(y1) - 0.75 * S, 0.6 * S, 1.5 * S, fill=1, stroke=0)
+        if abs(y1 - y2) < 1e-6 or abs(x1 - x2) < 1e-6:
+            ROUTES[i] = [(x1, y1), (x2, y2)]
+            continue
+        r1, r2 = sorted((ROWS.index(a[0]), ROWS.index(b[0])))
+        side = 1 if x1 > x2 else -1
+        best = None
+        # candidate row channels between the two rows, nearest to a first
+        chans = sorted(range(max(0, r1 - 1), min(NR - 1, r2 + 1)), key=lambda k: abs(k + 0.5 - ROWS.index(a[0])))
+        for k in chans:
+            for ln in LANES:
+                yh = MY + (k + 0.5) * P + ln
+                xv0 = x2 + side * P / 2
+                for vl in LANES:
+                    xv = xv0 + vl
+                    lo, hi = sorted((x1, xv))
+                    vlo, vhi = sorted((yh, y2))
+                    if _free(_htrack, round(yh, 3), lo, hi) and _free(_vtrack, round(xv, 3), vlo, vhi):
+                        best = (yh, xv); break
+                if best: break
+            if best: break
+        if not best:
+            best = (MY + (r1 + 0.5) * P, x2 + side * P / 2)
+        yh, xv = best
+        _htrack.setdefault(round(yh, 3), []).append(tuple(sorted((x1, xv))))
+        _vtrack.setdefault(round(xv, 3), []).append(tuple(sorted((yh, y2))))
+        ROUTES[i] = [(x1, y1), (x1, yh), (xv, yh), (xv, y2), (x2, y2)]
 
 
-def page_top(c):
+def wire_path(i, a, b):
+    if not ROUTES:
+        route_all()
+    pts = ROUTES[i]
+    # number badge: on the longest segment, shifted along it by the wire index so badges do not collide
+    segs = list(zip(pts, pts[1:]))
+    s0, s1 = max(segs, key=lambda s: abs(s[0][0] - s[1][0]) + abs(s[0][1] - s[1][1]))
+    t = 0.3 + 0.4 * ((i * 0.618) % 1)
+    return pts, (s0[0] + (s1[0] - s0[0]) * t, s0[1] + (s1[1] - s0[1]) * t)
+
+
+def page_pad(c):
     W, H = landscape(A3)
-    X, Y = board(c, 40, H - 60, False,
-                 "Бік П'ЯТАЧКІВ (мідь) — модуль ESP32 у гніздах J1/J2, SMD, перемички, усі дроти")
+    X, Y = board(c, 40, H - 60, False, "1. Бік П'ЯТАЧКІВ — модуль ESP32 (гнізда J1/J2) і всі дроти", True)
     for ref in ("J1", "J2"):
         pins = CONN[ref][0]
         (x0, y0), (x1, y1) = hole(pins[0]), hole(pins[-1])
-        c.setStrokeColor(white); c.setLineWidth(1.2)
-        c.rect(X(x0) - 1.4 * S, Y(y1) - 1.4 * S, 2.8 * S, (y1 - y0 + 2.8) * S, fill=0)
-        label(c, X, Y, x0, y0 - 2.4, ref, 8)
-        c.setFont("UA", 5.5); c.setFillColor(white)
-        c.drawCentredString(X(x0), Y(y0) + 0.9 * S + 1, "1")
+        c.setStrokeColor(white); c.setLineWidth(1.4)
+        c.roundRect(X(x0) - 1.35 * S, Y(y1) - 1.35 * S, 2.7 * S, (y1 - y0 + 2.7) * S, 3, fill=0)
+        text(c, X(x0), Y(y0 - 2.6), ref, 9, True, white, True)
+        c.setFillColor(HexColor("#ff4040")); c.rect(X(x0) - 0.55 * S, Y(y0) - 0.55 * S, 1.1 * S, 1.1 * S, fill=1, stroke=0)
     (xa, ya), (xb, yb) = hole("A3"), hole("P12")
-    c.setDash(4, 3); c.setStrokeColor(HexColor("#9ad0ff")); c.setLineWidth(1)
-    c.rect(X(xa - 2.2), Y(yb + 2), (xb - xa + 4.4) * S, (yb - ya + 4) * S)
-    c.setDash()
-    c.setFont("UA", 7); c.setFillColor(HexColor("#9ad0ff"))
-    c.drawString(X(xa - 2), Y(yb + 3.6), "модуль WeAct ESP32-C5-A над гніздами (USB до верхнього краю, як на RevF)")
-    # J3..J7 sit on the other side; their pins come through and are soldered here
-    for ref, (pins, body, opening, txt) in CONN.items():
+    c.setDash(5, 3); c.setStrokeColor(HexColor("#a9d6ff")); c.setLineWidth(1.1)
+    c.rect(X(xa - 2.4), Y(yb + 2.4), (xb - xa + 4.8) * S, (yb - ya + 4.8) * S); c.setDash()
+    text(c, X(xa - 2.2), Y(yb + 4.0), "контур модуля WeAct ESP32-C5-A", 7, False, HexColor("#a9d6ff"))
+    for ref, (pins, body, opening, _) in CONN.items():      # leads coming through from the bare side
         if not body:
             continue
-        x0, y0, x1, y1 = body[0] - 50, body[1] - 49.5, body[2] - 50, body[3] - 49.5
-        c.setDash(2, 2); c.setStrokeColor(HexColor("#ffe08a")); c.setLineWidth(0.8)
-        c.rect(X(x0), Y(y1), (x1 - x0) * S, (y1 - y0) * S); c.setDash()
-        label(c, X, Y, (x0 + x1) / 2, y0 + 1.6 if opening != "↑" else y1 - 1.2, f"{ref} (з іншого боку) {opening}", 6.5, HexColor("#ffe08a"))
         for i, h in enumerate(pins):
             x, y = hole(h)
-            c.setStrokeColor(HexColor("#ff4040") if i == 0 else HexColor("#ffe08a")); c.setLineWidth(1.2)
-            c.rect(X(x) - 0.75 * S, Y(y) - 0.75 * S, 1.5 * S, 1.5 * S, fill=0)
-    draw_smd_and_bridges(c, X, Y)
-    for net, a, b in WIRES:
+            c.setStrokeColor(HexColor("#ff4040") if i == 0 else HexColor("#ffe08a")); c.setLineWidth(1.4)
+            c.rect(X(x) - 0.8 * S, Y(y) - 0.8 * S, 1.6 * S, 1.6 * S, fill=0)
+        hx, hy = hole(pins[0]); hx2, _ = hole(pins[-1])
+        ty = hy + (2.3 if opening != "↓" else -1.6)
+        text(c, X((hx + hx2) / 2) + (0 if opening in "↑↓" else -26), Y(ty) - 2, f"виводи {ref}", 7, True, HexColor("#ffe08a"), True)
+    for ref, (a, b, _) in THT.items():
+        for h in (a, b):
+            x, y = hole(h)
+            c.setStrokeColor(HexColor("#7fffd4")); c.setLineWidth(1.4)
+            c.circle(X(x), Y(y), 1.0 * S, fill=0)
         (x1, y1), (x2, y2) = hole(a), hole(b)
-        c.setStrokeColor(HexColor(COL.get(net, "#ffffff"))); c.setLineWidth(2.2)
-        c.line(X(x1), Y(y1), X(x2), Y(y2))
-        c.setFillColor(HexColor(COL.get(net, "#ffffff")))
-        c.circle(X(x1), Y(y1), 0.66 * S, fill=1, stroke=0); c.circle(X(x2), Y(y2), 0.66 * S, fill=1, stroke=0)
-    lx, ly = 40 + BW * S + 30, H - 70
-    c.setFillColor(black); c.setFont("UAB", 11); c.drawString(lx, ly, "Кола (колір дроту)")
-    ly -= 16
-    for net in sorted(NETS):
-        c.setFillColor(HexColor(COL.get(net, "#ffffff"))); c.rect(lx, ly - 2, 18, 8, fill=1, stroke=0)
-        c.setFillColor(black); c.setFont("UA", 9); c.drawString(lx + 24, ly, net)
-        ly -= 13
+        text(c, X((x1 + x2) / 2), Y(y1 - 1.5), f"виводи {ref}", 7, True, HexColor("#7fffd4"), True)
+    for i, (net, a, b) in enumerate(WIRES):      # wires: orthogonal, coloured, numbered
+        pts, mid = wire_path(i, a, b)
+        col = HexColor(COL[net])
+        p = c.beginPath(); p.moveTo(X(pts[0][0]), Y(pts[0][1]))
+        for q in pts[1:]:
+            p.lineTo(X(q[0]), Y(q[1]))
+        c.setLineJoin(1); c.setLineCap(1)
+        c.setStrokeColor(white); c.setLineWidth(3.8); c.drawPath(p, stroke=1, fill=0)
+        c.setStrokeColor(col); c.setLineWidth(2.3); c.drawPath(p, stroke=1, fill=0)
+        for q in (pts[0], pts[-1]):
+            c.setFillColor(col); c.circle(X(q[0]), Y(q[1]), 0.62 * S, fill=1, stroke=0)
+        c.setFillColor(white); c.setStrokeColor(col); c.setLineWidth(1.3)
+        c.circle(X(mid[0]), Y(mid[1]), 5.4, fill=1, stroke=1)
+        text(c, X(mid[0]), Y(mid[1]) - 2.4, str(i + 1), 6.5, True, black, True)
+    lx, ly = 40 + BW * S + 28, H - 70
+    text(c, lx, ly, "Дроти за колами (номер — у кружечку на дроті)", 11, True); ly -= 16
+    for net in sorted(NETS, key=lambda n: list(COL).index(n)):
+        nums = [str(i + 1) for i, w in enumerate(WIRES) if w[0] == net]
+        c.setFillColor(HexColor(COL[net])); c.rect(lx, ly - 2, 18, 8, fill=1, stroke=0)
+        text(c, lx + 24, ly, f"{net} — {NET_UA[net]}: № {', '.join(nums)}", 8.5)
+        ly -= 12.5
     ly -= 8
-    c.setFont("UAB", 10); c.drawString(lx, ly, "SMD (на п'ятачках, між двома сусідніми)"); ly -= 13
-    c.setFont("UA", 8.5)
-    for ref, (a, b, val) in SMD.items():
-        c.drawString(lx, ly, f"{ref}: {val} — {a} / {b}"); ly -= 12
-    ly -= 6
-    c.setFont("UAB", 10); c.drawString(lx, ly, "Перемички (сірі) між сусідніми п'ятачками"); ly -= 13
-    c.setFont("UA", 8.5)
-    br = [f"{a}—{b}" for a, b in BRIDGES]
-    for i in range(0, len(br), 6):
-        c.drawString(lx, ly, ",  ".join(br[i:i + 6])); ly -= 12
-    ly -= 6
-    for n in ["Плата одностороння: мідь — на боці модуля ESP32 (цей вигляд).",
-              "Гнізда J1/J2 — на боці п'ятачків, підняти на ~1,5 мм над платою і",
-              "пропаяти кожен вивід на його п'ятачку (або гнізда з довгими виводами).",
-              "Дроти до виводів гнізд — через відвід (кол. 2 для J1, кол. 13 для J2),",
-              "відвід з'єднаний з виводом гнізда перемичкою.",
-              "Дроти — ізольований МГТФ 0,2–0,35 мм², під модулем (зазор ~8 мм).",
-              "Квадрати — виводи J3–J7, що виходять з іншого боку (червоний — вивід 1);",
-              "паяти їх на цих п'ятачках до встановлення модуля ESP32.",
-              "D1: смужка катода — до I7; I8 під корпусом D1 не паяти.",
-              "Список дротів — аркуш 3."]:
-        c.drawString(lx, ly, n); ly -= 12
+    for n in ["Плата одностороння; цей бік — з п'ятачками (мідь).",
+              "Гнізда J1/J2 підняти на ~1,5 мм над платою, щоб пропаяти виводи;",
+              "дріт паяти на той самий п'ятачок, що й вивід гнізда.",
+              "Дроти — МГТФ 0,12–0,35 мм², лежать між рядами отворів;",
+              "номер у кружечку збігається зі списком на аркуші 3.",
+              "Червоний квадрат — вивід 1. Жовті квадрати — виводи роз'ємів J3–J7,",
+              "бірюзові кола — виводи D1, R1, R2 (усі вони стоять з іншого боку).",
+              "Порядок: роз'єми, D1, R1, R2 → гнізда → дроти → модуль ESP32."]:
+        text(c, lx, ly, n, 8.5); ly -= 12
 
 
-def page_bottom(c):
+def page_bare(c):
     W, H = landscape(A3)
-    X, Y = board(c, 40, H - 60, True, "Бік БЕЗ МІДІ (дзеркально) — бокові роз'єми JST XH J3–J7", copper=False)
+    X, Y = board(c, 40, H - 60, True, "2. Бік БЕЗ МІДІ (дзеркально) — роз'єми JST XH J3–J7, D1, R1, R2", False)
     for ref, (pins, body, opening, txt) in CONN.items():
         if body:
-            x0, y0, x1, y1 = body[0] - 50, body[1] - 49.5, body[2] - 50, body[3] - 49.5
-            c.setFillColor(HexColor("#f2f2f2")); c.setStrokeColor(black); c.setLineWidth(0.8)
+            x0, y0, x1, y1 = body_rect(ref)
+            c.setFillColor(HexColor("#f4f4f4")); c.setStrokeColor(black); c.setLineWidth(1)
             c.rect(X(x1), Y(y1), (x1 - x0) * S, (y1 - y0) * S, fill=1)
-            label(c, X, Y, (x0 + x1) / 2, (y0 + y1) / 2 + (2.6 if opening == "↑" else -2.6 if opening == "↓" else 0), f"{ref} {opening}", 9, black)
+            dy = 2.8 if opening == "↑" else -2.8 if opening == "↓" else 0
+            text(c, X((x0 + x1) / 2), Y((y0 + y1) / 2 + dy) - 3, f"{ref} {opening}", 10, True, black, True)
         for i, h in enumerate(pins):
             x, y = hole(h)
-            c.setFillColor(HexColor("#d62728") if i == 0 else HexColor("#555555"))
-            c.rect(X(x) - 0.6 * S, Y(y) - 0.6 * S, 1.2 * S, 1.2 * S, fill=1, stroke=0)
-    lx, ly = 40 + BW * S + 30, H - 70
-    c.setFillColor(black); c.setFont("UAB", 11); c.drawString(lx, ly, "Бік без міді"); ly -= 16
-    c.setFont("UA", 8.5)
+            col = (HexColor("#d62728") if i == 0 else HexColor("#555555")) if body else HexColor("#9a9a9a")
+            c.setFillColor(col); c.rect(X(x) - 0.6 * S, Y(y) - 0.6 * S, 1.2 * S, 1.2 * S, fill=1, stroke=0)
+    for ref, (a, b, val) in THT.items():
+        (x1, y1), (x2, y2) = hole(a), hole(b)
+        c.setStrokeColor(HexColor("#8a8a8a")); c.setLineWidth(1.6)
+        c.line(X(x1), Y(y1), X(x2), Y(y2))
+        bl = 5.2 if ref == "D1" else 6.3
+        xm = (x1 + x2) / 2
+        c.setFillColor(HexColor("#222222") if ref == "D1" else HexColor("#c9a777")); c.setStrokeColor(black); c.setLineWidth(0.8)
+        c.roundRect(X(xm + bl / 2), Y(y1) - 1.2 * S, bl * S, 2.4 * S, 4, fill=1)
+        if ref == "D1":      # cathode band at the end towards lead 1
+            xc = xm + (bl / 2 - 0.8) * (1 if x1 > x2 else -1)
+            c.setFillColor(HexColor("#d0d0d0")); c.rect(X(xc) - 0.35 * S, Y(y1) - 1.2 * S, 0.7 * S, 2.4 * S, fill=1, stroke=0)
+        for h in (a, b):
+            x, y = hole(h)
+            c.setFillColor(HexColor("#555555")); c.circle(X(x), Y(y), 0.55 * S, fill=1, stroke=0)
+        text(c, X(xm), Y(y1 - 2.0), ref, 10, True, black, True)
+    lx, ly = 40 + BW * S + 28, H - 70
+    text(c, lx, ly, "Бік без міді", 11, True); ly -= 16
     for ref, (pins, body, opening, txt) in CONN.items():
         if body:
-            c.drawString(lx, ly, f"{ref}: {txt}, вивід 1 = {pins[0]} (червоний)"); ly -= 12
+            text(c, lx, ly, f"{ref}: {txt}; вивід 1 = {pins[0]} (червоний)", 8.5); ly -= 12
+    ly -= 4
+    for ref, (a, b, val) in THT.items():
+        text(c, lx, ly, f"{ref}: {val}", 8.5); ly -= 12
     ly -= 6
-    for n in ["Роз'єми J3–J7 — бокові S*B-XH-A, на тих самих місцях і в тому самому",
-              "напрямку, що й на RevF (стрілка — бік, з якого вставляється вилка XHP).",
-              "Виводи проходять наскрізь і паяються з боку п'ятачків.",
-              "Крок XH 2,5 мм у сітці 2,54 мм: у 8-контактного J4 злегка розвести виводи.",
-              "Вигляд дзеркальний: колонка 1 праворуч.",
-              "Сірі квадрати в колонках 3 і 12 — кінці виводів гнізд J1/J2 (не паяти тут)."]:
-        c.drawString(lx, ly, n); ly -= 12
+    for n in ["Роз'єми — бокові S*B-XH-A, на тих самих місцях і в тому самому напрямку,",
+              "що й на RevF; стрілка — бік, з якого вставляється вилка XHP.",
+              "Усі виводи проходять наскрізь і паяються з боку п'ятачків (аркуш 1).",
+              "D1, R1, R2 — вивідні, лежать на платі, виводи з кроком 10,16 мм (4 отвори).",
+              "D1: смужка катода — до H5 (бік гнізда J1).",
+              "У 8-контактного J4 крок 2,5 мм у сітці 2,54 мм — злегка розвести виводи.",
+              "Сірі квадрати в колонках 3 і 12 — кінці виводів гнізд J1/J2.",
+              "Вигляд дзеркальний: колонка 1 праворуч."]:
+        text(c, lx, ly, n, 8.5); ly -= 12
 
 
-def page_list(c, revf_shift):
+def page_list(c, shift):
     W, H = landscape(A3)
-    c.setFillColor(black); c.setFont("UAB", 14)
-    c.drawString(40, H - 50, "Монтажна плата 55×70 мм (20×27 отворів, крок 2,54) — плата-носій RevF: список дротів і перевірка")
-    c.setFont("UA", 9)
-    y = H - 75
-    c.drawString(40, y, f"Перевірка: усі {len(NETS)} кіл RevF відтворено, коротких замикань між колами немає "
-                        f"({len(WIRES)} дротів, {len(BRIDGES)} перемички). Розмітка: ряд A–T + колонка 1–27, вигляд зверху.")
-    y -= 22
-    c.setFont("UAB", 9)
-    cols = [40, 75, 200, 260, 320]
-    for x, t in zip(cols, ["№", "Коло", "Від", "До", "Довжина, мм"]):
-        c.drawString(x, y, t)
-    c.setFont("UA", 9)
-    y -= 14
-    for i, (net, a, b) in enumerate(sorted(WIRES, key=lambda w: (w[0], w[1]))):
-        if y < 60:
-            y = H - 97; cols = [x + 400 for x in cols]
-            c.setFont("UAB", 9)
-            for x, t in zip(cols, ["№", "Коло", "Від", "До", "Довжина, мм"]):
-                c.drawString(x, y + 14, t)
-            c.setFont("UA", 9)
-        c.setFillColor(HexColor(COL.get(net, "#000000"))); c.rect(cols[0] - 12, y - 1, 8, 8, fill=1, stroke=0)
-        c.setFillColor(black)
-        for x, t in zip(cols, [str(i + 1), net, a, b, f"{dist(a, b) + 8:.0f}"]):
-            c.drawString(x, y, t)
-        y -= 13
-    # pin map
-    x0 = 700
-    yy = H - 115
-    c.setFont("UAB", 10); c.drawString(x0, yy + 14, "Виводи → отвори")
-    c.setFont("UA", 8)
-    for net in sorted(NETS):
+    text(c, 40, H - 50, "3. Монтажна плата 55×70 (20×27, крок 2,54, п'ятачки з одного боку) — список дротів", 14, True)
+    text(c, 40, H - 72, f"Перевірка за нетлістом RevF (без 33 Ом і без конденсаторів): {len(NETS)} кіл з'єднано, "
+                        f"замикань немає, {len(WIRES)} дротів. Отвір: ряд A–T + колонка 1–27, вигляд з боку п'ятачків.", 9)
+    y = H - 100
+    cols = [40, 70, 160, 330, 380, 430]
+    for x, t in zip(cols, ["№", "Коло", "Призначення", "Від", "До", "Довжина, мм"]):
+        text(c, x, y, t, 9.5, True)
+    y -= 16
+    for i, (net, a, b) in enumerate(WIRES):
+        c.setFillColor(HexColor(COL[net])); c.rect(cols[0] - 14, y - 1, 9, 9, fill=1, stroke=0)
+        for x, t in zip(cols, [str(i + 1), net, NET_UA[net], a, b, f"{manhattan(a, b) + 10:.0f}"]):
+            text(c, x, y, t, 9.5)
+        y -= 15
+    x0, yy = 600, H - 100
+    text(c, x0, yy, "Виводи → отвори", 10.5, True); yy -= 15
+    for net in sorted(NETS, key=lambda n: list(COL).index(n)):
         line = f"{net}: " + ", ".join(f"{p}={PIN_HOLE[p]}" for p in NETS[net])
         while line:
-            c.drawString(x0, yy, line[:88]); line = line[88:]; yy -= 11
+            text(c, x0, yy, line[:95], 8.5); line = line[95:]; yy -= 11.5
         yy -= 2
     yy -= 10
-    c.setFont("UAB", 10); c.drawString(x0, yy, "Відхилення від RevF (зсув виводів при прив'язці до сітки), мм"); yy -= 13
-    c.setFont("UA", 8)
-    for k, v in revf_shift.items():
-        c.drawString(x0, yy, f"{k}: ΔX {v[0]:+.2f}, ΔY {v[1]:+.2f}"); yy -= 11
+    text(c, x0, yy, "Відмінності від плати RevF", 10.5, True); yy -= 14
+    for n in ["• Без R4, R5 (33 Ом): SCK і MOSI модуля з'єднані з TFT напряму.",
+              "• Без C1, C2, C3: живлення модуля — від його власних конденсаторів.",
+              "• D1 — вивідний 1N5819 замість SS14; R1, R2 — вивідні 0,25 Вт.",
+              "• Плата 55 мм проти 54 мм: паз корпусу підпиляти ~1 мм (ряди A і T вільні).",
+              "• Гнізда підняті на ~1,5 мм: модуль ESP32 вищий на стільки ж.",
+              "• Зсув виводів від RevF (прив'язка до сітки, сітка відцентрована), мм:"]:
+        text(c, x0, yy, n, 9); yy -= 12.5
+    for k, v in shift.items():
+        text(c, x0 + 14, yy, f"{k}: ΔX {v[0]:+.2f}, ΔY {v[1]:+.2f}", 8.5); yy -= 11
     yy -= 8
-    for n in ["Сітка отворів вважається відцентрованою на платі; якщо поля на вашій платі",
-              "інші, роз'єми й модуль зсунуться на ту саму величину.",
-              "Гнізда J1/J2 підняті ~1,5 мм: модуль ESP32 вищий на стільки ж (до TFT лишається ~1 мм).",
-              "Плата 55 мм проти 54 мм у RevF: паз корпусу JKBH-100-001 — підпиляти ~1 мм",
-              "по довгих сторонах або сточити край монтажки до 54 мм (рядки A і T — без деталей).",
-              "Перед увімкненням: прозвонити +5V_IN, +5V_WEACT, +3V3 на GND — без короткого.",
-              "D1 (SS14): смужка катода — до I7 (живлення модуля, +5V_WEACT)."]:
-        c.drawString(x0, yy, n); yy -= 11
+    text(c, x0, yy, "Перед увімкненням прозвонити на GND: +5V_IN, +5V_WEACT, +3V3 — без короткого.", 9)
 
 
-# RevF -> perfboard pin shifts (RevF board origin (50, 50); perfboard centred, origin (50, 49.5))
 REVF_PIN1 = {"J1": (56.00, 53.00), "J2": (78.86, 53.00), "J3": (74.25, 61.49), "J4": (98.00, 65.75),
              "J5": (115.00, 87.27), "J6": (74.25, 90.00), "J7": (103.50, 87.27)}
 shift = {}
@@ -392,16 +398,14 @@ for ref, (x, y) in REVF_PIN1.items():
 
 out = HERE / "Perfboard_55x70_RevF.pdf"
 c = canvas.Canvas(str(out), pagesize=landscape(A3))
-c.setTitle("Монтажна плата 55×70 — плата-носій RevF")
-page_top(c); c.showPage()
-page_bottom(c); c.showPage()
+c.setTitle("ТИМЧАСОВО: монтажна плата 55×70 — плата-носій RevF")
+page_pad(c); c.showPage()
+page_bare(c); c.showPage()
 page_list(c, shift); c.showPage()
 c.save()
 with open(HERE / "wires_55x70.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(["№", "коло", "від", "до", "довжина_мм"])
-    for i, (net, a, b) in enumerate(sorted(WIRES, key=lambda w: (w[0], w[1]))):
-        w.writerow([i + 1, net, a, b, round(dist(a, b) + 8)])
+    for i, (net, a, b) in enumerate(WIRES):
+        w.writerow([i + 1, net, a, b, round(manhattan(a, b) + 10)])
 print("written", out)
-for k, v in shift.items():
-    print(k, "shift %.2f %.2f" % v)
