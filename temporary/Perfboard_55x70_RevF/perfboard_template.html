@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Монтажна плата 55×70 — інтерактивна розводка</title>
+<style>
+  :root { --bg:#f4f2ee; --panel:#fff; --ink:#1d1d1f; --mute:#6b6b70; --line:#dedad2; --acc:#1f5fd0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.45 system-ui, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--bg);
+         display:grid; grid-template-columns:minmax(0,1fr) 390px; grid-template-rows:100vh; height:100vh; overflow:hidden; }
+  #left { display:flex; flex-direction:column; min-width:0; min-height:0; height:100vh; }
+  header { padding:10px 16px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; border-bottom:1px solid var(--line); background:var(--panel); }
+  header h1 { font-size:16px; margin:0 8px 0 0; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .seg button { border:0; background:#fff; padding:6px 12px; cursor:pointer; font:inherit; }
+  .seg button.on { background:var(--acc); color:#fff; }
+  header .hint { color:var(--mute); font-size:12px; }
+  #stage { flex:1; min-height:0; padding:10px; overflow:hidden; }
+  svg { width:100%; height:100%; display:block; user-select:none; }
+  aside { background:var(--panel); border-left:1px solid var(--line); overflow:auto; padding:14px 16px; }
+  aside h2 { font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--mute); margin:16px 0 6px; }
+  .nets { display:grid; grid-template-columns:1fr 1fr; gap:4px; }
+  .net { display:flex; align-items:center; gap:6px; padding:5px 7px; border:1px solid var(--line); border-radius:7px; cursor:pointer; font-size:12.5px; background:#fff; }
+  .net:hover { border-color:#aaa; }
+  .net.on { border-color:var(--ink); box-shadow:0 0 0 1px var(--ink) inset; }
+  .net .sw { width:14px; height:6px; border-radius:3px; flex:none; }
+  .net .g { margin-left:auto; color:var(--mute); font-variant-numeric:tabular-nums; }
+  #card { border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#fbfaf7; }
+  #card .t { font-size:18px; font-weight:700; display:flex; align-items:center; gap:8px; }
+  #card .t .sw { width:22px; height:8px; border-radius:4px; }
+  #card .sub { color:var(--mute); margin-bottom:8px; }
+  .big { font-size:15px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin:8px 0; }
+  .big b { font-size:20px; }
+  table { border-collapse:collapse; width:100%; font-size:12.5px; }
+  td, th { text-align:left; padding:4px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--mute); font-weight:600; }
+  code { background:#eef1f7; padding:1px 5px; border-radius:4px; font-size:12.5px; }
+  pre { background:#1e2229; color:#e8e8e8; padding:8px 10px; border-radius:7px; font-size:12px; white-space:pre-wrap; word-break:break-all; margin:6px 0 0; }
+  .note { background:#fff6dc; border:1px solid #f0dc9a; border-radius:7px; padding:6px 9px; margin-top:8px; font-size:12.5px; }
+  tr.wr { cursor:pointer; } tr.wr:hover td { background:#f0f3fa; } tr.wr.on td { background:#e2e9f8; }
+  .empty { color:var(--mute); }
+  /* svg */
+  .wire path { fill:none; stroke-linejoin:round; stroke-linecap:round; }
+  .wire .halo { stroke:#fff; stroke-width:.95; opacity:.85; }
+  .wire .core { stroke-width:.5; }
+  .wire { cursor:pointer; transition:opacity .15s; }
+  .wire .hit { stroke:transparent; stroke-width:1.8; }
+  .dim .wire { opacity:.12; }
+  .dim .wire.sel { opacity:1; }
+  .wire.sel .core { stroke-width:.75; }
+  .wire.one .halo { stroke:#ffeb3b; stroke-width:1.5; opacity:1; }
+  .badge circle { stroke:#fff; stroke-width:.18; }
+  .badge text { font-size:1.15px; font-weight:700; fill:#fff; text-anchor:middle; dominant-baseline:central; pointer-events:none; }
+  .hole { cursor:pointer; }
+  .hole:hover .pad { stroke:#fff; stroke-width:.25; }
+  .pinmark { fill:none; stroke-width:.35; }
+  .hl .pinmark { stroke-width:.6; }
+  .lbl { font-size:1.35px; fill:#fff; font-weight:700; pointer-events:none; paint-order:stroke; stroke:#1d3d24; stroke-width:.35px; stroke-linejoin:round; }
+  .lbl.dark { fill:#3a2d10; stroke:#f3ead2; }
+  .axis { font-size:1.2px; fill:#555; text-anchor:middle; dominant-baseline:central; }
+</style>
+</head>
+<body>
+<div id="left">
+  <header>
+    <h1>Монтажна плата 55×70 мм (замість RevF)</h1>
+    <div class="seg" id="side">
+      <button data-v="pad" class="on">Бік п'ятачків (ESP32, дроти)</button>
+      <button data-v="bare">Бік без міді (роз'єми)</button>
+    </div>
+    <span class="hint">Клацніть дріт, отвір або коло праворуч. Esc — зняти виділення.</span>
+  </header>
+  <div id="stage"><svg id="svg"></svg></div>
+</div>
+<aside>
+  <div id="card"><div class="empty">Виберіть дріт, отвір або коло, щоб побачити, на який вивід ESP32 (номер піна в Arduino) і на який роз'єм воно йде.</div></div>
+  <h2>Сигнали → GPIO ESP32 (пін Arduino)</h2>
+  <div class="nets" id="sig"></div>
+  <h2>Живлення</h2>
+  <div class="nets" id="pwr"></div>
+  <h2>Роз'єми</h2>
+  <div id="conns"></div>
+</aside>
+<script>
+const D = /*DATA*/null;
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("svg");
+let side = "pad", selNet = null, selWire = null;
+
+const hole = h => { const r = D.ROWS.indexOf(h[0]), c = +h.slice(1) - 1; return [D.MX + c * D.P, D.MY + r * D.P]; };
+const X = x => side === "pad" ? x : D.BW - x;
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+
+// pin bookkeeping
+const PIN_HOLE = {}, HOLE_PIN = {}, PIN_NET = {};
+for (const [ref, c] of Object.entries(D.conn)) c.pins.forEach((h, i) => { PIN_HOLE[`${ref}.${i + 1}`] = h; });
+for (const [ref, t] of Object.entries(D.tht)) { PIN_HOLE[`${ref}.1`] = t[0]; PIN_HOLE[`${ref}.2`] = t[1]; }
+for (const [p, h] of Object.entries(PIN_HOLE)) HOLE_PIN[h] = p;
+for (const [n, ps] of Object.entries(D.nets)) ps.forEach(p => PIN_NET[p] = n);
+
+function pinText(p) {
+  const [ref, k] = p.split("."), n = +k;
+  if (ref === "J1" || ref === "J2") {
+    const net = PIN_NET[p];
+    const g = D.gpio[net] !== undefined ? `GPIO${D.gpio[net]}` : (D.power[net] || "");
+    return `ESP32, гніздо ${ref} вивід ${n}${g ? " — " + g : ""}`;
+  }
+  if (D.dev[ref]) return `${ref}.${n} → ${D.dev[ref][0]}: ${D.dev[ref][1][n - 1]}`;
+  if (ref === "D1") return n === 1 ? "D1 1N5819, катод (смужка)" : "D1 1N5819, анод";
+  if (ref === "R1") return `R1 4,7 кОм, вивід ${n}`;
+  if (ref === "R2") return `R2 10 кОм, вивід ${n}`;
+  return p;
+}
+const wlen = w => { let s = 0; for (let i = 1; i < w.pts.length; i++) s += Math.abs(w.pts[i][0] - w.pts[i-1][0]) + Math.abs(w.pts[i][1] - w.pts[i-1][1]); return s; };
+
+function draw() {
+  svg.innerHTML = "";
+  const m = 5;
+  svg.setAttribute("viewBox", `${-m} ${-m} ${D.BW + 2 * m} ${D.BH + 2 * m}`);
+  const root = el("g", { class: selNet ? "dim" : "" }, svg);
+  const copper = side === "pad";
+  el("rect", { x: 0, y: 0, width: D.BW, height: D.BH, rx: .8, fill: copper ? "#2f6f3e" : "#d9c79a", stroke: "#222", "stroke-width": .25 }, root);
+  // axes
+  for (let c = 1; c <= D.NC; c++) { const [x] = hole("A" + c); el("text", { x: X(x), y: -1.6, class: "axis" }, root).textContent = c; el("text", { x: X(x), y: D.BH + 1.6, class: "axis" }, root).textContent = c; }
+  for (let r = 0; r < D.NR; r++) { const [, y] = hole(D.ROWS[r] + "1"); for (const xx of [-1.8, D.BW + 1.8]) el("text", { x: xx, y, class: "axis" }, root).textContent = D.ROWS[r]; }
+
+  // ESP32 sockets and module outline (pad side component)
+  const [xa, ya] = hole("A3"), [xb, yb] = hole("P12");
+  el("rect", { x: Math.min(X(xa - 2.4), X(xb + 2.4)), y: ya - 2.4, width: xb - xa + 4.8, height: yb - ya + 4.8, fill: "none",
+    stroke: copper ? "#a9d6ff" : "#7a6a40", "stroke-width": .2, "stroke-dasharray": copper ? "1 .6" : ".4 .6" }, root);
+  el("text", { x: X(xa - 2.2) + (copper ? 0 : -18), y: yb + 3.6, class: "lbl" + (copper ? "" : " dark"), style: "font-weight:400;font-size:1.2px" }, root)
+    .textContent = copper ? "контур модуля WeAct ESP32-C5-A" : "модуль ESP32 — з іншого боку";
+  for (const ref of ["J1", "J2"]) {
+    const ps = D.conn[ref].pins, [x0, y0] = hole(ps[0]), [, y1] = hole(ps[ps.length - 1]);
+    el("rect", { x: X(x0) - 1.35, y: y0 - 1.35, width: 2.7, height: y1 - y0 + 2.7, rx: .4, fill: "none", stroke: copper ? "#fff" : "#7a6a40", "stroke-width": .25 }, root);
+    el("text", { x: X(x0) - .9, y: y0 - 1.8, class: "lbl" + (copper ? "" : " dark") }, root).textContent = ref;
+  }
+  // THT parts (bare side bodies)
+  for (const [ref, [a, b]] of Object.entries(D.tht)) {
+    const [x1, y1] = hole(a), [x2] = hole(b), lo = Math.min(X(x1), X(x2)), hi = Math.max(X(x1), X(x2));
+    const g = el("g", { opacity: copper ? .45 : 1 }, root);
+    el("line", { x1: lo, y1, x2: hi, y2: y1, stroke: "#777", "stroke-width": .35 }, g);
+    const bw = ref === "D1" ? 5.2 : 6.2, bh = ref === "D1" ? 2.6 : 2.2, cx = (lo + hi) / 2;
+    el("rect", { x: cx - bw / 2, y: y1 - bh / 2, width: bw, height: bh, rx: bh / 2, fill: ref === "D1" ? "#222" : "#c9a878", stroke: "#333", "stroke-width": .15, "stroke-dasharray": copper ? ".4 .3" : "" }, g);
+    if (ref === "D1") { const cxk = X(x1) < X(x2) ? cx - bw / 2 + .7 : cx + bw / 2 - .7; el("rect", { x: cxk - .3, y: y1 - bh / 2, width: .6, height: bh, fill: "#ddd" }, g); }
+    el("text", { x: cx, y: y1 + .45, class: "lbl", "text-anchor": "middle", style: `font-size:1.1px;fill:${ref === "D1" ? "#fff" : "#3a2d10"}` }, g).textContent = ref;
+  }
+  // connector bodies (bare side)
+  for (const ref of ["J3", "J4", "J5", "J6", "J7"]) {
+    const ps = D.conn[ref].pins.map(hole);
+    const xs = ps.map(p => X(p[0])), ys = ps.map(p => p[1]);
+    const g = el("g", { opacity: copper ? .35 : 1 }, root);
+    el("rect", { x: Math.min(...xs) - 1.9, y: Math.min(...ys) - 1.9, width: Math.max(...xs) - Math.min(...xs) + 3.8, height: Math.max(...ys) - Math.min(...ys) + 3.8,
+      rx: .5, fill: copper ? "none" : "#f5f5f0", stroke: copper ? "#fff" : "#444", "stroke-width": .22, "stroke-dasharray": copper ? ".6 .4" : "" }, g);
+  }
+
+  // holes
+  for (let r = 0; r < D.NR; r++) for (let c = 1; c <= D.NC; c++) {
+    const h = D.ROWS[r] + c, [x, y] = hole(h), p = HOLE_PIN[h];
+    const g = el("g", { class: "hole" + (p && PIN_NET[p] === selNet ? " hl" : "") }, root);
+    if (copper) el("circle", { class: "pad", cx: X(x), cy: y, r: .85, fill: "#b8964a" }, g);
+    else el("circle", { class: "pad", cx: X(x), cy: y, r: .85, fill: "transparent" }, g);
+    el("circle", { cx: X(x), cy: y, r: .4, fill: "#1b1b1b" }, g);
+    if (p) {
+      const net = PIN_NET[p];
+      el("circle", { class: "pinmark", cx: X(x), cy: y, r: 1.05, stroke: net ? D.col[net] : "#999" }, g);
+      if (p === "J1.1" || p === "J2.1") el("rect", { x: X(x) - .55, y: y - .55, width: 1.1, height: 1.1, fill: "#ff4040" }, g);
+    }
+    const t = el("title", {}, g); t.textContent = h + (p ? ` — ${pinText(p)}${PIN_NET[p] ? " (" + PIN_NET[p] + ")" : ""}` : "");
+    g.addEventListener("click", ev => { ev.stopPropagation(); if (p && PIN_NET[p]) select(PIN_NET[p], null, p); else if (p) showPin(p); });
+  }
+  // wires
+  const wg = el("g", { opacity: copper ? 1 : .5 }, root);
+  for (const w of D.wires) {
+    const d = "M" + w.pts.map(p => `${X(p[0])},${p[1]}`).join(" L");
+    const g = el("g", { class: "wire" + (w.net === selNet ? " sel" : "") + (w.n === selWire ? " one" : "") }, wg);
+    el("path", { class: "halo", d }, g);
+    el("path", { class: "core", d, stroke: D.col[w.net] }, g);
+    el("path", { class: "hit", d }, g);
+    const t = el("title", {}, g); t.textContent = `Дріт ${w.n}: ${w.net} ${w.a} → ${w.b}`;
+    g.addEventListener("click", ev => { ev.stopPropagation(); select(w.net, w.n); });
+  }
+  // badges on top
+  for (const w of D.wires) {
+    let best = null, bl = -1;
+    for (let i = 1; i < w.pts.length; i++) { const l = Math.abs(w.pts[i][0] - w.pts[i-1][0]) + Math.abs(w.pts[i][1] - w.pts[i-1][1]); if (l > bl) { bl = l; best = [w.pts[i-1], w.pts[i]]; } }
+    const t = .3 + .4 * ((w.n - 1) * .618 % 1);
+    const bx = best[0][0] + (best[1][0] - best[0][0]) * t, by = best[0][1] + (best[1][1] - best[0][1]) * t;
+    const g = el("g", { class: "badge wire" + (w.net === selNet ? " sel" : ""), opacity: copper ? 1 : .6 }, wg);
+    el("circle", { cx: X(bx), cy: by, r: .95, fill: D.col[w.net] }, g);
+    el("text", { x: X(bx), y: by }, g).textContent = w.n;
+    g.addEventListener("click", ev => { ev.stopPropagation(); select(w.net, w.n); });
+  }
+  // connector labels
+  for (const ref of ["J3", "J4", "J5", "J6", "J7"]) {
+    const ps = D.conn[ref].pins.map(hole);
+    const xs = ps.map(p => X(p[0])), ys = ps.map(p => p[1]);
+    const t = el("text", { x: Math.min(...xs) - 1.7, y: Math.min(...ys) - 2.45, class: "lbl" + (copper ? "" : " dark") }, root);
+    t.textContent = `${ref} ${D.dev[ref][0]}`;
+  }
+}
+
+function netGpio(net) {
+  if (D.gpio[net] !== undefined) return `GPIO${D.gpio[net]}`;
+  return D.power[net] || "—";
+}
+
+function select(net, wire = null, pin = null) {
+  selNet = net; selWire = wire;
+  draw(); lists();
+  const pins = D.nets[net], esp = pins.filter(p => /^J[12]\./.test(p)), other = pins.filter(p => !/^J[12]\./.test(p));
+  const ws = D.wires.filter(w => w.net === net);
+  let h = `<div class="t"><span class="sw" style="background:${D.col[net]}"></span>${net}</div><div class="sub">${D.net_ua[net] || ""}</div>`;
+  if (D.gpio[net] !== undefined) {
+    h += `<div class="big">ESP32: <b>GPIO${D.gpio[net]}</b> — у скетчі Arduino пін <b>${D.gpio[net]}</b><br>
+      <span style="color:var(--mute)">${esp.map(p => `гніздо ${p.replace(".", " вивід ")}, отвір ${PIN_HOLE[p]}`).join("; ")} · у прошивці: ${D.arduino[net]}</span></div>`;
+  } else if (esp.length) {
+    h += `<div class="big">ESP32: вивід <b>${D.power[net]}</b><br><span style="color:var(--mute)">${esp.map(p => `гніздо ${p.replace(".", " вивід ")}, отвір ${PIN_HOLE[p]}`).join("; ")}</span></div>`;
+  } else {
+    h += `<div class="big">На ESP32 напряму не йде</div>`;
+  }
+  h += `<table><tr><th>Куди</th><th>Отвір</th></tr>` +
+    pins.map(p => `<tr${p === pin ? ' style="background:#e2e9f8"' : ""}><td>${pinText(p)}</td><td><code>${PIN_HOLE[p]}</code></td></tr>`).join("") + `</table>`;
+  if (D.note[net]) h += `<div class="note">${D.note[net]}</div>`;
+  h += `<h2>Дроти (${ws.length})</h2><table><tr><th>№</th><th>Від</th><th>До</th><th>мм</th></tr>` +
+    ws.map(w => `<tr class="wr${w.n === wire ? " on" : ""}" data-n="${w.n}"><td><b>${w.n}</b></td><td>${w.a} <span style="color:var(--mute)">${HOLE_PIN[w.a] || ""}</span></td><td>${w.b} <span style="color:var(--mute)">${HOLE_PIN[w.b] || ""}</span></td><td>${Math.round(wlen(w) + 6)}</td></tr>`).join("") + `</table>`;
+  if (D.gpio[net] !== undefined) {
+    const name = net === "ONEWIRE" ? "DS18B20_GPIO" : net === "RELAY_IN" ? "RELAY_GPIO" : net.replace("BTN_", "BUTTON_");
+    h += `<pre>static constexpr int ${name} = ${D.gpio[net]};   // hardware_config.h</pre>`;
+  }
+  const card = document.getElementById("card"); card.innerHTML = h;
+  card.querySelectorAll("tr.wr").forEach(tr => tr.addEventListener("click", () => select(net, +tr.dataset.n)));
+}
+
+function showPin(p) {
+  selNet = null; selWire = null; draw(); lists();
+  document.getElementById("card").innerHTML = `<div class="t">${p}</div><div class="sub">${pinText(p)}, отвір <code>${PIN_HOLE[p]}</code></div><div class="big">Не підключено</div>`;
+}
+
+function lists() {
+  const sig = document.getElementById("sig"), pwr = document.getElementById("pwr");
+  sig.innerHTML = ""; pwr.innerHTML = "";
+  const nets = Object.keys(D.col).filter(n => D.nets[n]);
+  for (const n of nets) {
+    const d = document.createElement("div");
+    d.className = "net" + (n === selNet ? " on" : "");
+    d.innerHTML = `<span class="sw" style="background:${D.col[n]}"></span>${n}<span class="g">${netGpio(n)}</span>`;
+    d.onclick = () => select(n);
+    (D.gpio[n] !== undefined ? sig : pwr).appendChild(d);
+  }
+  const cn = document.getElementById("conns");
+  cn.innerHTML = Object.entries(D.dev).map(([ref, [name, pins]]) =>
+    `<table style="margin-bottom:8px"><tr><th colspan="4">${ref} — ${name}</th></tr>` +
+    pins.map((pn, i) => { const p = `${ref}.${i + 1}`, net = PIN_NET[p];
+      return `<tr class="wr${net && net === selNet ? " on" : ""}" data-net="${net || ""}" data-p="${p}"><td>${i + 1}</td><td>${pn}</td><td>${net ? `<span class="sw" style="display:inline-block;width:10px;height:6px;border-radius:3px;background:${D.col[net]}"></span> ${net}` : "—"}</td><td>${net ? netGpio(net) : ""}</td></tr>`; }).join("") + `</table>`).join("");
+  cn.querySelectorAll("tr.wr").forEach(tr => tr.addEventListener("click", () => tr.dataset.net ? select(tr.dataset.net, null, tr.dataset.p) : showPin(tr.dataset.p)));
+}
+
+document.querySelectorAll("#side button").forEach(b => b.onclick = () => {
+  side = b.dataset.v; document.querySelectorAll("#side button").forEach(x => x.classList.toggle("on", x === b)); draw();
+});
+svg.addEventListener("click", () => { selNet = null; selWire = null; draw(); lists(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") { selNet = null; selWire = null; draw(); lists(); } });
+draw(); lists();
+</script>
+</body>
+</html>

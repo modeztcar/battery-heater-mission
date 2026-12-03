@@ -1,0 +1,3344 @@
+{
+ "parts": {
+  "case": {
+   "folder": "01_Деталі",
+   "name": "JKBH-100-001_Корпус_верхній",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_01_Upper_case_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-100-001",
+   "desc": "Корпус верхній",
+   "mat": "PETG (допускається ASA)"
+  },
+  "cover": {
+   "folder": "01_Деталі",
+   "name": "JKBH-100-002_Кришка_нижня",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_02_Lower_cover_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-100-002",
+   "desc": "Кришка нижня",
+   "mat": "PETG (допускається ASA)"
+  },
+  "cradle": {
+   "folder": "01_Деталі",
+   "name": "JKBH-100-003_Опора_модуля_кнопок",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_Button_Cradle_RevD_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-100-003",
+   "desc": "Опора модуля кнопок",
+   "mat": "PETG"
+  },
+  "retainer": {
+   "folder": "01_Деталі",
+   "name": "JKBH-100-004_Утримувач_ESP32",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_32_ESP32_retainer_RevM.SLDPRT",
+   "prep": [
+    "move",
+    [
+     56.75,
+     60.1,
+     14.45
+    ]
+   ],
+   "pn": "JKBH-100-004",
+   "desc": "Утримувач ESP32 U-подібний",
+   "mat": "PETG"
+  },
+  "spacer": {
+   "folder": "01_Деталі",
+   "name": "JKBH-100-005_Рамка_скла_опційна",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/JKBH-100-005_Glass_spacer_52x36x1_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-100-005",
+   "desc": "Рамка скла 1 мм (опційна, у збірку не входить)",
+   "mat": "TPU 95A"
+  },
+  "glass": {
+   "folder": "01_Деталі",
+   "name": "JKBH-010-001_Скло_захисне",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P49_30_Protective_glass_52x36x2_RevI_RevI.SLDPRT",
+   "prep": [
+    "move",
+    [
+     37.93,
+     22.5,
+     29.45
+    ]
+   ],
+   "pn": "JKBH-010-001",
+   "desc": "Скло захисне 52×36×2",
+   "mat": "Скло листове 2 мм"
+  },
+  "pcb": {
+   "folder": "01_Деталі",
+   "name": "JKBH-200-001_Плата_друкована_RevF",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_03_Carrier_RevF.SLDPRT",
+   "prep": [
+    "keep",
+    [
+     4.0,
+     9.5,
+     5.0
+    ]
+   ],
+   "pn": "JKBH-200-001",
+   "desc": "Плата друкована RevF 70×54 (без компонентів)",
+   "mat": "FR-4 1,6 мм, 2 шари"
+  },
+  "tft": {
+   "folder": "02_Покупні_вироби",
+   "name": "GMT020-02-7P_Дисплей_TFT_2.0",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_TFT_GMT020_02_7P_RevI_PinRow2p8.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "GMT020-02-7P",
+   "desc": "Дисплей TFT 2,0\" 240×320 SPI (модуль з платою)",
+   "mat": ""
+  },
+  "keys": {
+   "folder": "02_Покупні_вироби",
+   "name": "SW1_Модуль_кнопок_3кн_35x14",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_Tact_Switch_Module_3bit_35x14_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "Модуль кнопок 35×14",
+   "desc": "Модуль кнопок, 3 кнопки, 35×14 (SW1)",
+   "mat": ""
+  },
+  "relay": {
+   "folder": "02_Покупні_вироби",
+   "name": "K1_Модуль_реле_FC-65_5V_30A",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_Relay_FC65_5V_30A_Detailed_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "FC-65",
+   "desc": "Модуль реле 5 В 30 А (K1)",
+   "mat": ""
+  },
+  "dcdc": {
+   "folder": "02_Покупні_вироби",
+   "name": "U2_Модуль_DC-DC_TPS54560_5V",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_TPS54560_40x20_5V_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "TPS54560 40×20",
+   "desc": "Модуль DC/DC TPS54560, вихід 5 В",
+   "mat": ""
+  },
+  "esp": {
+   "folder": "02_Покупні_вироби",
+   "name": "U1_WeAct_ESP32-C5-A",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_WeAct_ESP32_C5_A_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "WeAct ESP32-C5-A",
+   "desc": "Модуль ESP32-C5 WeAct (U1)",
+   "mat": ""
+  },
+  "xt60": {
+   "folder": "02_Покупні_вироби",
+   "name": "X1_XT60E-M_розєм_нагрівача",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_XT60E_M_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "XT60E-M",
+   "desc": "Роз'єм XT60E-M на панель (вихід нагрівача)",
+   "mat": ""
+  },
+  "pg7": {
+   "folder": "02_Покупні_вироби",
+   "name": "PG7_Гермоввід",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_PG7_cable_gland_RevJ.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "PG7",
+   "desc": "Гермоввід кабельний PG7 (кабель 3–6,5 мм)",
+   "mat": ""
+  },
+  "fuseh": {
+   "folder": "02_Покупні_вироби",
+   "name": "FU1_Тримач_запобіжника_KLS5-254-2",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_KLS5-254-2_Holder_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "KLS5-254-2",
+   "desc": "Тримач запобіжника 5×20 (FU1)",
+   "mat": ""
+  },
+  "fuse": {
+   "folder": "02_Покупні_вироби",
+   "name": "FU1_Запобіжник_5x20_10A",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_Hollyland_GT1-4602A_10A_5x20_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "GT1-4602A 10A",
+   "desc": "Запобіжник 5×20 10 А",
+   "mat": ""
+  },
+  "xt90": {
+   "folder": "02_Покупні_вироби",
+   "name": "XT90_пара_АКБ",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_XT90_pair_REFERENCE_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "XT90",
+   "desc": "Роз'єм XT90, пара вилка + розетка (до АКБ)",
+   "mat": ""
+  },
+  "sock": {
+   "folder": "02_Покупні_вироби",
+   "name": "J1_J2_Гніздо_1x16_2.54",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_PinSocket_1x16_P2.54mm_Vertical_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "PBS-16",
+   "desc": "Гніздо штирове 1×16, крок 2,54",
+   "mat": ""
+  },
+  "xh2": {
+   "folder": "02_Покупні_вироби",
+   "name": "S2B-XH-A_Розєм_XH_2pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "S2B-XH-A",
+   "desc": "Роз'єм JST XH 2 конт., боковий (J3)",
+   "mat": ""
+  },
+  "xhp2": {
+   "folder": "02_Покупні_вироби",
+   "name": "XHP-2_Вилка_XH_2pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-02.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "XHP-2",
+   "desc": "Вилка JST XHP-2 з контактами SXH-001T-P0.6",
+   "mat": ""
+  },
+  "xh3": {
+   "folder": "02_Покупні_вироби",
+   "name": "S3B-XH-A_Розєм_XH_3pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S3B-XH-A_1x03_P2.50mm_Horizontal.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "S3B-XH-A",
+   "desc": "Роз'єм JST XH 3 конт., боковий (J5, J6)",
+   "mat": ""
+  },
+  "xhp3": {
+   "folder": "02_Покупні_вироби",
+   "name": "XHP-3_Вилка_XH_3pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-03.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "XHP-3",
+   "desc": "Вилка JST XHP-3 з контактами SXH-001T-P0.6",
+   "mat": ""
+  },
+  "xh4": {
+   "folder": "02_Покупні_вироби",
+   "name": "S4B-XH-A_Розєм_XH_4pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "S4B-XH-A",
+   "desc": "Роз'єм JST XH 4 конт., боковий (J7)",
+   "mat": ""
+  },
+  "xhp4": {
+   "folder": "02_Покупні_вироби",
+   "name": "XHP-4_Вилка_XH_4pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-04.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "XHP-4",
+   "desc": "Вилка JST XHP-4 з контактами SXH-001T-P0.6",
+   "mat": ""
+  },
+  "xh8": {
+   "folder": "02_Покупні_вироби",
+   "name": "S8B-XH-A_Розєм_XH_8pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "S8B-XH-A",
+   "desc": "Роз'єм JST XH 8 конт., боковий (J4)",
+   "mat": ""
+  },
+  "xhp8": {
+   "folder": "02_Покупні_вироби",
+   "name": "XHP-8_Вилка_XH_8pin",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/STEP_Sources/LIB_JST_XHP-08.step",
+   "prep": [
+    "step"
+   ],
+   "pn": "XHP-8",
+   "desc": "Вилка JST XHP-8 з контактами SXH-001T-P0.6",
+   "mat": ""
+  },
+  "r0805": {
+   "folder": "02_Покупні_вироби",
+   "name": "R_0805",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_R_0805_2012Metric_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "0805",
+   "desc": "Резистор 0805 (R1, R2, R4, R5)",
+   "mat": ""
+  },
+  "c0805": {
+   "folder": "02_Покупні_вироби",
+   "name": "C_0805",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_C_0805_2012Metric_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "0805",
+   "desc": "Конденсатор 0805 (C1–C3)",
+   "mat": ""
+  },
+  "dsma": {
+   "folder": "02_Покупні_вироби",
+   "name": "D_SMA",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_D_SMA_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "SS14",
+   "desc": "Діод SMA (D1)",
+   "mat": ""
+  },
+  "ntc": {
+   "folder": "02_Покупні_вироби",
+   "name": "RT1_NTC_MF72_5D13",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P44_25_RT1_MF72_5D13_5ohm_5A.SLDPRT",
+   "prep": [
+    "move",
+    [
+     86.75,
+     20.0,
+     21.0
+    ]
+   ],
+   "pn": "MF72-5D13",
+   "desc": "Термістор NTC 5 Ом 5 А, обмеження пускового струму (RT1)",
+   "mat": ""
+  },
+  "ts1": {
+   "folder": "02_Покупні_вироби",
+   "name": "TS1_Зонд_DS18B20",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P42_23_TS1_DS18B20_probe_RevI.SLDPRT",
+   "prep": [
+    "move",
+    [
+     -85.0,
+     51.0,
+     15.5
+    ]
+   ],
+   "pn": "DS18B20 6×50",
+   "desc": "Зонд температури DS18B20 6×50 (TS1)",
+   "mat": ""
+  },
+  "sk1": {
+   "folder": "02_Покупні_вироби",
+   "name": "SK1_Термовимикач_KSD9700",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P43_24_SK1_KSD9700_NC_external_RevI.SLDPRT",
+   "prep": [
+    "move",
+    [
+     222.0,
+     80.0,
+     13.85
+    ]
+   ],
+   "pn": "KSD9700 60°C NC",
+   "desc": "Термовимикач KSD9700 60 °C, НЗ (SK1)",
+   "mat": ""
+  },
+  "cs1": {
+   "folder": "02_Покупні_вироби",
+   "name": "CS1_Конденсатор_100nF_біля_зонда",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P47_28_CS1_100nF_near_probe_RevI.SLDPRT",
+   "prep": [
+    "move",
+    [
+     7.45,
+     51.025,
+     15.175
+    ]
+   ],
+   "pn": "100 нФ",
+   "desc": "Конденсатор 100 нФ біля зонда (CS1)",
+   "mat": ""
+  },
+  "m2x5_7985": {
+   "folder": "03_Кріплення",
+   "name": "Гвинт_M2x5_DIN7985",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P50_31_TFT_M2x5_1_RevI_RevI.SLDPRT",
+   "prep": [
+    "move",
+    [
+     8.93,
+     8.5,
+     24.6
+    ]
+   ],
+   "pn": "M2×5 DIN 7985",
+   "desc": "Гвинт M2×5 DIN 7985",
+   "mat": ""
+  },
+  "m2x5_912": {
+   "folder": "03_Кріплення",
+   "name": "Гвинт_M2x5_DIN912",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/J_33_Upper_retainer_M2x5_3_RevJ_RevJ_FinalFit.SLDPRT",
+   "prep": [
+    "move",
+    [
+     38.5,
+     65.2,
+     15.2
+    ]
+   ],
+   "pn": "M2×5 DIN 912",
+   "desc": "Гвинт M2×5 DIN 912",
+   "mat": ""
+  },
+  "pa2x6": {
+   "folder": "03_Кріплення",
+   "name": "Саморіз_2x6",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P35_20_Button_screw_M2_1.SLDPRT",
+   "prep": [
+    "move",
+    [
+     19.9372,
+     53.4699,
+     22.4
+    ]
+   ],
+   "pn": "PA 2×6",
+   "desc": "Саморіз 2×6 для пластику",
+   "mat": ""
+  },
+  "m3x6": {
+   "folder": "03_Кріплення",
+   "name": "Гвинт_M3x6_DIN912",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_38_Relay_M3x6_1_RevO.SLDPRT",
+   "prep": [
+    "move",
+    [
+     79.6,
+     32.52,
+     24.2
+    ]
+   ],
+   "pn": "M3×6 DIN 912",
+   "desc": "Гвинт M3×6 DIN 912",
+   "mat": ""
+  },
+  "m25x6": {
+   "folder": "03_Кріплення",
+   "name": "Гвинт_M2.5x6_XT60",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/05_SOLIDWORKS/Parts/LIB_Screw_M2p5_XT60_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "M2,5×6",
+   "desc": "Гвинт M2,5×6 (кріплення XT60E-M)",
+   "mat": ""
+  },
+  "m25x8": {
+   "folder": "03_Кріплення",
+   "name": "Гвинт_M2.5x8",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/N_37_Lower_cover_M2p5x8_1_RevM.SLDPRT",
+   "prep": [
+    "move",
+    [
+     3.5,
+     3.5,
+     -2.75
+    ]
+   ],
+   "pn": "M2,5×8",
+   "desc": "Гвинт M2,5×8 (кришка)",
+   "mat": ""
+  },
+  "wH01": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-301-001_Дроти_H01",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H01_POWER_IN_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-301-001",
+   "desc": "Дроти джгута H01 (живлення від АКБ, AWG14)",
+   "mat": ""
+  },
+  "wH02": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-302-001_Дроти_H02",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H02_58V_BRANCH_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-302-001",
+   "desc": "Дроти джгута H02 (гілка 58 В, AWG20)",
+   "mat": ""
+  },
+  "wH03": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-303-001_Дроти_H03",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H03_DCDC_INPUT_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-303-001",
+   "desc": "Дроти джгута H03 (вхід DC/DC, AWG20)",
+   "mat": ""
+  },
+  "wH04": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-304-001_Дроти_H04",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H04_5V_CARRIER_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-304-001",
+   "desc": "Дроти джгута H04 (5 В на плату, AWG24)",
+   "mat": ""
+  },
+  "wH05": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-305-001_Дроти_H05",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H05_HEATER_OUT_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-305-001",
+   "desc": "Дроти джгута H05 (вихід нагрівача, AWG20)",
+   "mat": ""
+  },
+  "wH06": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-306-001_Дроти_H06",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H06_TFT_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-306-001",
+   "desc": "Дроти джгута H06 (дисплей TFT, AWG26)",
+   "mat": ""
+  },
+  "wH07": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-307-001_Дроти_H07",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H07_SENSOR_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-307-001",
+   "desc": "Дроти джгута H07 (датчик TS1, AWG26)",
+   "mat": ""
+  },
+  "wH08": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-308-001_Дроти_H08",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H08_KEYS_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-308-001",
+   "desc": "Дроти джгута H08 (кнопки, AWG26)",
+   "mat": ""
+  },
+  "wH09": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-309-001_Дроти_H09",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_H09_RELAY_CTRL_RevO.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-309-001",
+   "desc": "Дроти джгута H09 (керування реле, AWG26)",
+   "mat": ""
+  },
+  "wEXT01": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-401-001_Дроти_EXT01",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_EXT01_PROBE_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-401-001",
+   "desc": "Дроти зовнішні EXT01 (зонд TS1)",
+   "mat": ""
+  },
+  "wEXT02": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-402-001_Дроти_EXT02",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_EXT02_THERMAL_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-402-001",
+   "desc": "Дроти зовнішні EXT02 (термовимикач SK1)",
+   "mat": ""
+  },
+  "wEXT03": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-403-001_Дроти_EXT03",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/WIRE_EXT03_HEATER_RETURN_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-403-001",
+   "desc": "Дроти зовнішні EXT03 (повернення нагрівача)",
+   "mat": ""
+  },
+  "cab1": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-410-001_Кабель_D5_АКБ_плюс",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P13_12_Cable_1_D5_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-410-001",
+   "desc": "Кабель Ø5 мм, ділянка в гермовводі (АКБ+)",
+   "mat": ""
+  },
+  "cab2": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-410-002_Кабель_D5_АКБ_мінус",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P14_12_Cable_2_D5_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-410-002",
+   "desc": "Кабель Ø5 мм, ділянка в гермовводі (АКБ−)",
+   "mat": ""
+  },
+  "cab3": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "JKBH-410-003_Кабель_D5_зонд",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P15_12_Cable_3_D5_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "JKBH-410-003",
+   "desc": "Кабель Ø5 мм, ділянка в гермовводі (зонд TS1)",
+   "mat": ""
+  },
+  "sp58": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "SP_58V_Зрощення_термоусадка",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P45_26_SP58_heatshrink_reference_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "SP_58V",
+   "desc": "Зрощення SP_58V під термоусадкою",
+   "mat": ""
+  },
+  "spgnd": {
+   "folder": "04_Джгути_й_кабелі",
+   "name": "SP_GND_Зрощення_термоусадка",
+   "src": "/mnt/c/Users/Admin/Documents/loko_3.0/bms_tester_heater/JK_BMS_Complete_RevO_20261201/13_КД_SOLIDWORKS_RevO/00_Моделі/P46_27_SPGND_heatshrink_reference_RevI.SLDPRT",
+   "prep": [
+    "copy"
+   ],
+   "pn": "SP_GND",
+   "desc": "Зрощення SP_GND під термоусадкою",
+   "mat": ""
+  }
+ },
+ "asm": {
+  "keys_unit": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-120-000_Вузол_кнопок",
+   "pn": "JKBH-120-000",
+   "desc": "Вузол кнопок",
+   "origin": "опора JKBH-100-003",
+   "comps": [
+    [
+     "cradle",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "keys",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "board": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-200-000_Плата-носій_у_зборі",
+   "pn": "JKBH-200-000",
+   "desc": "Плата-носій у зборі",
+   "origin": "кут плати, нижня площина",
+   "comps": [
+    [
+     "pcb",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "sock",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       39.87
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.73
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -1.505
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "sock",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       62.73
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.73
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -1.505
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xh2",
+     [
+      [
+       0.0,
+       -1.0,
+       0.0,
+       45.755
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       11.495
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       -0.085
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xh3",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       5.005
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       37.265
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       -0.085
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xh3",
+     [
+      [
+       0.0,
+       -1.0,
+       0.0,
+       45.755
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       39.995
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       -0.085
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xh4",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       16.505
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       37.265
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       -0.085
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xh8",
+     [
+      [
+       -1.0,
+       0.0,
+       0.0,
+       22.005
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       15.745
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       -0.085
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "r0805",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       35.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       16.4
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.595
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "r0805",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       35.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       21.4
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.595
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "r0805",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       27.4
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       27.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.595
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "r0805",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       30.9
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       37.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.595
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "c0805",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       23.375
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       21.5
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       2.845
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "c0805",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       27.375
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       30.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       2.845
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "c0805",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       28.375
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       18.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       2.845
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "dsma",
+     [
+      [
+       -1.0,
+       0.0,
+       0.0,
+       17.5
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       22.85
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.595
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "esp",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       39.87
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -5.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       10.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "hH04": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-304-000_Джгут_H04",
+   "pn": "JKBH-304-000",
+   "desc": "Джгут H04 (5 В на плату, AWG24) з вилкою",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH04",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xhp2",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       54.255
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       19.745
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.95
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "hH06": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-306-000_Джгут_H06",
+   "pn": "JKBH-306-000",
+   "desc": "Джгут H06 (дисплей TFT, AWG26) з вилкою",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH06",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xhp8",
+     [
+      [
+       -1.0,
+       0.0,
+       0.0,
+       17.255
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       20.745
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.95
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "hH07": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-307-000_Джгут_H07",
+   "pn": "JKBH-307-000",
+   "desc": "Джгут H07 (датчик TS1, AWG26) з вилкою",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH07",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xhp3",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       11.505
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       51.265
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.95
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "hH08": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-308-000_Джгут_H08",
+   "pn": "JKBH-308-000",
+   "desc": "Джгут H08 (кнопки, AWG26) з вилкою",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH08",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xhp4",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       24.255
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       51.265
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.95
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "hH09": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-309-000_Джгут_H09",
+   "pn": "JKBH-309-000",
+   "desc": "Джгут H09 (керування реле, AWG26) з вилкою",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH09",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xhp3",
+     [
+      [
+       0.0,
+       1.0,
+       0.0,
+       54.255
+      ],
+      [
+       -1.0,
+       0.0,
+       0.0,
+       46.995
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       1.95
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "wiring": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-300-000_Електромонтаж",
+   "pn": "JKBH-300-000",
+   "desc": "Електромонтаж внутрішній (джгути, зрощення, NTC)",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "wH01",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wH02",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wH03",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wH05",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "hH04",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "hH06",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "hH07",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "hH08",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "hH09",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "sp58",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "spgnd",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "ntc",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       86.75
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       20.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       21.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "outside": {
+   "folder": "05_Складальні_одиниці",
+   "name": "JKBH-400-000_Зовнішні_кабелі_й_датчики",
+   "pn": "JKBH-400-000",
+   "desc": "Зовнішні кабелі й датчики",
+   "origin": "початок виробу",
+   "comps": [
+    [
+     "cab1",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "cab2",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "cab3",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wEXT01",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wEXT02",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wEXT03",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xt90",
+     [
+      [
+       0.0,
+       0.0,
+       1.0,
+       205.5859
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       38.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       14.5
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "ts1",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -85.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       51.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       15.5
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "cs1",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       7.45
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       51.025
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       15.175
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "sk1",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       222.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       80.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       13.85
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  },
+  "top": {
+   "folder": "",
+   "name": "JKBH-000-000_Підігрів_АКБ_JK_BMS",
+   "pn": "JKBH-000-000",
+   "desc": "Підігрів акумулятора з JK BMS",
+   "origin": "початок корпусу верхнього",
+   "comps": [
+    [
+     "case",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "glass",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       37.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       22.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       29.45
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "tft",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       37.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       22.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       22.9
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_7985",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       8.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       8.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_7985",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       8.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       36.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_7985",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       66.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       8.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_7985",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       66.93
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       36.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.6
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "keys_unit",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       16.4372
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.4699
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       22.9
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "pa2x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       19.9372
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       53.4699
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       22.4
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "pa2x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       47.9372
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       53.4699
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       22.4
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "relay",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       76.6
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       63.025
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       26.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m3x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       79.6
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       32.52
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m3x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       79.6
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       60.52
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m3x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       123.6
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       32.52
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m3x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       123.6
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       60.52
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "dcdc",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       80.25
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       24.35
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       28.5
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "xt60",
+     [
+      [
+       0.0,
+       0.0,
+       1.0,
+       153.3601
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       60.713
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       14.5
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       155.8601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       60.713
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       24.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x6",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       155.8601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       60.713
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       4.25
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "pg7",
+     [
+      [
+       0.0,
+       0.0,
+       1.0,
+       149.8601
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       29.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       14.4605
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "pg7",
+     [
+      [
+       0.0,
+       0.0,
+       1.0,
+       149.8601
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       45.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       14.4605
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "pg7",
+     [
+      [
+       0.0,
+       0.0,
+       -1.0,
+       6.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       51.0
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       15.5
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "fuseh",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       155.8601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       12.4178
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       14.4606
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "fuse",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       145.2601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       12.4178
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       14.4606
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "board",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       4.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       9.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       5.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "retainer",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       56.75
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       60.1
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       14.45
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_912",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       38.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       65.2
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       15.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m2x5_912",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       75.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       65.2
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       15.2
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "wiring",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "outside",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "cover",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       3.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       3.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       152.3601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       3.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       3.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       66.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       142.8601
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       66.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       78.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       3.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ],
+    [
+     "m25x8",
+     [
+      [
+       1.0,
+       0.0,
+       0.0,
+       78.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       66.5
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -2.75
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "order": [
+  "keys_unit",
+  "board",
+  "hH04",
+  "hH06",
+  "hH07",
+  "hH08",
+  "hH09",
+  "wiring",
+  "outside",
+  "top"
+ ],
+ "folders": {
+  "det": "01_Деталі",
+  "buy": "02_Покупні_вироби",
+  "fix": "03_Кріплення",
+  "wire": "04_Джгути_й_кабелі",
+  "asm": "05_Складальні_одиниці"
+ },
+ "new": "15_SOLIDWORKS_Структура_RevO"
+}

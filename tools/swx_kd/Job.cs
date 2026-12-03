@@ -212,6 +212,103 @@ public static class Job
                 modelPath = a[1];
                 break;
             }
+            case "addt":   // addt <part/asm path> <R 9 values row-major, p' = R p> <tx ty tz mm>: component with rotation
+            {
+                var asm = (AssemblyDoc)model;
+                var pre = (ModelDoc2)sw.GetOpenDocumentByName(a[1]);
+                ModelDoc2 opened = null;
+                if (pre == null)
+                {
+                    int tp = a[1].ToLower().EndsWith(".sldasm") ? (int)swDocumentTypes_e.swDocASSEMBLY : (int)swDocumentTypes_e.swDocPART;
+                    opened = sw.OpenDoc6(a[1], tp, (int)swOpenDocOptions_e.swOpenDocOptions_Silent, "", ref e, ref w);
+                    if (opened == null) throw new Exception("open for insert failed " + a[1] + " err " + e);
+                    sw.ActivateDoc3(model.GetTitle(), false, 0, ref e);
+                }
+                var comp = asm.AddComponent5(a[1], (int)swAddComponentConfigOptions_e.swAddComponentConfigOptions_CurrentSelectedConfig, "", false, "", 0, 0, 0);
+                if (comp == null) throw new Exception("AddComponent5 failed for " + a[1]);
+                if (mu == null) mu = (MathUtility)sw.GetMathUtility();
+                var R = new double[9];
+                for (int i = 0; i < 9; i++) R[i] = D(a[2 + i]);
+                // SOLIDWORKS transforms row vectors (p' = p M + T), so M is the transpose of R
+                var td = new double[] { R[0], R[3], R[6], R[1], R[4], R[7], R[2], R[5], R[8], M(a[11]), M(a[12]), M(a[13]), 1, 0, 0, 0 };
+                comp.Transform2 = (MathTransform)mu.CreateTransform(td);
+                if (opened != null) sw.CloseDoc(opened.GetTitle());
+                L("addt " + Path.GetFileName(a[1]) + " t " + a[11] + "," + a[12] + "," + a[13]);
+                break;
+            }
+            case "keepbody":   // keepbody: keep only the largest solid body of the current part (Delete/Keep Body feature)
+            {
+                var bodies = (object[])((PartDoc)model).GetBodies2((int)swBodyType_e.swSolidBody, true);
+                Body2 big = null; double bv = -1;
+                foreach (Body2 b in bodies)
+                {
+                    var mp = (double[])b.GetMassProperties(1.0);
+                    if (mp[3] > bv) { bv = mp[3]; big = b; }
+                }
+                model.ClearSelection2(true);
+                int ns = 0;
+                foreach (Body2 b in bodies) if (b != big) { b.Select2(true, null); ns++; }
+                var f = model.FeatureManager.InsertDeleteBody2(false);
+                model.ClearSelection2(true);
+                L("keepbody: deleted " + ns + " of " + bodies.Length + " bodies, kept volume " + (bv * 1e9).ToString("0") + " mm3, feature " + (f != null));
+                if (f == null) throw new Exception("delete body failed");
+                break;
+            }
+            case "movebody":   // movebody <dx dy dz mm>: Move/Copy Body of all solid bodies (the part origin moves onto the part)
+            {
+                var bodies = (object[])((PartDoc)model).GetBodies2((int)swBodyType_e.swSolidBody, true);
+                model.ClearSelection2(true);
+                var sd = (SelectData)((SelectionMgr)model.SelectionManager).CreateSelectData();
+                sd.Mark = 1;
+                foreach (Body2 b in bodies) b.Select2(true, sd);
+                var f = model.FeatureManager.InsertMoveCopyBody2(M(a[1]), M(a[2]), M(a[3]), 0, 0, 0, 0, 0, 0, 0, false, 1);
+                model.ClearSelection2(true);
+                L("movebody " + a[1] + "," + a[2] + "," + a[3] + " bodies " + bodies.Length + " feature " + (f != null));
+                if (f == null) throw new Exception("move body failed");
+                break;
+            }
+            case "compboxes":   // compboxes <out.txt>: every leaf component of the current assembly, its file and box in mm
+            {
+                var sb = new StringBuilder();
+                var comps = (object[])((AssemblyDoc)model).GetComponents(false);
+                foreach (Component2 c in comps)
+                {
+                    var ch = (object[])c.GetChildren();
+                    if (ch != null && ch.Length > 0) continue;
+                    var bx = (double[])c.GetBox(false, false);
+                    sb.AppendLine(c.Name2 + "\t" + c.GetPathName() + "\t" + (bx == null ? "" : string.Join(" ", bx.Select(x => (x * 1000).ToString("0.###", System.Globalization.CultureInfo.InvariantCulture)))));
+                }
+                File.WriteAllText(a[1], sb.ToString(), Encoding.UTF8);
+                L("compboxes " + comps.Length);
+                break;
+            }
+            case "verts":   // verts <part path> <out.txt>: every vertex of every solid body, "body x y z" in mm; read-only
+            {
+                var pre = (ModelDoc2)sw.GetOpenDocumentByName(a[1]);
+                var md = pre ?? sw.OpenDoc6(a[1], (int)swDocumentTypes_e.swDocPART,
+                    (int)(swOpenDocOptions_e.swOpenDocOptions_Silent | swOpenDocOptions_e.swOpenDocOptions_ReadOnly), "", ref e, ref w);
+                if (md == null) throw new Exception("open failed " + a[1] + " err " + e);
+                var sb = new StringBuilder();
+                var bodies = (object[])((PartDoc)md).GetBodies2((int)swBodyType_e.swSolidBody, false);
+                int nb = 0, nv = 0;
+                if (bodies != null)
+                    foreach (Body2 b in bodies)
+                    {
+                        var vs = (object[])b.GetVertices();
+                        if (vs != null)
+                            foreach (Vertex v in vs)
+                            {
+                                var p = (double[])v.GetPoint();
+                                sb.AppendLine(nb + " " + string.Join(" ", p.Select(x => (x * 1000).ToString("R", System.Globalization.CultureInfo.InvariantCulture))));
+                                nv++;
+                            }
+                        nb++;
+                    }
+                File.WriteAllText(a[2], sb.ToString());
+                if (pre == null) sw.CloseDoc(md.GetTitle());
+                L("verts " + Path.GetFileName(a[1]) + " bodies " + nb + " vertices " + nv);
+                break;
+            }
             case "closemodel":
                 if (model != null) sw.CloseDoc(model.GetTitle());
                 model = null;
