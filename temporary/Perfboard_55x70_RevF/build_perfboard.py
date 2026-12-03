@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Perfboard (55 x 70 mm, 20 x 27 isolated pads, 2.54 mm) layout of the JK BMS carrier RevF.
+"""Perfboard (55 x 70 mm, 20 x 27 isolated pads on ONE side, 2.54 mm) layout of the JK BMS carrier RevF.
 
 Writes: Perfboard_55x70_RevF.pdf (top side, bottom side, wire list), wires_55x70.csv, and checks that the wiring
 reproduces every net of design/Carrier_RevF exactly (no missing and no extra connections).
@@ -188,10 +188,10 @@ print(f"netlist check OK: {len(NETS)} nets, {len(WIRES)} wires, {len(BRIDGES)} s
 S = 3.4 * 72 / 25.4      # 3.4 : 1
 
 
-def board(c, ox, oy, mirror, title):
+def board(c, ox, oy, mirror, title, copper=True):
     def X(x): return ox + ((BW - x) if mirror else x) * S
     def Y(y): return oy - y * S
-    c.setFillColor(HexColor("#2f6f3e")); c.setStrokeColor(black)
+    c.setFillColor(HexColor("#2f6f3e") if copper else HexColor("#d9c79a")); c.setStrokeColor(black)
     c.rect(X(0) if not mirror else X(BW), Y(BH), BW * S, BH * S, fill=1)
     c.setFillColor(black); c.setFont("UAB", 13)
     c.drawString(ox, oy + 16, title)
@@ -206,7 +206,8 @@ def board(c, ox, oy, mirror, title):
     for j in range(NR):
         for i in range(NC):
             x, y = hole(f"{ROWS[j]}{i + 1}")
-            c.setFillColor(HexColor("#c8a24a")); c.circle(X(x), Y(y), 0.9 * S, fill=1, stroke=0)
+            if copper:
+                c.setFillColor(HexColor("#c8a24a")); c.circle(X(x), Y(y), 0.9 * S, fill=1, stroke=0)
             c.setFillColor(HexColor("#1b1b1b")); c.circle(X(x), Y(y), 0.45 * S, fill=1, stroke=0)
     return X, Y
 
@@ -215,14 +216,29 @@ def label(c, X, Y, x, y, text, size=7, color=white):
     c.setFillColor(color); c.setFont("UAB", size); c.drawCentredString(X(x), Y(y) - size / 3, text)
 
 
+def draw_smd_and_bridges(c, X, Y):
+    for a, b in BRIDGES:
+        (x1, y1), (x2, y2) = hole(a), hole(b)
+        c.setStrokeColor(HexColor("#d0d0d0")); c.setLineWidth(5)
+        c.line(X(x1), Y(y1), X(x2), Y(y2))
+    for ref, (a, b, val) in SMD.items():
+        (x1, y1), (x2, y2) = hole(a), hole(b)
+        ext = 0.8 if ref[0] != "D" else 0.6
+        c.setFillColor(HexColor("#3a3a3a")); c.setStrokeColor(white); c.setLineWidth(0.6)
+        c.rect(X(min(x1, x2) - ext), Y(y1) - 0.75 * S, (abs(x2 - x1) + 2 * ext) * S, 1.5 * S, fill=1)
+        label(c, X, Y, (x1 + x2) / 2, y1 - 1.7, ref, 7.5, HexColor("#ffffff"))
+        if ref == "D1":   # cathode band at pad 1
+            c.setFillColor(white); c.rect(X(x1) - 0.3 * S, Y(y1) - 0.75 * S, 0.6 * S, 1.5 * S, fill=1, stroke=0)
+
+
 def page_top(c):
     W, H = landscape(A3)
-    X, Y = board(c, 40, H - 60, False, "Вигляд зверху (бік модуля ESP32) — дроти, гнізда J1/J2")
-    # ESP32 module outline (on the sockets) and sockets
+    X, Y = board(c, 40, H - 60, False,
+                 "Бік П'ЯТАЧКІВ (мідь) — модуль ESP32 у гніздах J1/J2, SMD, перемички, усі дроти")
     for ref in ("J1", "J2"):
         pins = CONN[ref][0]
         (x0, y0), (x1, y1) = hole(pins[0]), hole(pins[-1])
-        c.setStrokeColor(white); c.setLineWidth(1.2); c.setFillColor(HexColor("#000000"))
+        c.setStrokeColor(white); c.setLineWidth(1.2)
         c.rect(X(x0) - 1.4 * S, Y(y1) - 1.4 * S, 2.8 * S, (y1 - y0 + 2.8) * S, fill=0)
         label(c, X, Y, x0, y0 - 2.4, ref, 8)
         c.setFont("UA", 5.5); c.setFillColor(white)
@@ -233,23 +249,25 @@ def page_top(c):
     c.setDash()
     c.setFont("UA", 7); c.setFillColor(HexColor("#9ad0ff"))
     c.drawString(X(xa - 2), Y(yb + 3.6), "модуль WeAct ESP32-C5-A над гніздами (USB до верхнього краю, як на RevF)")
-    # connector positions (bottom side) shown dashed for orientation
+    # J3..J7 sit on the other side; their pins come through and are soldered here
     for ref, (pins, body, opening, txt) in CONN.items():
         if not body:
             continue
-        x0, y0, x1, y1 = body[0] - 50 - 0, body[1] - 49.5, body[2] - 50, body[3] - 49.5
+        x0, y0, x1, y1 = body[0] - 50, body[1] - 49.5, body[2] - 50, body[3] - 49.5
         c.setDash(2, 2); c.setStrokeColor(HexColor("#ffe08a")); c.setLineWidth(0.8)
         c.rect(X(x0), Y(y1), (x1 - x0) * S, (y1 - y0) * S); c.setDash()
-        hx, hy = hole(pins[0])
-        label(c, X, Y, (x0 + x1) / 2, y0 + 1.6 if opening != "↑" else y1 - 1.2, f"{ref} (знизу) {opening}", 6.5, HexColor("#ffe08a"))
-    # wires
+        label(c, X, Y, (x0 + x1) / 2, y0 + 1.6 if opening != "↑" else y1 - 1.2, f"{ref} (з іншого боку) {opening}", 6.5, HexColor("#ffe08a"))
+        for i, h in enumerate(pins):
+            x, y = hole(h)
+            c.setStrokeColor(HexColor("#ff4040") if i == 0 else HexColor("#ffe08a")); c.setLineWidth(1.2)
+            c.rect(X(x) - 0.75 * S, Y(y) - 0.75 * S, 1.5 * S, 1.5 * S, fill=0)
+    draw_smd_and_bridges(c, X, Y)
     for net, a, b in WIRES:
         (x1, y1), (x2, y2) = hole(a), hole(b)
         c.setStrokeColor(HexColor(COL.get(net, "#ffffff"))); c.setLineWidth(2.2)
         c.line(X(x1), Y(y1), X(x2), Y(y2))
         c.setFillColor(HexColor(COL.get(net, "#ffffff")))
-        c.circle(X(x1), Y(y1), 1.1 * S * 0.6, fill=1, stroke=0); c.circle(X(x2), Y(y2), 1.1 * S * 0.6, fill=1, stroke=0)
-    # legend
+        c.circle(X(x1), Y(y1), 0.66 * S, fill=1, stroke=0); c.circle(X(x2), Y(y2), 0.66 * S, fill=1, stroke=0)
     lx, ly = 40 + BW * S + 30, H - 70
     c.setFillColor(black); c.setFont("UAB", 11); c.drawString(lx, ly, "Кола (колір дроту)")
     ly -= 16
@@ -258,20 +276,33 @@ def page_top(c):
         c.setFillColor(black); c.setFont("UA", 9); c.drawString(lx + 24, ly, net)
         ly -= 13
     ly -= 8
+    c.setFont("UAB", 10); c.drawString(lx, ly, "SMD (на п'ятачках, між двома сусідніми)"); ly -= 13
     c.setFont("UA", 8.5)
-    notes = ["Дроти — на верхньому боці (під модулем ESP32 місця досить),",
-             "ізольований монтажний дріт 0,2–0,35 мм² (МГТФ / AWG 26–24).",
-             "Кінець дроту — в отвір; припаяти на п'ятачку того ж отвору",
-             "(до виводу роз'єму, гнізда або SMD-компонента).",
-             "Цифри по краях — колонки 1–27, літери — ряди A–T.",
-             "Список усіх дротів — аркуш 3."]
-    for n in notes:
+    for ref, (a, b, val) in SMD.items():
+        c.drawString(lx, ly, f"{ref}: {val} — {a} / {b}"); ly -= 12
+    ly -= 6
+    c.setFont("UAB", 10); c.drawString(lx, ly, "Перемички (сірі) між сусідніми п'ятачками"); ly -= 13
+    c.setFont("UA", 8.5)
+    br = [f"{a}—{b}" for a, b in BRIDGES]
+    for i in range(0, len(br), 6):
+        c.drawString(lx, ly, ",  ".join(br[i:i + 6])); ly -= 12
+    ly -= 6
+    for n in ["Плата одностороння: мідь — на боці модуля ESP32 (цей вигляд).",
+              "Гнізда J1/J2 — на боці п'ятачків, підняти на ~1,5 мм над платою і",
+              "пропаяти кожен вивід на його п'ятачку (або гнізда з довгими виводами).",
+              "Дроти до виводів гнізд — через відвід (кол. 2 для J1, кол. 13 для J2),",
+              "відвід з'єднаний з виводом гнізда перемичкою.",
+              "Дроти — ізольований МГТФ 0,2–0,35 мм², під модулем (зазор ~8 мм).",
+              "Квадрати — виводи J3–J7, що виходять з іншого боку (червоний — вивід 1);",
+              "паяти їх на цих п'ятачках до встановлення модуля ESP32.",
+              "D1: смужка катода — до I7; I8 під корпусом D1 не паяти.",
+              "Список дротів — аркуш 3."]:
         c.drawString(lx, ly, n); ly -= 12
 
 
 def page_bottom(c):
     W, H = landscape(A3)
-    X, Y = board(c, 40, H - 60, True, "Вигляд знизу (дзеркально) — роз'єми JST XH, SMD 0805, SS14, перемички припоєм")
+    X, Y = board(c, 40, H - 60, True, "Бік БЕЗ МІДІ (дзеркально) — бокові роз'єми JST XH J3–J7", copper=False)
     for ref, (pins, body, opening, txt) in CONN.items():
         if body:
             x0, y0, x1, y1 = body[0] - 50, body[1] - 49.5, body[2] - 50, body[3] - 49.5
@@ -282,39 +313,19 @@ def page_bottom(c):
             x, y = hole(h)
             c.setFillColor(HexColor("#d62728") if i == 0 else HexColor("#555555"))
             c.rect(X(x) - 0.6 * S, Y(y) - 0.6 * S, 1.2 * S, 1.2 * S, fill=1, stroke=0)
-    for ref, (a, b, val) in SMD.items():
-        (x1, y1), (x2, y2) = hole(a), hole(b)
-        c.setFillColor(HexColor("#3a3a3a") if ref[0] != "D" else HexColor("#505050")); c.setStrokeColor(white)
-        w = abs(x2 - x1) + (1.6 if ref[0] != "D" else 1.2)
-        c.rect(X(max(x1, x2) + (0.8 if ref[0] != "D" else 0.6)), Y(y1) - 0.75 * S, w * S, 1.5 * S, fill=1)
-        label(c, X, Y, (x1 + x2) / 2, y1 - 1.6, ref, 7.5, HexColor("#ffffff"))
-        if ref == "D1":   # cathode band at pad 1
-            c.setFillColor(white); c.rect(X(x1) - 0.3 * S, Y(y1) - 0.75 * S, 0.6 * S, 1.5 * S, fill=1, stroke=0)
-    for a, b in BRIDGES:
-        (x1, y1), (x2, y2) = hole(a), hole(b)
-        c.setStrokeColor(HexColor("#c0c0c0")); c.setLineWidth(5)
-        c.line(X(x1), Y(y1), X(x2), Y(y2))
     lx, ly = 40 + BW * S + 30, H - 70
-    c.setFillColor(black); c.setFont("UAB", 11); c.drawString(lx, ly, "Нижній бік"); ly -= 16
+    c.setFillColor(black); c.setFont("UAB", 11); c.drawString(lx, ly, "Бік без міді"); ly -= 16
     c.setFont("UA", 8.5)
-    for ref, (a, b, val) in SMD.items():
-        c.drawString(lx, ly, f"{ref}: {val} — між {a} і {b}"); ly -= 12
-    ly -= 6
     for ref, (pins, body, opening, txt) in CONN.items():
         if body:
             c.drawString(lx, ly, f"{ref}: {txt}, вивід 1 = {pins[0]} (червоний)"); ly -= 12
     ly -= 6
-    c.drawString(lx, ly, "Перемички припоєм / відрізком дроту між сусідніми п'ятачками:"); ly -= 12
-    br = [f"{a}—{b}" for a, b in BRIDGES]
-    for i in range(0, len(br), 6):
-        c.drawString(lx + 10, ly, ",  ".join(br[i:i + 6])); ly -= 12
-    ly -= 6
-    for n in ["Роз'єми J3–J7 — бокові S*B-XH-A, як на RevF, на нижньому боці; виводи",
-              "паяти на верхніх п'ятачках (плата з п'ятачками з обох боків).",
-              "Крок XH 2,5 мм у сітці 2,54 мм: 8-контактний J4 — злегка розвести виводи.",
-              "Гнізда J1/J2 закривають свої верхні п'ятачки: дріт іде у відвід (кол. 2 / 13),",
-              "відвід з'єднаний з виводом гнізда перемичкою знизу.",
-              "SMD 0805 і SS14 паяти між п'ятачками на нижньому боці; I8 під D1 не паяти."]:
+    for n in ["Роз'єми J3–J7 — бокові S*B-XH-A, на тих самих місцях і в тому самому",
+              "напрямку, що й на RevF (стрілка — бік, з якого вставляється вилка XHP).",
+              "Виводи проходять наскрізь і паяються з боку п'ятачків.",
+              "Крок XH 2,5 мм у сітці 2,54 мм: у 8-контактного J4 злегка розвести виводи.",
+              "Вигляд дзеркальний: колонка 1 праворуч.",
+              "Сірі квадрати в колонках 3 і 12 — кінці виводів гнізд J1/J2 (не паяти тут)."]:
         c.drawString(lx, ly, n); ly -= 12
 
 
@@ -363,6 +374,7 @@ def page_list(c, revf_shift):
     yy -= 8
     for n in ["Сітка отворів вважається відцентрованою на платі; якщо поля на вашій платі",
               "інші, роз'єми й модуль зсунуться на ту саму величину.",
+              "Гнізда J1/J2 підняті ~1,5 мм: модуль ESP32 вищий на стільки ж (до TFT лишається ~1 мм).",
               "Плата 55 мм проти 54 мм у RevF: паз корпусу JKBH-100-001 — підпиляти ~1 мм",
               "по довгих сторонах або сточити край монтажки до 54 мм (рядки A і T — без деталей).",
               "Перед увімкненням: прозвонити +5V_IN, +5V_WEACT, +3V3 на GND — без короткого.",
